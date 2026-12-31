@@ -1,0 +1,30 @@
+-- 1. Total completed sales
+-- 2. Order count by status
+-- 3. Monthly completed sales
+-- 4. Top 10 customers by spending
+-- 5. Top 10 products by quantity sold
+-- 6. Top 10 products by revenue
+-- 7. Average order value
+-- 8. Sales by state
+-- 9. Sales by category
+-- 10. Profit per product
+-- 11. Customers with more than 3 completed orders
+-- 12. Customers with no orders
+-- 13. Customers above average spending
+-- 14. First order date per customer
+-- 15. Latest order date per customer
+-- 16. Repeat customers active in 3+ months
+-- 17. Rank products by revenue within category
+-- 18. Top 3 products per category
+-- 19. Month-over-month sales growth with LAG
+-- 20. Highest-revenue month
+-- 21. Payment method with highest completed sales
+-- 22. Cancelled/returned orders by month
+-- 23. Products with average discount above 10%
+-- 24. AOV by payment method
+-- 25. Customers who signed up but never completed an order
+-- 26. Cancelled-order percentage
+-- 27. Running total of monthly sales
+-- 28. State with most unique customers
+-- 29. Customers whose latest completed order is in last 90 days of 2025
+-- 30. Customer summary: orders, revenue, AOV, last order

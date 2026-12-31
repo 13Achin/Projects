@@ -1,0 +1,30 @@
+-- 1. Total employees
+-- 2. Employee count by department
+-- 3. Average salary by department
+-- 4. Highest-paid employee in each department
+-- 5. Top 10 highest-paid employees
+-- 6. Employees above company average salary
+-- 7. Employees above department average salary
+-- 8. Employee tenure
+-- 9. Employees below 80% attendance
+-- 10. Attendance percentage per employee
+-- 11. Average attendance by department
+-- 12. Employees with perfect attendance
+-- 13. Average performance by department
+-- 14. Top 3 employees per department by latest performance
+-- 15. Employees whose performance improved
+-- 16. Employees whose performance declined
+-- 17. Average training hours by department
+-- 18. Employees with >20 training hours
+-- 19. Employees with training but latest performance below 3
+-- 20. Average salary by gender
+-- 21. Salary rank within department using DENSE_RANK
+-- 22. Oldest employee in each department
+-- 23. Employees who joined in 2025
+-- 24. Employees with at least 2 training programs
+-- 25. Most popular training program
+-- 26. Monthly attendance counts by status
+-- 27. Departments with average performance above 3.5
+-- 28. Employees in top 10% salary
+-- 29. Average salary by job role
+-- 30. Employee summary: department, salary, attendance, latest performance, training hours
