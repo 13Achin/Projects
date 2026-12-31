@@ -1,0 +1,901 @@
+Patient_ID,Admission_Date,Hospital,Region,Department,Diagnosis,Doctor,Admission_Type,Patient_Age,Length_of_Stay_Days,Treatment_Cost,Outcome,Gender
+PT-00001,2024-05-26,City General,West,Oncology,Lymphoma,Dr. Singh,Emergency,83,3,73919.09,Under Observation,Male
+PT-00002,2025-09-09,City General,West,General Medicine,Anemia,Dr. Das,OPD,15,1,18631.73,Recovered,Other
+PT-00003,2024-10-01,Sunrise Medical,North,Cardiology,Hypertension,Dr. Sharma,OPD,70,3,31680.3,Referred,Other
+PT-00004,2025-03-30,Sunrise Medical,East,Cardiology,Hypertension,Dr. Iyer,Emergency,20,19,18859.54,Improved,Male
+PT-00005,2024-05-06,City General,North,Pediatrics,Dehydration,Dr. Patel,IPD,38,18,33926.16,Recovered,Other
+PT-00006,2024-01-25,Sunrise Medical,West,Oncology,Breast Cancer,Dr. Das,OPD,46,8,2642.22,Referred,Male
+PT-00007,2025-05-18,Sunrise Medical,North,General Medicine,Flu,Dr. Singh,OPD,37,4,83195.04,Referred,Male
+PT-00008,2024-02-14,Central Health,South,Pediatrics,Infection,Dr. Rao,Emergency,68,3,16406.24,Referred,Other
+PT-00009,2025-10-01,Metro Care,East,Orthopedics,Back Pain,Dr. Patel,Emergency,64,10,52466.23,Referred,Female
+PT-00010,2025-11-02,Sunrise Medical,East,General Medicine,Diabetes,Dr. Rao,Emergency,58,5,95190.59,Under Observation,Male
+PT-00011,2024-05-28,City General,East,Cardiology,Arrhythmia,Dr. Rao,OPD,50,9,52725.75,Referred,Female
+PT-00012,2025-09-08,Metro Care,South,Oncology,Lung Cancer,Dr. Gupta,OPD,50,14,59051.4,Under Observation,Other
+PT-00013,2025-07-03,Sunrise Medical,West,Oncology,Lymphoma,Dr. Patel,IPD,54,18,65218.05,Improved,Other
+PT-00014,2024-01-18,Metro Care,West,Cardiology,Hypertension,Dr. Rao,OPD,8,7,45000.86,Referred,Female
+PT-00015,2025-03-07,Sunrise Medical,South,Orthopedics,Arthritis,Dr. Singh,OPD,18,18,56595.64,Recovered,Other
+PT-00016,2025-12-13,Green Valley Hospital,East,General Medicine,Diabetes,Dr. Sharma,IPD,14,1,46851.64,Recovered,Female
+PT-00017,2024-05-24,City General,South,Pediatrics,Asthma,Dr. Patel,OPD,73,12,6046.82,Under Observation,Male
+PT-00018,2025-12-16,Metro Care,West,Orthopedics,Arthritis,Dr. Das,IPD,44,17,89868.06,Under Observation,Other
+PT-00019,2024-03-02,City General,South,General Medicine,Diabetes,Dr. Joshi,OPD,2,5,36195.37,Under Observation,Female
+PT-00020,2025-08-08,Central Health,East,General Medicine,Flu,Dr. Reddy,OPD,55,9,67613.32,Improved,Female
+PT-00021,2024-08-04,Green Valley Hospital,North,Cardiology,Arrhythmia,Dr. Singh,Emergency,24,5,46863.33,Recovered,Other
+PT-00022,2025-01-24,Sunrise Medical,North,Oncology,Lung Cancer,Dr. Iyer,IPD,55,13,39299.79,Improved,Female
+PT-00023,2024-12-09,City General,South,Cardiology,Hypertension,Dr. Khan,OPD,70,20,11642.51,Recovered,Male
+PT-00024,2024-07-11,Central Health,South,Orthopedics,Back Pain,Dr. Gupta,OPD,31,10,3789.8,Referred,Male
+PT-00025,2024-02-16,City General,East,Pediatrics,Dehydration,Dr. Patel,Emergency,2,16,7772.76,Referred,Female
+PT-00026,2024-12-30,Sunrise Medical,North,Oncology,Lymphoma,Dr. Iyer,Emergency,65,13,25398.84,Recovered,Other
+PT-00027,2025-05-03,Central Health,North,Orthopedics,Fracture,Dr. Khan,OPD,20,13,71493.12,Under Observation,Male
+PT-00028,2024-08-08,Sunrise Medical,South,General Medicine,Diabetes,Dr. Joshi,IPD,78,8,114456.15,Referred,Female
+PT-00029,2025-03-17,City General,West,Orthopedics,Arthritis,Dr. Singh,OPD,79,20,36673.89,Recovered,Male
+PT-00030,2024-01-16,Sunrise Medical,East,Pediatrics,Dehydration,Dr. Joshi,OPD,64,4,119342.53,Recovered,Female
+PT-00031,2024-03-10,Metro Care,East,Neurology,Migraine,Dr. Iyer,OPD,10,6,112251.58,Improved,Other
+PT-00032,2025-03-28,Sunrise Medical,North,Oncology,Lung Cancer,Dr. Nair,Emergency,6,9,118371.84,Referred,Female
+PT-00033,2025-03-27,Metro Care,East,Oncology,Lung Cancer,Dr. Iyer,OPD,53,5,103197.61,Under Observation,Female
+PT-00034,2024-09-07,Central Health,North,General Medicine,Diabetes,Dr. Rao,OPD,38,2,75422.11,Under Observation,Male
+PT-00035,2025-02-01,Green Valley Hospital,North,Pediatrics,Infection,Dr. Iyer,Emergency,60,8,102824.93,Under Observation,Male
+PT-00036,2025-03-19,Sunrise Medical,West,Cardiology,Hypertension,Dr. Iyer,OPD,41,13,88483.93,Referred,Other
+PT-00037,2024-04-27,Metro Care,West,Oncology,Breast Cancer,Dr. Sharma,IPD,20,16,85019.17,Under Observation,Male
+PT-00038,2025-09-07,Green Valley Hospital,North,General Medicine,Diabetes,Dr. Iyer,Emergency,61,2,40121.93,Improved,Male
+PT-00039,2024-10-03,Metro Care,South,Orthopedics,Fracture,Dr. Patel,OPD,9,14,114435.79,Referred,Female
+PT-00040,2025-03-05,Central Health,South,Cardiology,Coronary Artery Disease,Dr. Gupta,Emergency,24,15,105168.67,Recovered,Male
+PT-00041,2024-06-17,Sunrise Medical,East,Oncology,Lung Cancer,Dr. Das,Emergency,61,10,115695.48,Improved,Other
+PT-00042,2025-02-02,City General,South,Oncology,Lung Cancer,Dr. Patel,IPD,75,19,109730.24,Improved,Female
+PT-00043,2024-01-15,Sunrise Medical,West,General Medicine,Anemia,Dr. Rao,Emergency,41,11,89783.27,Recovered,Other
+PT-00044,2025-04-06,Sunrise Medical,West,Oncology,Lung Cancer,Dr. Gupta,IPD,13,1,63681.27,Recovered,Male
+PT-00045,2024-06-19,Central Health,West,General Medicine,Diabetes,Dr. Singh,Emergency,27,18,51870.69,Improved,Other
+PT-00046,2024-01-17,Metro Care,East,Pediatrics,Asthma,Dr. Joshi,OPD,64,12,46005.13,Under Observation,Female
+PT-00047,2025-03-12,Central Health,East,Oncology,Lung Cancer,Dr. Patel,OPD,59,18,43884.82,Under Observation,Female
+PT-00048,2025-03-22,Green Valley Hospital,East,Orthopedics,Back Pain,Dr. Gupta,IPD,56,18,72399.79,Referred,Other
+PT-00049,2024-04-01,City General,West,Pediatrics,Asthma,Dr. Patel,Emergency,80,4,119455.18,Recovered,Other
+PT-00050,2025-11-14,Metro Care,West,Oncology,Lymphoma,Dr. Singh,OPD,59,2,70794.95,Under Observation,Male
+PT-00051,2025-04-20,Green Valley Hospital,West,Orthopedics,Arthritis,Dr. Sharma,Emergency,29,12,114189.8,Referred,Female
+PT-00052,2025-11-20,Sunrise Medical,North,General Medicine,Flu,Dr. Das,OPD,2,14,38619.11,Recovered,Male
+PT-00053,2024-11-21,Metro Care,South,Neurology,Stroke,Dr. Nair,Emergency,31,20,98854.04,Under Observation,Male
+PT-00054,2025-08-14,Green Valley Hospital,South,Pediatrics,Dehydration,Dr. Gupta,Emergency,23,2,48714.83,Under Observation,Female
+PT-00055,2025-12-28,Sunrise Medical,North,Pediatrics,Asthma,Dr. Gupta,IPD,51,4,53894.69,Referred,Other
+PT-00056,2024-01-27,Green Valley Hospital,North,Orthopedics,Arthritis,Dr. Gupta,IPD,20,3,26442.1,Recovered,Other
+PT-00057,2025-08-08,Green Valley Hospital,North,General Medicine,Anemia,Dr. Reddy,IPD,17,3,110669.84,Under Observation,Other
+PT-00058,2024-10-31,Sunrise Medical,South,General Medicine,Flu,Dr. Reddy,Emergency,34,8,24420.23,Recovered,Female
+PT-00059,2024-04-15,City General,West,Cardiology,Hypertension,Dr. Nair,OPD,14,19,76223.97,Improved,Female
+PT-00060,2025-01-05,Sunrise Medical,West,Neurology,Migraine,Dr. Patel,Emergency,3,16,13401.31,Under Observation,Male
+PT-00061,2025-01-19,Metro Care,West,Oncology,Lymphoma,Dr. Rao,OPD,39,14,11466.74,Recovered,Male
+PT-00062,2024-04-30,Metro Care,East,General Medicine,Anemia,Dr. Mehta,IPD,77,2,76667.57,Recovered,Male
+PT-00063,2024-07-16,Central Health,North,Pediatrics,Dehydration,Dr. Joshi,OPD,67,4,32403.87,Improved,Male
+PT-00064,2024-12-01,Sunrise Medical,South,Neurology,Migraine,Dr. Patel,IPD,17,1,108082.25,Referred,Female
+PT-00065,2025-12-26,Central Health,East,Oncology,Breast Cancer,Dr. Mehta,IPD,64,12,114504.45,Under Observation,Other
+PT-00066,2025-12-04,Metro Care,West,Oncology,Breast Cancer,Dr. Patel,IPD,76,7,31885.94,Referred,Male
+PT-00067,2025-03-09,Central Health,East,Orthopedics,Back Pain,Dr. Iyer,IPD,14,15,59820.24,Under Observation,Female
+PT-00068,2025-04-05,Sunrise Medical,North,Orthopedics,Back Pain,Dr. Joshi,Emergency,76,3,43967.57,Under Observation,Female
+PT-00069,2024-12-26,Green Valley Hospital,North,Pediatrics,Dehydration,Dr. Patel,OPD,42,17,114169.42,Under Observation,Male
+PT-00070,2025-01-15,Sunrise Medical,East,Neurology,Migraine,Dr. Patel,OPD,41,12,11035.24,Recovered,Other
+PT-00071,2024-08-26,Central Health,North,Neurology,Migraine,Dr. Das,Emergency,78,11,57181.75,Improved,Other
+PT-00072,2025-11-18,City General,West,Orthopedics,Fracture,Dr. Gupta,Emergency,41,20,68412.65,Referred,Male
+PT-00073,2024-02-17,Metro Care,West,Orthopedics,Fracture,Dr. Patel,OPD,58,16,96820.21,Improved,Other
+PT-00074,2024-01-22,Metro Care,North,Neurology,Stroke,Dr. Gupta,IPD,1,19,47485.76,Under Observation,Female
+PT-00075,2025-06-24,City General,East,Orthopedics,Arthritis,Dr. Gupta,OPD,9,18,6848.46,Under Observation,Male
+PT-00076,2024-12-20,Green Valley Hospital,North,Oncology,Lymphoma,Dr. Joshi,Emergency,64,11,37867.3,Recovered,Female
+PT-00077,2025-10-18,City General,East,Neurology,Stroke,Dr. Nair,OPD,4,16,118116.1,Improved,Male
+PT-00078,2025-12-05,Green Valley Hospital,South,Cardiology,Hypertension,Dr. Rao,OPD,25,11,14853.44,Referred,Other
+PT-00079,2024-02-14,City General,North,Cardiology,Arrhythmia,Dr. Khan,OPD,34,9,104491.75,Referred,Other
+PT-00080,2024-05-21,Central Health,West,Pediatrics,Infection,Dr. Patel,OPD,41,6,34214.67,Improved,Other
+PT-00081,2025-06-18,Central Health,South,Oncology,Lymphoma,Dr. Nair,Emergency,85,4,54996.62,Under Observation,Female
+PT-00082,2024-09-27,Metro Care,North,Neurology,Stroke,Dr. Iyer,IPD,32,3,59217.99,Improved,Other
+PT-00083,2024-08-05,City General,South,Cardiology,Hypertension,Dr. Mehta,Emergency,25,2,116682.41,Under Observation,Male
+PT-00084,2025-06-10,Metro Care,East,Neurology,Migraine,Dr. Reddy,Emergency,84,17,98144.46,Improved,Other
+PT-00085,2025-01-29,Green Valley Hospital,South,Cardiology,Hypertension,Dr. Das,OPD,9,12,28207.22,Referred,Female
+PT-00086,2025-10-25,City General,South,Orthopedics,Back Pain,Dr. Mehta,OPD,15,19,38589.75,Improved,Male
+PT-00087,2025-11-08,Central Health,West,Oncology,Breast Cancer,Dr. Iyer,Emergency,16,16,33843.91,Recovered,Female
+PT-00088,2025-03-17,Central Health,East,Oncology,Breast Cancer,Dr. Sharma,Emergency,35,17,20197.86,Referred,Male
+PT-00089,2024-07-17,Metro Care,South,Cardiology,Arrhythmia,Dr. Das,OPD,77,14,47446.4,Referred,Other
+PT-00090,2025-11-28,City General,South,Pediatrics,Infection,Dr. Patel,OPD,15,4,63437.67,Recovered,Male
+PT-00091,2024-04-13,Metro Care,South,Pediatrics,Infection,Dr. Nair,IPD,52,18,30555.14,Under Observation,Female
+PT-00092,2025-05-22,Sunrise Medical,South,Cardiology,Hypertension,Dr. Singh,Emergency,82,9,88736.11,Referred,Other
+PT-00093,2024-07-08,Central Health,West,Pediatrics,Infection,Dr. Reddy,Emergency,31,4,88731.17,Improved,Female
+PT-00094,2025-04-11,Sunrise Medical,North,General Medicine,Diabetes,Dr. Gupta,Emergency,55,11,22080.84,Referred,Male
+PT-00095,2025-11-26,City General,East,Orthopedics,Arthritis,Dr. Mehta,IPD,1,6,106047.76,Under Observation,Male
+PT-00096,2025-08-03,Metro Care,South,Oncology,Breast Cancer,Dr. Joshi,IPD,22,1,7808.24,Improved,Male
+PT-00097,2025-04-08,Green Valley Hospital,East,Cardiology,Coronary Artery Disease,Dr. Joshi,Emergency,85,11,96957.38,Under Observation,Female
+PT-00098,2024-11-04,Metro Care,West,Neurology,Epilepsy,Dr. Patel,Emergency,67,12,4093.42,Recovered,Male
+PT-00099,2024-12-31,Green Valley Hospital,North,Oncology,Breast Cancer,Dr. Singh,IPD,56,5,79975.61,Referred,Male
+PT-00100,2025-10-16,City General,East,General Medicine,Diabetes,Dr. Gupta,IPD,70,13,25276.45,Under Observation,Other
+PT-00101,2024-12-05,Green Valley Hospital,West,Orthopedics,Arthritis,Dr. Khan,Emergency,25,12,109463.46,Recovered,Other
+PT-00102,2024-05-05,Green Valley Hospital,West,Pediatrics,Dehydration,Dr. Nair,Emergency,37,20,42834.75,Recovered,Male
+PT-00103,2025-06-19,Metro Care,South,Oncology,Lymphoma,Dr. Khan,Emergency,37,5,19787.9,Recovered,Female
+PT-00104,2025-08-30,City General,North,Cardiology,Coronary Artery Disease,Dr. Mehta,Emergency,1,10,7311.99,Under Observation,Female
+PT-00105,2024-12-24,Metro Care,South,General Medicine,Diabetes,Dr. Patel,IPD,35,5,8363.49,Improved,Other
+PT-00106,2024-10-24,Sunrise Medical,North,Orthopedics,Arthritis,Dr. Mehta,Emergency,32,3,71263.92,Under Observation,Female
+PT-00107,2025-09-03,Metro Care,South,Oncology,Breast Cancer,Dr. Nair,Emergency,42,10,107431.45,Improved,Other
+PT-00108,2024-07-23,Metro Care,East,Orthopedics,Arthritis,Dr. Patel,Emergency,73,18,18443.66,Under Observation,Other
+PT-00109,2024-04-08,Sunrise Medical,West,Orthopedics,Arthritis,Dr. Reddy,Emergency,65,14,94432.67,Referred,Female
+PT-00110,2025-04-17,City General,North,Neurology,Epilepsy,Dr. Das,OPD,18,14,57319.93,Referred,Male
+PT-00111,2025-07-10,Central Health,East,Pediatrics,Dehydration,Dr. Sharma,Emergency,17,20,46340.56,Under Observation,Other
+PT-00112,2025-04-16,City General,North,Cardiology,Coronary Artery Disease,Dr. Sharma,Emergency,84,17,97379.02,Recovered,Female
+PT-00113,2025-05-08,Metro Care,North,Pediatrics,Asthma,Dr. Patel,IPD,75,19,99077.97,Recovered,Other
+PT-00114,2024-05-19,Sunrise Medical,South,Orthopedics,Back Pain,Dr. Khan,IPD,40,16,19437.85,Recovered,Female
+PT-00115,2024-01-01,Sunrise Medical,North,Pediatrics,Dehydration,Dr. Joshi,OPD,32,3,26082.24,Improved,Male
+PT-00116,2025-02-04,City General,North,Oncology,Breast Cancer,Dr. Khan,Emergency,62,15,100345.36,Improved,Male
+PT-00117,2025-11-04,Central Health,North,Pediatrics,Infection,Dr. Das,OPD,82,15,99048.16,Recovered,Male
+PT-00118,2025-06-07,Central Health,South,Orthopedics,Back Pain,Dr. Mehta,Emergency,38,6,79752.18,Referred,Other
+PT-00119,2025-02-04,Green Valley Hospital,North,Cardiology,Arrhythmia,Dr. Mehta,Emergency,55,9,60423.29,Improved,Male
+PT-00120,2024-01-12,Central Health,East,Neurology,Epilepsy,Dr. Sharma,IPD,84,13,16614.86,Under Observation,Male
+PT-00121,2024-10-10,City General,South,Neurology,Migraine,Dr. Iyer,IPD,65,15,57479.09,Improved,Female
+PT-00122,2024-06-27,Sunrise Medical,East,General Medicine,Anemia,Dr. Gupta,IPD,73,3,48398.36,Referred,Female
+PT-00123,2025-02-07,City General,West,General Medicine,Diabetes,Dr. Das,Emergency,78,10,35204.97,Improved,Other
+PT-00124,2024-09-22,Sunrise Medical,East,General Medicine,Anemia,Dr. Nair,IPD,45,17,93609.26,Under Observation,Male
+PT-00125,2024-08-25,City General,North,Cardiology,Hypertension,Dr. Mehta,IPD,61,6,102613.66,Referred,Male
+PT-00126,2025-01-28,Green Valley Hospital,North,General Medicine,Diabetes,Dr. Sharma,IPD,33,6,14888.24,Recovered,Male
+PT-00127,2025-09-13,City General,South,General Medicine,Diabetes,Dr. Iyer,OPD,58,12,54379.59,Under Observation,Male
+PT-00128,2024-09-15,Green Valley Hospital,West,General Medicine,Anemia,Dr. Gupta,Emergency,29,7,67885.02,Improved,Other
+PT-00129,2024-03-29,Central Health,North,Orthopedics,Arthritis,Dr. Gupta,IPD,13,7,98125.93,Improved,Male
+PT-00130,2025-08-04,Central Health,North,Orthopedics,Fracture,Dr. Iyer,OPD,83,14,44748.42,Under Observation,Male
+PT-00131,2024-12-26,Metro Care,South,Orthopedics,Back Pain,Dr. Patel,Emergency,55,17,99740.15,Under Observation,Male
+PT-00132,2024-11-01,City General,North,Pediatrics,Asthma,Dr. Mehta,OPD,7,17,17445.11,Referred,Male
+PT-00133,2025-02-03,Metro Care,North,Orthopedics,Arthritis,Dr. Rao,Emergency,10,9,110867.12,Improved,Other
+PT-00134,2024-02-28,Central Health,North,Pediatrics,Dehydration,Dr. Nair,Emergency,34,20,39188.12,Recovered,Male
+PT-00135,2024-03-01,Sunrise Medical,South,Neurology,Epilepsy,Dr. Joshi,IPD,43,11,33153.53,Recovered,Male
+PT-00136,2025-09-16,City General,East,Oncology,Breast Cancer,Dr. Patel,Emergency,77,19,97165.29,Recovered,Other
+PT-00137,2024-04-16,City General,West,Oncology,Breast Cancer,Dr. Joshi,OPD,84,2,34284.74,Referred,Female
+PT-00138,2024-01-22,City General,North,Oncology,Lung Cancer,Dr. Singh,IPD,78,8,94331.17,Under Observation,Other
+PT-00139,2024-02-23,Green Valley Hospital,West,General Medicine,Anemia,Dr. Reddy,OPD,56,16,4626.15,Under Observation,Other
+PT-00140,2025-01-11,Metro Care,South,Orthopedics,Fracture,Dr. Iyer,Emergency,8,20,53959.46,Improved,Male
+PT-00141,2025-07-03,Central Health,North,Cardiology,Arrhythmia,Dr. Sharma,IPD,32,14,3680.83,Recovered,Male
+PT-00142,2024-02-14,Metro Care,East,Cardiology,Hypertension,Dr. Nair,IPD,32,10,54030.32,Referred,Male
+PT-00143,2025-11-03,City General,North,Pediatrics,Infection,Dr. Khan,IPD,27,4,58747.41,Under Observation,Other
+PT-00144,2025-03-30,Metro Care,East,General Medicine,Flu,Dr. Joshi,Emergency,84,8,107972.72,Improved,Other
+PT-00145,2024-04-16,City General,East,Neurology,Epilepsy,Dr. Das,IPD,80,17,84488.17,Under Observation,Female
+PT-00146,2024-08-24,Metro Care,South,Cardiology,Hypertension,Dr. Patel,Emergency,19,17,109665.78,Recovered,Male
+PT-00147,2024-04-26,City General,West,General Medicine,Flu,Dr. Sharma,Emergency,36,15,78864.2,Under Observation,Female
+PT-00148,2025-01-28,Green Valley Hospital,North,Cardiology,Hypertension,Dr. Das,Emergency,57,20,35293.37,Recovered,Male
+PT-00149,2025-06-29,City General,East,Orthopedics,Arthritis,Dr. Sharma,IPD,45,14,24170.15,Recovered,Other
+PT-00150,2024-08-09,City General,East,Neurology,Epilepsy,Dr. Reddy,IPD,56,19,97703.63,Under Observation,Other
+PT-00151,2025-02-01,Metro Care,West,General Medicine,Diabetes,Dr. Das,IPD,73,18,97369.11,Referred,Male
+PT-00152,2024-05-15,City General,East,Oncology,Lung Cancer,Dr. Gupta,Emergency,11,8,90111.98,Improved,Other
+PT-00153,2025-09-22,Metro Care,East,Neurology,Epilepsy,Dr. Khan,IPD,33,2,69602.21,Recovered,Male
+PT-00154,2024-07-02,Green Valley Hospital,West,Neurology,Stroke,Dr. Sharma,Emergency,2,9,80141.24,Under Observation,Male
+PT-00155,2024-08-11,Green Valley Hospital,North,Neurology,Epilepsy,Dr. Nair,OPD,36,18,77434.81,Referred,Male
+PT-00156,2024-09-22,Green Valley Hospital,South,Oncology,Breast Cancer,Dr. Singh,IPD,23,9,32815.82,Improved,Other
+PT-00157,2024-07-07,Central Health,West,General Medicine,Diabetes,Dr. Nair,Emergency,6,2,29839.01,Improved,Male
+PT-00158,2025-11-25,Metro Care,North,General Medicine,Flu,Dr. Nair,OPD,45,1,117095.67,Recovered,Male
+PT-00159,2024-08-30,Sunrise Medical,East,Pediatrics,Infection,Dr. Nair,Emergency,54,3,15798.95,Recovered,Other
+PT-00160,2025-09-13,Metro Care,East,Oncology,Lung Cancer,Dr. Das,IPD,48,11,19311.84,Under Observation,Female
+PT-00161,2024-10-24,Sunrise Medical,North,Pediatrics,Asthma,Dr. Patel,IPD,28,2,21336.76,Referred,Other
+PT-00162,2025-12-30,Metro Care,South,General Medicine,Anemia,Dr. Das,IPD,5,19,62211.42,Improved,Female
+PT-00163,2025-08-01,Central Health,West,General Medicine,Diabetes,Dr. Joshi,IPD,16,8,114733.57,Recovered,Other
+PT-00164,2024-11-20,Metro Care,South,Oncology,Lymphoma,Dr. Nair,Emergency,32,15,64122.65,Referred,Male
+PT-00165,2025-12-10,Sunrise Medical,West,Neurology,Migraine,Dr. Reddy,Emergency,47,4,56058.99,Recovered,Female
+PT-00166,2025-10-31,Green Valley Hospital,South,Pediatrics,Dehydration,Dr. Mehta,Emergency,30,12,11482.14,Improved,Other
+PT-00167,2025-09-12,Metro Care,East,Orthopedics,Arthritis,Dr. Iyer,Emergency,16,5,81707.35,Recovered,Female
+PT-00168,2025-05-21,Sunrise Medical,South,Oncology,Lymphoma,Dr. Mehta,OPD,22,19,118031.61,Recovered,Female
+PT-00169,2024-04-13,Sunrise Medical,North,Neurology,Stroke,Dr. Das,OPD,22,16,86087.37,Recovered,Male
+PT-00170,2024-12-28,Sunrise Medical,West,Pediatrics,Dehydration,Dr. Reddy,IPD,31,14,110438.2,Referred,Male
+PT-00171,2024-04-20,City General,North,Neurology,Epilepsy,Dr. Reddy,Emergency,58,20,71998.67,Under Observation,Other
+PT-00172,2025-05-03,Sunrise Medical,South,Oncology,Lymphoma,Dr. Reddy,IPD,66,10,100589.55,Recovered,Male
+PT-00173,2025-01-23,Metro Care,West,Cardiology,Arrhythmia,Dr. Rao,IPD,76,15,72183.17,Referred,Male
+PT-00174,2025-07-31,Central Health,West,Orthopedics,Arthritis,Dr. Khan,Emergency,50,2,60461.98,Referred,Male
+PT-00175,2025-03-16,Central Health,East,Orthopedics,Fracture,Dr. Nair,IPD,41,7,98143.49,Recovered,Female
+PT-00176,2025-05-13,Green Valley Hospital,South,Neurology,Migraine,Dr. Rao,Emergency,34,9,16429.75,Recovered,Male
+PT-00177,2025-07-19,Central Health,South,General Medicine,Flu,Dr. Sharma,IPD,6,7,19067.87,Improved,Male
+PT-00178,2025-08-07,Green Valley Hospital,West,Oncology,Breast Cancer,Dr. Joshi,OPD,59,10,45921.02,Referred,Male
+PT-00179,2025-03-31,Green Valley Hospital,West,General Medicine,Anemia,Dr. Khan,OPD,18,4,110504.08,Referred,Other
+PT-00180,2024-08-15,City General,East,General Medicine,Diabetes,Dr. Rao,IPD,43,3,116291.65,Referred,Female
+PT-00181,2025-12-24,Metro Care,North,General Medicine,Anemia,Dr. Das,OPD,67,3,62759.18,Referred,Male
+PT-00182,2025-10-11,City General,South,Pediatrics,Dehydration,Dr. Rao,IPD,49,2,100922.12,Improved,Other
+PT-00183,2024-07-10,Green Valley Hospital,East,Orthopedics,Arthritis,Dr. Rao,OPD,82,16,57738.56,Recovered,Other
+PT-00184,2024-03-09,Green Valley Hospital,South,General Medicine,Anemia,Dr. Reddy,OPD,5,14,27667.22,Under Observation,Other
+PT-00185,2024-08-28,Metro Care,West,Neurology,Stroke,Dr. Joshi,IPD,24,19,47184.1,Referred,Male
+PT-00186,2025-09-04,Metro Care,West,Neurology,Stroke,Dr. Khan,OPD,29,13,59494.54,Recovered,Female
+PT-00187,2024-04-28,Sunrise Medical,West,Oncology,Lung Cancer,Dr. Iyer,IPD,15,14,40734.15,Referred,Other
+PT-00188,2025-05-15,Central Health,West,Oncology,Lymphoma,Dr. Gupta,OPD,4,16,17546.8,Referred,Female
+PT-00189,2024-03-03,Central Health,East,Pediatrics,Asthma,Dr. Khan,IPD,41,14,107052.75,Under Observation,Female
+PT-00190,2024-10-01,Green Valley Hospital,South,Oncology,Lung Cancer,Dr. Iyer,IPD,6,2,49344.84,Referred,Female
+PT-00191,2025-07-02,Sunrise Medical,North,Oncology,Breast Cancer,Dr. Nair,IPD,43,6,69769.42,Improved,Other
+PT-00192,2025-01-23,City General,East,Pediatrics,Asthma,Dr. Iyer,IPD,9,1,114157.73,Recovered,Other
+PT-00193,2025-07-02,Green Valley Hospital,South,Orthopedics,Arthritis,Dr. Khan,OPD,48,6,65418.04,Referred,Female
+PT-00194,2024-02-06,City General,North,Orthopedics,Back Pain,Dr. Joshi,Emergency,63,1,88666.79,Recovered,Male
+PT-00195,2024-02-04,Metro Care,North,Neurology,Epilepsy,Dr. Das,IPD,52,8,5348.71,Improved,Other
+PT-00196,2025-12-21,Green Valley Hospital,North,Neurology,Migraine,Dr. Sharma,IPD,70,17,11491.93,Improved,Male
+PT-00197,2025-09-12,Metro Care,East,General Medicine,Anemia,Dr. Das,IPD,3,7,95632.85,Referred,Female
+PT-00198,2025-04-27,Green Valley Hospital,East,Oncology,Breast Cancer,Dr. Das,OPD,29,19,14212.31,Under Observation,Other
+PT-00199,2025-06-02,Sunrise Medical,West,Neurology,Epilepsy,Dr. Sharma,Emergency,51,18,35919.7,Referred,Other
+PT-00200,2024-01-26,Green Valley Hospital,South,General Medicine,Diabetes,Dr. Mehta,Emergency,62,19,55641.77,Recovered,Other
+PT-00201,2024-04-07,Central Health,South,Neurology,Epilepsy,Dr. Singh,Emergency,76,3,19393.12,Improved,Male
+PT-00202,2025-06-19,Central Health,South,Orthopedics,Arthritis,Dr. Sharma,Emergency,33,16,74937.4,Under Observation,Female
+PT-00203,2024-11-25,Central Health,West,General Medicine,Flu,Dr. Sharma,Emergency,27,2,100533.0,Under Observation,Other
+PT-00204,2024-11-25,Green Valley Hospital,West,Oncology,Lung Cancer,Dr. Joshi,IPD,11,8,115238.35,Recovered,Female
+PT-00205,2024-06-14,Central Health,North,General Medicine,Diabetes,Dr. Rao,OPD,57,1,46643.11,Recovered,Male
+PT-00206,2025-05-13,Sunrise Medical,West,Oncology,Lung Cancer,Dr. Das,OPD,38,17,22559.85,Recovered,Female
+PT-00207,2025-06-19,Metro Care,East,Neurology,Stroke,Dr. Nair,IPD,22,9,110831.5,Improved,Female
+PT-00208,2025-01-15,Central Health,East,Pediatrics,Dehydration,Dr. Mehta,Emergency,27,20,26524.27,Referred,Other
+PT-00209,2024-01-11,Metro Care,West,General Medicine,Diabetes,Dr. Rao,OPD,61,16,21797.99,Recovered,Male
+PT-00210,2025-07-04,Green Valley Hospital,East,Neurology,Stroke,Dr. Patel,OPD,80,4,24551.75,Under Observation,Other
+PT-00211,2024-08-19,Metro Care,North,Orthopedics,Fracture,Dr. Singh,Emergency,37,18,43678.2,Under Observation,Other
+PT-00212,2024-09-17,Central Health,South,General Medicine,Flu,Dr. Patel,IPD,20,13,45654.79,Recovered,Other
+PT-00213,2024-04-14,Sunrise Medical,West,Orthopedics,Arthritis,Dr. Iyer,IPD,76,19,23453.22,Referred,Other
+PT-00214,2024-06-21,City General,South,Pediatrics,Dehydration,Dr. Singh,OPD,79,7,109334.49,Improved,Male
+PT-00215,2024-03-20,City General,South,Orthopedics,Arthritis,Dr. Joshi,Emergency,55,11,105267.16,Under Observation,Female
+PT-00216,2025-07-27,Green Valley Hospital,West,Neurology,Stroke,Dr. Das,IPD,61,8,91800.87,Referred,Female
+PT-00217,2024-08-07,Sunrise Medical,East,Pediatrics,Infection,Dr. Reddy,OPD,56,20,64855.55,Under Observation,Female
+PT-00218,2025-03-21,Metro Care,South,General Medicine,Flu,Dr. Sharma,Emergency,60,18,83030.69,Referred,Other
+PT-00219,2025-01-26,Metro Care,South,Oncology,Breast Cancer,Dr. Reddy,OPD,26,7,74994.47,Under Observation,Female
+PT-00220,2024-12-02,City General,East,Pediatrics,Asthma,Dr. Khan,IPD,2,10,3159.71,Referred,Male
+PT-00221,2024-02-14,Metro Care,East,General Medicine,Flu,Dr. Gupta,OPD,74,13,77896.7,Recovered,Other
+PT-00222,2024-06-26,Green Valley Hospital,North,Oncology,Lymphoma,Dr. Sharma,Emergency,4,16,76788.21,Improved,Other
+PT-00223,2024-03-25,Green Valley Hospital,North,General Medicine,Diabetes,Dr. Sharma,Emergency,82,5,104832.3,Recovered,Female
+PT-00224,2025-11-01,Central Health,North,Cardiology,Arrhythmia,Dr. Iyer,IPD,41,7,35103.68,Improved,Other
+PT-00225,2025-03-02,City General,North,General Medicine,Flu,Dr. Singh,IPD,19,13,63170.0,Referred,Male
+PT-00226,2024-07-22,Central Health,West,Orthopedics,Arthritis,Dr. Rao,IPD,1,20,7729.74,Referred,Female
+PT-00227,2025-08-04,City General,West,Pediatrics,Infection,Dr. Patel,OPD,12,15,16331.46,Improved,Other
+PT-00228,2024-06-22,City General,South,Cardiology,Hypertension,Dr. Gupta,Emergency,59,1,39806.4,Recovered,Other
+PT-00229,2024-05-15,Metro Care,North,Orthopedics,Arthritis,Dr. Das,IPD,37,7,100883.73,Improved,Female
+PT-00230,2024-07-11,Metro Care,South,Orthopedics,Back Pain,Dr. Rao,Emergency,34,8,39576.07,Under Observation,Female
+PT-00231,2024-12-23,Central Health,West,Cardiology,Coronary Artery Disease,Dr. Gupta,IPD,22,12,44230.49,Recovered,Other
+PT-00232,2025-12-20,Green Valley Hospital,East,Oncology,Breast Cancer,Dr. Gupta,IPD,37,7,65708.98,Improved,Female
+PT-00233,2024-04-02,Central Health,South,General Medicine,Anemia,Dr. Khan,OPD,60,9,67314.32,Referred,Male
+PT-00234,2025-05-01,Sunrise Medical,West,Cardiology,Arrhythmia,Dr. Nair,Emergency,48,6,79854.03,Under Observation,Other
+PT-00235,2025-10-06,Metro Care,North,Pediatrics,Asthma,Dr. Rao,Emergency,61,4,40378.72,Referred,Female
+PT-00236,2024-11-09,Sunrise Medical,West,General Medicine,Diabetes,Dr. Joshi,OPD,3,12,24485.6,Under Observation,Other
+PT-00237,2025-02-12,Green Valley Hospital,South,Oncology,Lymphoma,Dr. Khan,IPD,48,14,70175.91,Referred,Female
+PT-00238,2025-06-03,City General,West,General Medicine,Flu,Dr. Das,Emergency,74,8,37770.36,Under Observation,Other
+PT-00239,2025-09-03,Central Health,South,Cardiology,Hypertension,Dr. Nair,OPD,17,10,62684.01,Referred,Male
+PT-00240,2024-12-20,Green Valley Hospital,West,Cardiology,Coronary Artery Disease,Dr. Rao,Emergency,1,5,95661.45,Improved,Male
+PT-00241,2024-08-29,Sunrise Medical,West,Orthopedics,Arthritis,Dr. Patel,IPD,32,6,38634.39,Improved,Other
+PT-00242,2024-12-18,City General,West,Pediatrics,Infection,Dr. Joshi,IPD,51,6,3081.01,Improved,Female
+PT-00243,2024-04-08,Green Valley Hospital,South,General Medicine,Flu,Dr. Iyer,OPD,52,8,100183.27,Referred,Female
+PT-00244,2025-02-07,Central Health,North,General Medicine,Anemia,Dr. Iyer,Emergency,76,20,105040.35,Recovered,Male
+PT-00245,2025-01-05,Metro Care,North,Pediatrics,Asthma,Dr. Nair,IPD,51,12,92721.66,Recovered,Other
+PT-00246,2024-08-04,Metro Care,West,Orthopedics,Fracture,Dr. Patel,Emergency,50,2,61244.09,Improved,Female
+PT-00247,2024-02-05,Metro Care,West,Orthopedics,Arthritis,Dr. Rao,OPD,51,16,39053.32,Recovered,Female
+PT-00248,2025-11-02,Green Valley Hospital,North,Cardiology,Coronary Artery Disease,Dr. Rao,Emergency,17,4,83112.71,Under Observation,Other
+PT-00249,2025-03-08,City General,East,Oncology,Breast Cancer,Dr. Das,Emergency,82,13,59621.38,Recovered,Other
+PT-00250,2025-12-30,Metro Care,East,Oncology,Lymphoma,Dr. Patel,OPD,55,16,46306.97,Under Observation,Other
+PT-00251,2024-09-21,Sunrise Medical,West,Cardiology,Hypertension,Dr. Das,OPD,60,19,3317.42,Referred,Male
+PT-00252,2025-09-05,Metro Care,East,Cardiology,Coronary Artery Disease,Dr. Das,Emergency,38,2,56579.46,Recovered,Other
+PT-00253,2024-01-18,Green Valley Hospital,East,Neurology,Migraine,Dr. Khan,IPD,5,14,36955.66,Recovered,Female
+PT-00254,2024-09-11,Sunrise Medical,North,General Medicine,Diabetes,Dr. Joshi,OPD,17,13,64924.05,Improved,Other
+PT-00255,2025-04-14,Central Health,South,Oncology,Lung Cancer,Dr. Reddy,IPD,73,12,107394.21,Under Observation,Male
+PT-00256,2025-09-15,City General,West,Cardiology,Coronary Artery Disease,Dr. Joshi,IPD,11,5,46303.45,Referred,Other
+PT-00257,2024-07-07,Metro Care,North,General Medicine,Flu,Dr. Das,OPD,25,1,52147.26,Referred,Female
+PT-00258,2025-12-11,City General,East,Pediatrics,Dehydration,Dr. Nair,Emergency,28,8,65851.02,Under Observation,Female
+PT-00259,2025-05-28,City General,West,General Medicine,Anemia,Dr. Rao,IPD,37,9,93951.3,Referred,Male
+PT-00260,2025-11-03,Sunrise Medical,East,Oncology,Breast Cancer,Dr. Khan,Emergency,77,14,4699.48,Referred,Male
+PT-00261,2024-08-14,City General,East,Orthopedics,Fracture,Dr. Reddy,IPD,78,11,4623.57,Under Observation,Other
+PT-00262,2025-02-02,Green Valley Hospital,North,Oncology,Lymphoma,Dr. Iyer,Emergency,41,18,72439.61,Referred,Female
+PT-00263,2024-08-03,Central Health,South,Orthopedics,Arthritis,Dr. Gupta,Emergency,33,16,102886.83,Under Observation,Male
+PT-00264,2025-07-28,Metro Care,North,General Medicine,Anemia,Dr. Singh,IPD,68,16,116207.52,Referred,Female
+PT-00265,2024-01-31,Sunrise Medical,South,Neurology,Epilepsy,Dr. Nair,Emergency,73,15,55551.15,Under Observation,Female
+PT-00266,2024-08-28,Green Valley Hospital,South,Cardiology,Coronary Artery Disease,Dr. Das,IPD,16,16,67881.64,Recovered,Female
+PT-00267,2024-10-23,Sunrise Medical,South,Orthopedics,Fracture,Dr. Reddy,Emergency,71,19,119075.38,Under Observation,Female
+PT-00268,2024-11-23,Metro Care,North,Orthopedics,Arthritis,Dr. Gupta,IPD,82,9,108303.92,Referred,Other
+PT-00269,2025-05-21,Green Valley Hospital,East,Pediatrics,Dehydration,Dr. Mehta,OPD,23,13,48580.37,Under Observation,Female
+PT-00270,2025-11-02,Sunrise Medical,North,Cardiology,Arrhythmia,Dr. Das,IPD,84,15,100009.29,Under Observation,Female
+PT-00271,2024-08-17,Sunrise Medical,North,Oncology,Breast Cancer,Dr. Nair,IPD,53,20,77278.98,Recovered,Female
+PT-00272,2025-12-01,City General,East,Pediatrics,Asthma,Dr. Sharma,IPD,77,16,22058.92,Under Observation,Other
+PT-00273,2025-04-13,Metro Care,South,Pediatrics,Asthma,Dr. Rao,Emergency,26,6,102411.31,Referred,Male
+PT-00274,2025-08-14,Green Valley Hospital,West,Neurology,Migraine,Dr. Singh,IPD,78,7,107597.36,Under Observation,Male
+PT-00275,2025-09-10,Metro Care,South,Orthopedics,Arthritis,Dr. Singh,Emergency,9,4,61275.26,Recovered,Other
+PT-00276,2025-04-26,Green Valley Hospital,North,Cardiology,Arrhythmia,Dr. Das,Emergency,69,17,82032.5,Recovered,Other
+PT-00277,2025-03-25,Green Valley Hospital,North,Pediatrics,Dehydration,Dr. Khan,Emergency,6,1,118732.04,Referred,Female
+PT-00278,2025-03-14,City General,North,General Medicine,Anemia,Dr. Rao,Emergency,75,15,76439.01,Recovered,Other
+PT-00279,2024-05-25,Sunrise Medical,West,Orthopedics,Arthritis,Dr. Singh,Emergency,13,11,51014.93,Referred,Other
+PT-00280,2024-09-07,Metro Care,East,General Medicine,Diabetes,Dr. Khan,IPD,57,16,56343.44,Referred,Female
+PT-00281,2024-02-06,Sunrise Medical,South,General Medicine,Flu,Dr. Joshi,Emergency,4,20,69267.16,Improved,Female
+PT-00282,2024-06-11,Central Health,East,Pediatrics,Infection,Dr. Mehta,IPD,57,10,86371.87,Referred,Male
+PT-00283,2024-10-26,Green Valley Hospital,East,General Medicine,Anemia,Dr. Gupta,OPD,4,20,17604.99,Improved,Other
+PT-00284,2025-01-07,Central Health,West,Neurology,Migraine,Dr. Mehta,IPD,22,9,71147.59,Referred,Other
+PT-00285,2025-06-19,Metro Care,West,Orthopedics,Back Pain,Dr. Mehta,IPD,22,11,102681.73,Under Observation,Male
+PT-00286,2024-12-16,Sunrise Medical,East,Oncology,Lung Cancer,Dr. Singh,OPD,20,3,4172.33,Referred,Other
+PT-00287,2025-05-25,Green Valley Hospital,North,General Medicine,Diabetes,Dr. Reddy,IPD,30,12,78874.61,Improved,Female
+PT-00288,2024-12-03,Central Health,North,General Medicine,Diabetes,Dr. Khan,IPD,69,4,49322.72,Recovered,Male
+PT-00289,2024-09-19,Sunrise Medical,South,Oncology,Lymphoma,Dr. Singh,IPD,59,8,63946.48,Improved,Male
+PT-00290,2024-07-13,City General,South,Pediatrics,Infection,Dr. Joshi,Emergency,8,3,67357.14,Improved,Male
+PT-00291,2025-04-20,City General,North,Orthopedics,Back Pain,Dr. Iyer,IPD,10,16,91997.46,Improved,Female
+PT-00292,2024-04-12,Central Health,South,Cardiology,Coronary Artery Disease,Dr. Nair,Emergency,39,7,12297.88,Recovered,Other
+PT-00293,2025-10-20,Sunrise Medical,West,Oncology,Breast Cancer,Dr. Sharma,Emergency,53,15,87097.82,Referred,Female
+PT-00294,2025-06-10,Metro Care,East,General Medicine,Diabetes,Dr. Khan,IPD,32,16,41115.13,Referred,Female
+PT-00295,2024-04-24,Sunrise Medical,West,General Medicine,Anemia,Dr. Sharma,Emergency,66,15,61609.82,Under Observation,Female
+PT-00296,2025-11-20,Metro Care,North,Orthopedics,Fracture,Dr. Mehta,Emergency,82,14,10203.24,Improved,Male
+PT-00297,2024-11-08,Metro Care,West,Cardiology,Hypertension,Dr. Patel,IPD,39,17,27552.93,Improved,Other
+PT-00298,2025-02-09,Sunrise Medical,South,General Medicine,Diabetes,Dr. Nair,IPD,21,7,40542.44,Referred,Other
+PT-00299,2024-10-02,Sunrise Medical,East,Oncology,Lymphoma,Dr. Mehta,Emergency,48,14,72439.48,Improved,Female
+PT-00300,2025-04-05,Metro Care,West,Neurology,Stroke,Dr. Nair,Emergency,54,11,44087.19,Recovered,Female
+PT-00301,2025-04-12,Metro Care,North,Cardiology,Coronary Artery Disease,Dr. Reddy,OPD,27,5,44049.41,Referred,Female
+PT-00302,2024-11-29,Central Health,South,Neurology,Migraine,Dr. Singh,IPD,65,13,40316.88,Under Observation,Female
+PT-00303,2025-05-06,Central Health,West,Cardiology,Hypertension,Dr. Sharma,IPD,50,11,31068.69,Under Observation,Male
+PT-00304,2024-04-13,City General,East,Neurology,Stroke,Dr. Khan,IPD,48,2,71368.44,Under Observation,Female
+PT-00305,2024-11-28,Green Valley Hospital,South,Cardiology,Coronary Artery Disease,Dr. Rao,IPD,39,3,18278.46,Improved,Other
+PT-00306,2025-07-13,Metro Care,East,Cardiology,Coronary Artery Disease,Dr. Reddy,OPD,18,19,31314.13,Recovered,Other
+PT-00307,2025-04-01,Sunrise Medical,South,General Medicine,Anemia,Dr. Iyer,Emergency,30,12,39390.45,Under Observation,Female
+PT-00308,2024-09-18,Central Health,North,Neurology,Migraine,Dr. Rao,OPD,83,9,82126.08,Under Observation,Female
+PT-00309,2024-03-02,Central Health,East,Oncology,Lung Cancer,Dr. Sharma,IPD,56,17,96276.4,Recovered,Other
+PT-00310,2024-12-07,City General,North,Neurology,Stroke,Dr. Nair,OPD,72,19,60311.11,Recovered,Other
+PT-00311,2025-08-10,Green Valley Hospital,South,Orthopedics,Back Pain,Dr. Patel,IPD,56,3,101940.17,Referred,Female
+PT-00312,2024-03-15,Sunrise Medical,East,Oncology,Lymphoma,Dr. Mehta,IPD,56,11,20384.12,Recovered,Female
+PT-00313,2024-01-20,City General,South,Pediatrics,Infection,Dr. Iyer,Emergency,20,13,3246.59,Referred,Male
+PT-00314,2025-04-13,Sunrise Medical,East,Pediatrics,Dehydration,Dr. Reddy,IPD,20,18,92714.01,Improved,Male
+PT-00315,2025-06-30,Central Health,North,Orthopedics,Arthritis,Dr. Rao,IPD,45,1,23836.44,Recovered,Female
+PT-00316,2024-11-06,Sunrise Medical,West,Neurology,Migraine,Dr. Khan,OPD,28,7,79834.63,Referred,Male
+PT-00317,2024-01-27,Green Valley Hospital,South,Orthopedics,Arthritis,Dr. Das,OPD,58,13,16965.44,Under Observation,Female
+PT-00318,2024-05-07,City General,South,Orthopedics,Fracture,Dr. Joshi,IPD,67,19,93090.59,Recovered,Male
+PT-00319,2025-01-01,Metro Care,West,Orthopedics,Fracture,Dr. Singh,OPD,12,20,113031.75,Referred,Female
+PT-00320,2024-01-17,City General,West,Neurology,Stroke,Dr. Das,Emergency,13,15,15659.1,Referred,Female
+PT-00321,2024-08-22,City General,West,Neurology,Migraine,Dr. Mehta,OPD,36,10,53512.49,Referred,Male
+PT-00322,2024-05-11,Central Health,South,Orthopedics,Fracture,Dr. Rao,IPD,61,1,23339.61,Recovered,Male
+PT-00323,2025-01-15,Central Health,West,Pediatrics,Asthma,Dr. Rao,Emergency,23,10,104295.54,Improved,Other
+PT-00324,2025-01-08,City General,South,Orthopedics,Back Pain,Dr. Sharma,Emergency,27,6,97606.57,Referred,Female
+PT-00325,2025-09-28,Metro Care,North,General Medicine,Flu,Dr. Sharma,Emergency,4,9,109305.25,Under Observation,Male
+PT-00326,2025-07-06,Green Valley Hospital,South,General Medicine,Diabetes,Dr. Rao,OPD,2,2,109845.29,Referred,Male
+PT-00327,2025-05-02,Green Valley Hospital,West,Cardiology,Coronary Artery Disease,Dr. Joshi,Emergency,18,4,118612.5,Recovered,Female
+PT-00328,2024-05-11,Metro Care,East,Oncology,Lung Cancer,Dr. Nair,IPD,13,9,108197.01,Under Observation,Female
+PT-00329,2025-06-11,Sunrise Medical,South,General Medicine,Anemia,Dr. Singh,IPD,11,8,25563.73,Recovered,Other
+PT-00330,2024-09-12,Sunrise Medical,East,Oncology,Lung Cancer,Dr. Rao,IPD,85,4,106712.86,Referred,Female
+PT-00331,2025-06-13,Central Health,East,General Medicine,Flu,Dr. Rao,Emergency,55,17,81031.87,Referred,Other
+PT-00332,2025-01-29,City General,South,Orthopedics,Back Pain,Dr. Rao,OPD,19,2,89028.21,Recovered,Male
+PT-00333,2025-05-07,Green Valley Hospital,East,Orthopedics,Arthritis,Dr. Singh,IPD,74,19,40397.55,Under Observation,Female
+PT-00334,2025-03-26,City General,East,Orthopedics,Arthritis,Dr. Gupta,IPD,44,18,75504.23,Referred,Male
+PT-00335,2025-07-16,Green Valley Hospital,North,Neurology,Epilepsy,Dr. Gupta,Emergency,67,16,97321.15,Referred,Male
+PT-00336,2024-05-09,City General,South,Neurology,Epilepsy,Dr. Mehta,OPD,16,18,77969.39,Referred,Male
+PT-00337,2024-03-25,Central Health,South,Neurology,Epilepsy,Dr. Das,IPD,25,18,55676.37,Improved,Other
+PT-00338,2025-06-22,Central Health,South,Orthopedics,Fracture,Dr. Nair,IPD,68,12,25844.56,Recovered,Other
+PT-00339,2024-06-19,Metro Care,South,Neurology,Stroke,Dr. Patel,IPD,22,17,29574.77,Improved,Other
+PT-00340,2025-03-10,Sunrise Medical,East,Orthopedics,Back Pain,Dr. Sharma,Emergency,38,20,113207.56,Under Observation,Other
+PT-00341,2024-11-03,City General,North,Oncology,Lung Cancer,Dr. Khan,IPD,72,5,57490.49,Referred,Male
+PT-00342,2024-03-01,Green Valley Hospital,South,General Medicine,Anemia,Dr. Rao,Emergency,21,3,72293.23,Improved,Female
+PT-00343,2024-07-17,Sunrise Medical,East,Orthopedics,Back Pain,Dr. Patel,OPD,36,19,51733.59,Improved,Female
+PT-00344,2024-07-29,Green Valley Hospital,South,Cardiology,Arrhythmia,Dr. Gupta,Emergency,42,5,89409.46,Recovered,Other
+PT-00345,2025-10-05,Central Health,West,Cardiology,Arrhythmia,Dr. Singh,IPD,57,4,39061.37,Referred,Male
+PT-00346,2024-03-13,Metro Care,East,Pediatrics,Dehydration,Dr. Sharma,Emergency,33,5,74179.19,Recovered,Other
+PT-00347,2024-10-25,Sunrise Medical,North,Oncology,Lung Cancer,Dr. Patel,IPD,78,16,71234.98,Referred,Male
+PT-00348,2025-03-07,City General,North,General Medicine,Flu,Dr. Khan,IPD,36,14,100813.32,Referred,Other
+PT-00349,2024-12-31,City General,North,Pediatrics,Infection,Dr. Patel,IPD,63,9,51808.33,Improved,Other
+PT-00350,2024-04-16,Green Valley Hospital,West,Oncology,Breast Cancer,Dr. Nair,IPD,49,9,71952.42,Recovered,Other
+PT-00351,2025-08-12,City General,North,Cardiology,Arrhythmia,Dr. Singh,Emergency,75,4,100989.16,Under Observation,Female
+PT-00352,2025-04-16,Central Health,North,General Medicine,Anemia,Dr. Das,IPD,56,15,7184.13,Recovered,Male
+PT-00353,2024-04-11,Metro Care,West,Pediatrics,Asthma,Dr. Sharma,IPD,59,11,5336.97,Referred,Female
+PT-00354,2024-10-10,Green Valley Hospital,North,General Medicine,Flu,Dr. Iyer,Emergency,82,8,43904.47,Referred,Male
+PT-00355,2025-10-25,Metro Care,West,Orthopedics,Back Pain,Dr. Iyer,OPD,64,18,93070.05,Recovered,Female
+PT-00356,2024-11-20,Metro Care,North,Neurology,Stroke,Dr. Reddy,OPD,82,8,65742.59,Under Observation,Female
+PT-00357,2024-07-26,Metro Care,West,Pediatrics,Infection,Dr. Iyer,Emergency,57,13,77638.31,Referred,Male
+PT-00358,2025-08-18,Metro Care,East,Orthopedics,Arthritis,Dr. Joshi,IPD,23,7,4371.46,Under Observation,Other
+PT-00359,2025-12-29,Central Health,West,General Medicine,Diabetes,Dr. Khan,OPD,44,3,25837.8,Referred,Female
+PT-00360,2025-09-20,Central Health,North,Orthopedics,Arthritis,Dr. Iyer,OPD,57,10,14676.06,Recovered,Male
+PT-00361,2024-01-27,Green Valley Hospital,South,Pediatrics,Asthma,Dr. Reddy,OPD,32,9,80933.76,Improved,Female
+PT-00362,2024-09-06,City General,West,General Medicine,Diabetes,Dr. Mehta,Emergency,72,10,19581.76,Improved,Female
+PT-00363,2025-01-31,Metro Care,East,Orthopedics,Back Pain,Dr. Khan,Emergency,48,19,70755.23,Referred,Male
+PT-00364,2024-11-25,Sunrise Medical,South,Neurology,Stroke,Dr. Patel,IPD,61,5,44456.22,Referred,Male
+PT-00365,2024-08-17,Green Valley Hospital,East,Pediatrics,Asthma,Dr. Nair,OPD,59,18,87112.48,Under Observation,Female
+PT-00366,2024-01-23,Central Health,West,Pediatrics,Infection,Dr. Joshi,IPD,8,6,10097.29,Referred,Female
+PT-00367,2024-03-07,Metro Care,East,General Medicine,Diabetes,Dr. Reddy,OPD,77,12,9993.78,Under Observation,Female
+PT-00368,2025-11-08,Green Valley Hospital,East,General Medicine,Diabetes,Dr. Joshi,IPD,39,7,118379.27,Referred,Male
+PT-00369,2025-07-06,Central Health,East,Pediatrics,Dehydration,Dr. Sharma,IPD,7,5,113686.46,Referred,Other
+PT-00370,2025-02-27,Sunrise Medical,South,Cardiology,Hypertension,Dr. Singh,IPD,23,17,74627.43,Improved,Male
+PT-00371,2024-04-01,City General,West,General Medicine,Flu,Dr. Nair,IPD,50,11,88118.39,Under Observation,Female
+PT-00372,2024-07-06,City General,East,General Medicine,Flu,Dr. Iyer,OPD,56,11,18774.87,Referred,Female
+PT-00373,2024-08-20,Metro Care,North,Cardiology,Hypertension,Dr. Iyer,Emergency,13,7,33109.4,Referred,Male
+PT-00374,2025-11-30,Metro Care,North,Pediatrics,Asthma,Dr. Rao,OPD,68,2,117886.19,Recovered,Male
+PT-00375,2025-07-30,Metro Care,North,Neurology,Epilepsy,Dr. Rao,OPD,82,19,38486.01,Under Observation,Male
+PT-00376,2025-11-30,Sunrise Medical,East,Pediatrics,Asthma,Dr. Nair,OPD,57,4,117153.49,Improved,Other
+PT-00377,2025-07-04,City General,East,Orthopedics,Arthritis,Dr. Khan,OPD,45,2,6065.15,Improved,Other
+PT-00378,2024-07-16,Central Health,South,Pediatrics,Asthma,Dr. Nair,Emergency,59,16,108277.1,Under Observation,Female
+PT-00379,2024-09-09,Metro Care,South,Cardiology,Arrhythmia,Dr. Singh,Emergency,25,11,67649.27,Under Observation,Male
+PT-00380,2025-11-06,Central Health,North,Neurology,Migraine,Dr. Joshi,OPD,85,16,110201.73,Referred,Other
+PT-00381,2025-02-07,Central Health,South,Pediatrics,Dehydration,Dr. Khan,Emergency,18,17,85009.19,Under Observation,Male
+PT-00382,2025-01-21,City General,West,Neurology,Stroke,Dr. Sharma,Emergency,14,14,52592.51,Referred,Other
+PT-00383,2024-10-21,City General,North,Oncology,Lymphoma,Dr. Singh,OPD,40,16,48185.02,Improved,Other
+PT-00384,2024-02-18,Metro Care,West,Neurology,Stroke,Dr. Singh,Emergency,69,1,8134.83,Recovered,Other
+PT-00385,2025-06-04,Metro Care,North,Oncology,Lymphoma,Dr. Singh,OPD,59,6,62234.04,Improved,Male
+PT-00386,2025-05-22,Sunrise Medical,North,General Medicine,Flu,Dr. Sharma,Emergency,27,7,11073.21,Recovered,Female
+PT-00387,2024-06-30,Green Valley Hospital,South,Cardiology,Hypertension,Dr. Iyer,Emergency,6,11,80002.32,Improved,Male
+PT-00388,2025-03-08,Central Health,East,Pediatrics,Asthma,Dr. Singh,IPD,35,9,75557.24,Under Observation,Other
+PT-00389,2024-10-11,Sunrise Medical,West,Cardiology,Coronary Artery Disease,Dr. Khan,IPD,2,13,99267.7,Under Observation,Male
+PT-00390,2024-03-13,City General,North,General Medicine,Flu,Dr. Rao,Emergency,9,8,17644.37,Improved,Other
+PT-00391,2025-11-28,Green Valley Hospital,East,Neurology,Migraine,Dr. Joshi,Emergency,37,9,113361.62,Referred,Male
+PT-00392,2024-03-29,Central Health,West,Cardiology,Coronary Artery Disease,Dr. Singh,OPD,67,7,99188.1,Recovered,Female
+PT-00393,2025-02-01,Sunrise Medical,North,Oncology,Breast Cancer,Dr. Reddy,OPD,31,2,15590.28,Under Observation,Other
+PT-00394,2025-09-03,City General,South,Neurology,Epilepsy,Dr. Singh,IPD,41,15,89255.69,Recovered,Other
+PT-00395,2024-06-28,Metro Care,West,Cardiology,Hypertension,Dr. Singh,IPD,8,9,42608.33,Under Observation,Female
+PT-00396,2024-07-07,Sunrise Medical,East,Orthopedics,Arthritis,Dr. Gupta,IPD,57,8,61907.37,Recovered,Female
+PT-00397,2025-07-24,Sunrise Medical,South,Cardiology,Hypertension,Dr. Joshi,Emergency,8,10,73195.06,Recovered,Other
+PT-00398,2025-09-25,Sunrise Medical,East,Cardiology,Coronary Artery Disease,Dr. Iyer,OPD,19,1,63370.56,Recovered,Other
+PT-00399,2024-02-29,Green Valley Hospital,North,Orthopedics,Fracture,Dr. Singh,IPD,5,19,47292.57,Recovered,Male
+PT-00400,2024-10-16,Central Health,West,General Medicine,Flu,Dr. Mehta,IPD,31,13,112622.29,Under Observation,Other
+PT-00401,2025-05-05,Sunrise Medical,West,Neurology,Epilepsy,Dr. Joshi,Emergency,29,15,117665.4,Improved,Female
+PT-00402,2024-09-20,Sunrise Medical,East,General Medicine,Anemia,Dr. Reddy,OPD,56,13,22986.5,Referred,Male
+PT-00403,2024-08-20,Green Valley Hospital,South,Cardiology,Coronary Artery Disease,Dr. Gupta,Emergency,27,18,50718.65,Under Observation,Female
+PT-00404,2025-02-01,Green Valley Hospital,East,Oncology,Lung Cancer,Dr. Iyer,Emergency,52,15,88680.29,Improved,Other
+PT-00405,2025-08-05,Sunrise Medical,East,Pediatrics,Asthma,Dr. Mehta,IPD,53,7,31405.84,Referred,Other
+PT-00406,2024-04-21,Central Health,West,Neurology,Migraine,Dr. Khan,IPD,53,16,48657.47,Recovered,Male
+PT-00407,2025-11-06,Green Valley Hospital,West,Orthopedics,Arthritis,Dr. Rao,Emergency,4,6,67323.94,Improved,Female
+PT-00408,2024-06-08,Green Valley Hospital,South,Pediatrics,Dehydration,Dr. Rao,Emergency,41,19,22750.04,Under Observation,Male
+PT-00409,2024-11-19,Central Health,North,General Medicine,Diabetes,Dr. Gupta,OPD,9,16,92107.88,Recovered,Male
+PT-00410,2024-11-16,Metro Care,South,Cardiology,Hypertension,Dr. Reddy,OPD,28,3,41452.26,Referred,Male
+PT-00411,2025-04-02,Green Valley Hospital,East,Neurology,Stroke,Dr. Reddy,OPD,38,19,109336.36,Referred,Male
+PT-00412,2024-06-16,Green Valley Hospital,North,Pediatrics,Asthma,Dr. Joshi,IPD,53,5,108346.0,Improved,Other
+PT-00413,2025-12-07,Sunrise Medical,North,Pediatrics,Dehydration,Dr. Gupta,OPD,57,9,57674.2,Recovered,Male
+PT-00414,2024-06-23,City General,East,Orthopedics,Arthritis,Dr. Mehta,IPD,74,16,58055.54,Improved,Female
+PT-00415,2024-12-18,Metro Care,North,Cardiology,Coronary Artery Disease,Dr. Iyer,OPD,23,19,113725.98,Improved,Other
+PT-00416,2024-04-23,Sunrise Medical,East,Neurology,Stroke,Dr. Khan,IPD,11,5,48749.85,Referred,Other
+PT-00417,2025-03-03,Sunrise Medical,East,Oncology,Breast Cancer,Dr. Khan,OPD,66,19,75568.81,Referred,Other
+PT-00418,2024-02-23,Sunrise Medical,East,Cardiology,Coronary Artery Disease,Dr. Khan,Emergency,56,6,39931.69,Referred,Male
+PT-00419,2025-11-06,City General,East,Neurology,Stroke,Dr. Joshi,OPD,17,15,119423.86,Recovered,Other
+PT-00420,2025-04-26,Green Valley Hospital,West,Pediatrics,Asthma,Dr. Sharma,IPD,35,7,38068.48,Under Observation,Female
+PT-00421,2025-02-20,Metro Care,South,Neurology,Stroke,Dr. Iyer,IPD,34,14,102801.13,Improved,Female
+PT-00422,2025-11-18,City General,East,Neurology,Epilepsy,Dr. Joshi,OPD,3,15,12288.47,Improved,Male
+PT-00423,2024-06-06,Central Health,South,Orthopedics,Fracture,Dr. Patel,OPD,2,3,23310.1,Recovered,Other
+PT-00424,2025-10-03,Green Valley Hospital,East,Neurology,Stroke,Dr. Gupta,OPD,79,19,10769.98,Recovered,Male
+PT-00425,2024-07-09,City General,North,General Medicine,Diabetes,Dr. Sharma,Emergency,30,3,25943.75,Improved,Male
+PT-00426,2024-07-16,Green Valley Hospital,South,General Medicine,Diabetes,Dr. Reddy,Emergency,78,17,47960.86,Improved,Female
+PT-00427,2025-03-29,Sunrise Medical,North,Neurology,Stroke,Dr. Patel,OPD,26,2,81948.72,Referred,Male
+PT-00428,2025-12-20,City General,South,Pediatrics,Dehydration,Dr. Rao,Emergency,30,4,116795.04,Improved,Female
+PT-00429,2025-06-02,Metro Care,South,General Medicine,Anemia,Dr. Das,Emergency,45,14,37364.54,Improved,Other
+PT-00430,2024-10-15,Sunrise Medical,North,Cardiology,Arrhythmia,Dr. Sharma,OPD,64,9,107140.34,Referred,Other
+PT-00431,2024-03-22,Green Valley Hospital,North,Cardiology,Arrhythmia,Dr. Reddy,IPD,12,14,91288.89,Referred,Other
+PT-00432,2025-08-05,Metro Care,East,Neurology,Stroke,Dr. Mehta,Emergency,62,3,82527.0,Referred,Female
+PT-00433,2024-08-21,Central Health,South,Neurology,Epilepsy,Dr. Sharma,IPD,46,7,39333.27,Under Observation,Female
+PT-00434,2025-04-19,Green Valley Hospital,West,Oncology,Lung Cancer,Dr. Rao,OPD,50,13,111004.91,Under Observation,Male
+PT-00435,2025-02-13,Metro Care,North,Orthopedics,Arthritis,Dr. Das,IPD,23,5,47321.24,Improved,Other
+PT-00436,2025-04-28,Sunrise Medical,East,Orthopedics,Fracture,Dr. Iyer,OPD,3,13,13644.43,Under Observation,Female
+PT-00437,2024-10-11,Sunrise Medical,South,Orthopedics,Arthritis,Dr. Mehta,IPD,64,18,99998.93,Under Observation,Female
+PT-00438,2024-12-27,City General,North,Orthopedics,Arthritis,Dr. Iyer,IPD,62,2,116369.24,Referred,Male
+PT-00439,2025-03-02,Green Valley Hospital,North,Orthopedics,Back Pain,Dr. Khan,IPD,21,7,113342.21,Referred,Other
+PT-00440,2024-05-04,Central Health,South,Neurology,Stroke,Dr. Joshi,Emergency,44,20,75171.42,Referred,Other
+PT-00441,2024-03-05,City General,West,Orthopedics,Arthritis,Dr. Iyer,Emergency,32,16,68926.0,Improved,Female
+PT-00442,2025-10-11,Green Valley Hospital,East,General Medicine,Diabetes,Dr. Joshi,Emergency,74,11,109442.17,Referred,Other
+PT-00443,2024-08-22,Central Health,South,Orthopedics,Fracture,Dr. Singh,Emergency,73,19,115943.18,Under Observation,Male
+PT-00444,2024-05-31,Central Health,East,Neurology,Stroke,Dr. Patel,IPD,63,13,105985.56,Under Observation,Other
+PT-00445,2024-07-16,Metro Care,South,General Medicine,Flu,Dr. Iyer,OPD,61,13,10363.74,Improved,Male
+PT-00446,2025-05-09,Central Health,South,General Medicine,Diabetes,Dr. Khan,Emergency,63,20,40947.69,Referred,Other
+PT-00447,2025-09-03,Central Health,North,Pediatrics,Asthma,Dr. Khan,IPD,8,7,99336.03,Improved,Other
+PT-00448,2025-03-09,City General,East,Pediatrics,Infection,Dr. Khan,OPD,19,13,31666.61,Referred,Male
+PT-00449,2024-03-21,Metro Care,West,Cardiology,Arrhythmia,Dr. Rao,Emergency,81,14,78168.62,Under Observation,Other
+PT-00450,2024-04-20,Metro Care,West,Orthopedics,Back Pain,Dr. Khan,OPD,78,11,54686.37,Under Observation,Female
+PT-00451,2024-05-06,City General,East,Orthopedics,Back Pain,Dr. Joshi,Emergency,48,1,17602.94,Improved,Female
+PT-00452,2025-10-23,Metro Care,West,General Medicine,Flu,Dr. Rao,Emergency,79,14,67139.94,Recovered,Other
+PT-00453,2024-02-10,Central Health,North,Neurology,Epilepsy,Dr. Reddy,IPD,17,19,68959.98,Under Observation,Male
+PT-00454,2024-06-16,Sunrise Medical,North,Cardiology,Hypertension,Dr. Iyer,Emergency,44,17,20309.47,Recovered,Female
+PT-00455,2024-03-04,Central Health,West,Neurology,Migraine,Dr. Gupta,Emergency,20,18,60363.54,Recovered,Male
+PT-00456,2024-08-20,Sunrise Medical,North,Oncology,Breast Cancer,Dr. Gupta,IPD,72,9,16041.77,Recovered,Male
+PT-00457,2024-02-13,Sunrise Medical,South,General Medicine,Anemia,Dr. Rao,OPD,65,2,28998.58,Referred,Female
+PT-00458,2025-06-06,Metro Care,West,Oncology,Lymphoma,Dr. Sharma,IPD,54,1,81255.9,Recovered,Male
+PT-00459,2025-08-19,Green Valley Hospital,North,Orthopedics,Back Pain,Dr. Iyer,IPD,11,8,6730.66,Referred,Other
+PT-00460,2024-01-08,Central Health,East,Orthopedics,Arthritis,Dr. Khan,IPD,48,18,27501.45,Under Observation,Male
+PT-00461,2024-11-30,Metro Care,West,Orthopedics,Back Pain,Dr. Patel,IPD,37,7,32612.69,Under Observation,Male
+PT-00462,2025-02-19,Sunrise Medical,South,Oncology,Lymphoma,Dr. Patel,OPD,50,17,116208.84,Recovered,Other
+PT-00463,2025-12-07,Sunrise Medical,East,Orthopedics,Fracture,Dr. Iyer,Emergency,7,10,91771.72,Improved,Other
+PT-00464,2024-01-13,Sunrise Medical,South,Neurology,Migraine,Dr. Iyer,OPD,64,10,62554.18,Under Observation,Other
+PT-00465,2024-06-18,Green Valley Hospital,West,Neurology,Epilepsy,Dr. Joshi,IPD,37,20,118146.96,Improved,Male
+PT-00466,2025-09-26,City General,North,Pediatrics,Asthma,Dr. Khan,OPD,39,1,106418.45,Under Observation,Female
+PT-00467,2024-02-24,Metro Care,South,General Medicine,Anemia,Dr. Gupta,OPD,55,4,115441.99,Referred,Male
+PT-00468,2024-02-05,City General,East,Neurology,Epilepsy,Dr. Rao,Emergency,59,10,79301.05,Improved,Male
+PT-00469,2025-05-02,Sunrise Medical,North,General Medicine,Anemia,Dr. Patel,OPD,31,1,114409.94,Under Observation,Other
+PT-00470,2025-12-20,Central Health,West,General Medicine,Anemia,Dr. Patel,IPD,20,1,34593.31,Improved,Male
+PT-00471,2025-05-24,Green Valley Hospital,West,Oncology,Lymphoma,Dr. Das,OPD,2,2,46847.44,Recovered,Other
+PT-00472,2024-07-26,Metro Care,North,Cardiology,Coronary Artery Disease,Dr. Gupta,Emergency,25,16,85913.46,Improved,Other
+PT-00473,2025-07-30,Green Valley Hospital,West,Oncology,Breast Cancer,Dr. Singh,IPD,7,2,119510.9,Referred,Female
+PT-00474,2025-07-11,Sunrise Medical,East,Cardiology,Arrhythmia,Dr. Gupta,Emergency,71,16,45657.42,Improved,Female
+PT-00475,2025-08-17,Green Valley Hospital,East,General Medicine,Anemia,Dr. Mehta,Emergency,38,6,43247.56,Improved,Other
+PT-00476,2025-03-18,City General,East,Oncology,Lymphoma,Dr. Rao,Emergency,46,12,66216.56,Under Observation,Female
+PT-00477,2024-12-17,Central Health,South,Pediatrics,Dehydration,Dr. Nair,Emergency,70,2,21802.45,Improved,Other
+PT-00478,2024-03-24,Green Valley Hospital,North,Orthopedics,Fracture,Dr. Joshi,IPD,6,13,99400.55,Recovered,Other
+PT-00479,2024-08-20,Metro Care,West,Cardiology,Coronary Artery Disease,Dr. Patel,Emergency,48,6,112304.37,Under Observation,Other
+PT-00480,2025-02-21,City General,South,General Medicine,Flu,Dr. Gupta,IPD,59,12,28240.89,Improved,Other
+PT-00481,2024-04-20,Green Valley Hospital,South,Orthopedics,Back Pain,Dr. Patel,IPD,40,17,2570.04,Improved,Female
+PT-00482,2024-07-14,City General,North,Neurology,Migraine,Dr. Sharma,Emergency,16,4,66181.11,Improved,Male
+PT-00483,2024-05-01,Green Valley Hospital,East,General Medicine,Diabetes,Dr. Gupta,Emergency,2,15,10375.07,Referred,Female
+PT-00484,2025-09-26,Central Health,West,Oncology,Lung Cancer,Dr. Gupta,IPD,76,14,26992.69,Recovered,Other
+PT-00485,2024-02-01,Metro Care,West,Oncology,Breast Cancer,Dr. Das,IPD,13,12,61249.39,Under Observation,Other
+PT-00486,2024-01-28,Green Valley Hospital,North,Pediatrics,Dehydration,Dr. Mehta,OPD,61,16,105974.7,Referred,Other
+PT-00487,2025-04-10,Green Valley Hospital,East,Cardiology,Hypertension,Dr. Singh,IPD,61,4,31333.27,Recovered,Female
+PT-00488,2024-08-09,Central Health,West,Neurology,Stroke,Dr. Patel,OPD,17,15,93816.74,Recovered,Other
+PT-00489,2024-10-08,Central Health,West,Oncology,Breast Cancer,Dr. Joshi,IPD,7,15,61493.53,Referred,Other
+PT-00490,2025-04-07,Metro Care,South,Cardiology,Arrhythmia,Dr. Sharma,Emergency,77,6,63216.52,Referred,Female
+PT-00491,2024-07-22,Green Valley Hospital,West,Cardiology,Arrhythmia,Dr. Singh,OPD,50,3,20688.55,Improved,Female
+PT-00492,2025-11-30,Central Health,West,Cardiology,Coronary Artery Disease,Dr. Singh,IPD,57,11,23964.64,Recovered,Male
+PT-00493,2025-07-30,City General,West,Orthopedics,Fracture,Dr. Mehta,Emergency,56,20,18009.88,Recovered,Other
+PT-00494,2024-04-18,Green Valley Hospital,West,Pediatrics,Dehydration,Dr. Sharma,Emergency,56,18,45773.88,Under Observation,Male
+PT-00495,2025-05-01,Green Valley Hospital,South,Cardiology,Hypertension,Dr. Rao,OPD,4,12,33376.13,Improved,Male
+PT-00496,2025-11-06,Central Health,East,Pediatrics,Asthma,Dr. Joshi,Emergency,62,15,80595.31,Recovered,Other
+PT-00497,2024-02-10,Sunrise Medical,South,Orthopedics,Back Pain,Dr. Rao,Emergency,18,18,51057.55,Under Observation,Male
+PT-00498,2024-04-25,Central Health,East,Neurology,Migraine,Dr. Nair,IPD,2,1,62448.03,Referred,Male
+PT-00499,2024-07-12,Green Valley Hospital,West,Neurology,Migraine,Dr. Mehta,OPD,13,7,103618.82,Improved,Female
+PT-00500,2024-05-29,Sunrise Medical,South,Pediatrics,Dehydration,Dr. Patel,Emergency,66,3,76176.0,Recovered,Other
+PT-00501,2025-10-02,Metro Care,South,Orthopedics,Fracture,Dr. Khan,Emergency,8,14,76165.56,Under Observation,Male
+PT-00502,2025-02-04,Green Valley Hospital,South,Neurology,Epilepsy,Dr. Reddy,OPD,62,12,5750.67,Under Observation,Other
+PT-00503,2024-10-21,Green Valley Hospital,North,General Medicine,Diabetes,Dr. Das,IPD,4,17,30857.52,Under Observation,Male
+PT-00504,2025-10-18,City General,East,Pediatrics,Asthma,Dr. Khan,Emergency,36,5,85275.74,Under Observation,Other
+PT-00505,2024-11-30,Metro Care,West,Neurology,Epilepsy,Dr. Joshi,Emergency,50,20,100768.13,Improved,Female
+PT-00506,2025-06-29,Central Health,North,Neurology,Migraine,Dr. Khan,IPD,35,11,83742.33,Referred,Female
+PT-00507,2024-09-02,Central Health,South,Pediatrics,Dehydration,Dr. Iyer,Emergency,25,11,29271.46,Referred,Other
+PT-00508,2025-03-10,Sunrise Medical,South,General Medicine,Flu,Dr. Reddy,Emergency,25,20,35226.35,Referred,Other
+PT-00509,2025-08-18,Central Health,South,Pediatrics,Dehydration,Dr. Patel,IPD,38,15,40234.24,Improved,Male
+PT-00510,2025-10-25,Green Valley Hospital,East,Pediatrics,Dehydration,Dr. Singh,Emergency,62,6,100070.74,Referred,Other
+PT-00511,2025-09-12,City General,East,Oncology,Lymphoma,Dr. Patel,Emergency,71,9,42614.43,Under Observation,Male
+PT-00512,2025-05-21,Green Valley Hospital,East,Cardiology,Hypertension,Dr. Joshi,IPD,54,9,97908.96,Improved,Female
+PT-00513,2025-09-01,City General,West,Cardiology,Coronary Artery Disease,Dr. Das,Emergency,41,16,76303.25,Recovered,Male
+PT-00514,2024-02-12,City General,East,Orthopedics,Fracture,Dr. Patel,IPD,69,2,44956.85,Referred,Male
+PT-00515,2024-02-10,Central Health,North,Cardiology,Arrhythmia,Dr. Sharma,OPD,44,7,83190.1,Referred,Female
+PT-00516,2025-09-10,Central Health,East,Oncology,Breast Cancer,Dr. Joshi,Emergency,31,20,29582.38,Improved,Male
+PT-00517,2024-06-24,Green Valley Hospital,South,Pediatrics,Dehydration,Dr. Joshi,IPD,3,8,39714.34,Improved,Male
+PT-00518,2025-05-12,City General,North,Pediatrics,Dehydration,Dr. Singh,Emergency,29,9,74660.54,Improved,Female
+PT-00519,2024-10-13,City General,North,Pediatrics,Asthma,Dr. Singh,IPD,40,8,107296.51,Under Observation,Other
+PT-00520,2024-04-12,City General,West,Pediatrics,Infection,Dr. Reddy,Emergency,57,8,54924.41,Improved,Other
+PT-00521,2025-07-08,Metro Care,South,Oncology,Lymphoma,Dr. Gupta,Emergency,56,1,90706.57,Referred,Female
+PT-00522,2025-03-28,Central Health,South,Cardiology,Coronary Artery Disease,Dr. Iyer,OPD,10,13,62138.22,Under Observation,Male
+PT-00523,2025-02-18,Metro Care,South,Oncology,Breast Cancer,Dr. Reddy,Emergency,30,12,28106.58,Under Observation,Other
+PT-00524,2024-09-06,City General,West,Oncology,Breast Cancer,Dr. Reddy,OPD,50,19,83162.83,Referred,Female
+PT-00525,2025-03-10,City General,West,Oncology,Breast Cancer,Dr. Khan,Emergency,30,15,60187.5,Referred,Female
+PT-00526,2025-08-22,Central Health,South,Neurology,Epilepsy,Dr. Sharma,Emergency,47,8,21076.54,Recovered,Male
+PT-00527,2025-09-22,Central Health,North,Cardiology,Arrhythmia,Dr. Khan,OPD,68,3,110112.37,Referred,Female
+PT-00528,2024-10-12,Sunrise Medical,South,Orthopedics,Arthritis,Dr. Das,Emergency,22,14,19142.0,Recovered,Male
+PT-00529,2024-10-22,Central Health,West,Cardiology,Arrhythmia,Dr. Das,OPD,31,6,8627.22,Recovered,Male
+PT-00530,2024-10-02,Sunrise Medical,North,Pediatrics,Dehydration,Dr. Mehta,IPD,48,4,11553.08,Improved,Male
+PT-00531,2024-11-29,Sunrise Medical,East,Pediatrics,Asthma,Dr. Joshi,OPD,65,1,31363.47,Recovered,Female
+PT-00532,2024-05-15,Sunrise Medical,East,Orthopedics,Fracture,Dr. Nair,Emergency,60,5,8180.47,Improved,Female
+PT-00533,2024-06-14,Central Health,North,Orthopedics,Back Pain,Dr. Patel,Emergency,18,8,15410.45,Recovered,Female
+PT-00534,2025-07-17,Central Health,West,Oncology,Lymphoma,Dr. Joshi,Emergency,83,13,96363.47,Referred,Other
+PT-00535,2024-09-14,Central Health,West,Pediatrics,Dehydration,Dr. Rao,IPD,64,13,100921.26,Improved,Male
+PT-00536,2024-11-01,City General,West,Orthopedics,Fracture,Dr. Das,Emergency,39,12,72976.29,Referred,Male
+PT-00537,2024-08-08,Green Valley Hospital,South,Neurology,Epilepsy,Dr. Mehta,IPD,18,1,25847.58,Referred,Female
+PT-00538,2025-03-25,Metro Care,West,Orthopedics,Fracture,Dr. Das,Emergency,60,8,4424.42,Referred,Male
+PT-00539,2024-09-08,Sunrise Medical,North,Oncology,Breast Cancer,Dr. Khan,Emergency,7,2,51356.5,Referred,Female
+PT-00540,2025-09-04,Metro Care,East,Oncology,Lymphoma,Dr. Joshi,IPD,62,3,104973.26,Recovered,Female
+PT-00541,2025-06-02,Sunrise Medical,North,Cardiology,Coronary Artery Disease,Dr. Patel,OPD,72,10,41445.65,Referred,Male
+PT-00542,2025-01-15,City General,West,Cardiology,Arrhythmia,Dr. Das,Emergency,79,17,28196.52,Under Observation,Female
+PT-00543,2025-06-13,Central Health,North,Pediatrics,Infection,Dr. Mehta,Emergency,56,2,35978.94,Recovered,Other
+PT-00544,2024-03-09,Sunrise Medical,West,Pediatrics,Dehydration,Dr. Iyer,IPD,57,17,90500.14,Referred,Male
+PT-00545,2024-10-09,Green Valley Hospital,South,Orthopedics,Fracture,Dr. Sharma,OPD,39,13,13449.78,Recovered,Male
+PT-00546,2024-06-04,Green Valley Hospital,East,Orthopedics,Arthritis,Dr. Singh,OPD,9,14,69392.15,Improved,Male
+PT-00547,2024-08-12,Green Valley Hospital,South,Neurology,Stroke,Dr. Gupta,Emergency,15,3,59213.09,Recovered,Other
+PT-00548,2025-04-25,Metro Care,East,Oncology,Lung Cancer,Dr. Gupta,IPD,42,12,74973.81,Improved,Other
+PT-00549,2025-08-31,Sunrise Medical,South,General Medicine,Anemia,Dr. Sharma,Emergency,62,9,71799.1,Referred,Female
+PT-00550,2024-02-22,Central Health,East,Pediatrics,Infection,Dr. Khan,OPD,19,13,61117.74,Improved,Male
+PT-00551,2025-12-15,Central Health,East,Orthopedics,Arthritis,Dr. Das,IPD,52,4,108858.02,Under Observation,Other
+PT-00552,2025-09-30,Green Valley Hospital,North,Neurology,Epilepsy,Dr. Iyer,OPD,56,6,12032.68,Under Observation,Female
+PT-00553,2024-12-07,Metro Care,North,Orthopedics,Arthritis,Dr. Khan,OPD,63,1,58097.96,Under Observation,Female
+PT-00554,2024-10-20,Sunrise Medical,South,Pediatrics,Asthma,Dr. Iyer,OPD,77,8,50124.83,Referred,Other
+PT-00555,2024-01-09,Sunrise Medical,West,Oncology,Breast Cancer,Dr. Mehta,OPD,83,3,14327.53,Improved,Male
+PT-00556,2024-10-25,Metro Care,East,Cardiology,Coronary Artery Disease,Dr. Gupta,IPD,12,5,23364.84,Recovered,Male
+PT-00557,2024-03-25,City General,North,Neurology,Epilepsy,Dr. Singh,OPD,51,19,14246.63,Under Observation,Male
+PT-00558,2024-03-14,Central Health,East,Neurology,Stroke,Dr. Rao,OPD,60,17,36742.84,Referred,Male
+PT-00559,2025-09-13,Sunrise Medical,East,General Medicine,Anemia,Dr. Sharma,Emergency,44,16,62999.75,Improved,Other
+PT-00560,2024-11-09,Metro Care,West,Oncology,Lung Cancer,Dr. Das,OPD,40,17,44653.35,Referred,Male
+PT-00561,2024-02-07,City General,North,Orthopedics,Arthritis,Dr. Nair,OPD,19,5,19974.71,Recovered,Female
+PT-00562,2024-12-06,Metro Care,South,Orthopedics,Fracture,Dr. Reddy,Emergency,56,10,87425.44,Under Observation,Male
+PT-00563,2025-08-24,Metro Care,South,General Medicine,Anemia,Dr. Mehta,IPD,5,18,113253.0,Referred,Male
+PT-00564,2024-02-02,Metro Care,West,Oncology,Breast Cancer,Dr. Rao,Emergency,60,2,43047.56,Under Observation,Other
+PT-00565,2025-12-25,Green Valley Hospital,East,Neurology,Epilepsy,Dr. Nair,IPD,24,11,18116.13,Recovered,Male
+PT-00566,2024-05-31,City General,South,Neurology,Epilepsy,Dr. Singh,IPD,78,11,13452.92,Under Observation,Female
+PT-00567,2024-01-10,Metro Care,East,Orthopedics,Back Pain,Dr. Nair,Emergency,44,2,23710.27,Recovered,Male
+PT-00568,2024-12-06,Central Health,East,Oncology,Lymphoma,Dr. Joshi,Emergency,68,5,26201.3,Improved,Female
+PT-00569,2025-07-14,Metro Care,West,General Medicine,Diabetes,Dr. Sharma,Emergency,43,19,55956.92,Recovered,Female
+PT-00570,2025-04-30,Green Valley Hospital,West,Pediatrics,Dehydration,Dr. Nair,IPD,30,3,115897.58,Referred,Other
+PT-00571,2024-08-22,Central Health,East,Orthopedics,Arthritis,Dr. Das,Emergency,1,2,33602.31,Improved,Male
+PT-00572,2025-03-16,City General,North,Orthopedics,Arthritis,Dr. Khan,IPD,70,1,30580.15,Under Observation,Male
+PT-00573,2025-09-06,City General,West,Pediatrics,Dehydration,Dr. Nair,OPD,69,10,95868.99,Referred,Male
+PT-00574,2024-06-30,Central Health,South,Orthopedics,Arthritis,Dr. Sharma,IPD,55,11,68388.68,Recovered,Female
+PT-00575,2024-04-11,Sunrise Medical,East,General Medicine,Diabetes,Dr. Rao,IPD,38,1,113722.98,Referred,Female
+PT-00576,2025-01-05,City General,East,Orthopedics,Arthritis,Dr. Khan,IPD,71,6,26480.97,Recovered,Male
+PT-00577,2024-09-02,City General,East,Orthopedics,Fracture,Dr. Rao,OPD,58,1,102731.06,Referred,Male
+PT-00578,2025-05-07,Central Health,East,Pediatrics,Dehydration,Dr. Patel,Emergency,12,4,57172.42,Referred,Male
+PT-00579,2024-01-19,Central Health,North,Oncology,Breast Cancer,Dr. Patel,OPD,19,9,66573.27,Referred,Male
+PT-00580,2025-10-08,Metro Care,North,Pediatrics,Dehydration,Dr. Iyer,Emergency,56,16,65340.08,Recovered,Other
+PT-00581,2025-10-14,Green Valley Hospital,North,Oncology,Breast Cancer,Dr. Reddy,OPD,85,20,22183.95,Under Observation,Other
+PT-00582,2024-07-22,City General,North,Oncology,Lung Cancer,Dr. Mehta,OPD,1,12,40360.15,Referred,Male
+PT-00583,2024-01-08,Metro Care,West,General Medicine,Flu,Dr. Patel,OPD,13,14,78724.23,Recovered,Other
+PT-00584,2024-12-14,City General,North,Orthopedics,Arthritis,Dr. Gupta,Emergency,32,18,60585.59,Referred,Other
+PT-00585,2024-02-26,Metro Care,South,Oncology,Lung Cancer,Dr. Reddy,Emergency,49,4,7075.31,Improved,Female
+PT-00586,2025-01-07,City General,West,Neurology,Epilepsy,Dr. Khan,IPD,39,17,117803.96,Under Observation,Male
+PT-00587,2024-05-20,Central Health,North,Cardiology,Coronary Artery Disease,Dr. Iyer,OPD,13,3,41011.08,Referred,Female
+PT-00588,2025-08-19,City General,South,Neurology,Migraine,Dr. Sharma,Emergency,40,7,23957.73,Recovered,Other
+PT-00589,2024-10-31,Central Health,East,Pediatrics,Dehydration,Dr. Patel,Emergency,6,18,104760.3,Referred,Female
+PT-00590,2024-05-20,City General,North,Cardiology,Arrhythmia,Dr. Nair,OPD,14,2,41658.82,Under Observation,Male
+PT-00591,2024-09-27,Sunrise Medical,South,Oncology,Lung Cancer,Dr. Patel,Emergency,22,4,50203.67,Improved,Other
+PT-00592,2025-04-26,Sunrise Medical,South,Pediatrics,Dehydration,Dr. Rao,IPD,66,1,104336.33,Improved,Female
+PT-00593,2025-08-13,Sunrise Medical,West,Cardiology,Arrhythmia,Dr. Joshi,OPD,8,9,63949.58,Under Observation,Male
+PT-00594,2024-10-26,Metro Care,South,Pediatrics,Dehydration,Dr. Das,IPD,53,17,48141.83,Referred,Female
+PT-00595,2025-12-24,Green Valley Hospital,East,Orthopedics,Back Pain,Dr. Gupta,IPD,64,4,103096.45,Recovered,Male
+PT-00596,2025-12-08,Sunrise Medical,South,Oncology,Lymphoma,Dr. Gupta,IPD,16,9,24961.88,Improved,Male
+PT-00597,2024-02-17,City General,West,General Medicine,Diabetes,Dr. Rao,OPD,36,8,29625.54,Recovered,Other
+PT-00598,2025-12-13,City General,West,Cardiology,Arrhythmia,Dr. Patel,Emergency,27,4,27199.08,Under Observation,Male
+PT-00599,2025-01-12,Metro Care,West,Orthopedics,Back Pain,Dr. Das,IPD,67,4,78635.69,Referred,Female
+PT-00600,2024-07-30,Green Valley Hospital,East,General Medicine,Diabetes,Dr. Singh,IPD,85,5,103286.36,Improved,Female
+PT-00601,2024-01-04,Green Valley Hospital,West,Oncology,Lung Cancer,Dr. Rao,OPD,8,9,53900.47,Under Observation,Other
+PT-00602,2024-05-24,Metro Care,East,Neurology,Migraine,Dr. Rao,Emergency,2,10,51075.01,Under Observation,Other
+PT-00603,2025-10-21,Sunrise Medical,West,Cardiology,Arrhythmia,Dr. Singh,IPD,36,10,55895.41,Under Observation,Female
+PT-00604,2024-05-16,City General,South,Neurology,Migraine,Dr. Gupta,Emergency,50,15,58941.16,Improved,Other
+PT-00605,2024-10-01,Metro Care,East,Pediatrics,Dehydration,Dr. Reddy,OPD,35,4,112242.21,Referred,Other
+PT-00606,2024-09-04,Metro Care,East,Oncology,Breast Cancer,Dr. Singh,IPD,72,4,9898.71,Improved,Other
+PT-00607,2024-12-01,Central Health,West,Oncology,Lymphoma,Dr. Nair,Emergency,1,1,2896.07,Under Observation,Male
+PT-00608,2024-09-14,Metro Care,South,Orthopedics,Fracture,Dr. Gupta,Emergency,78,14,88582.73,Referred,Male
+PT-00609,2024-11-28,City General,East,Oncology,Lung Cancer,Dr. Iyer,Emergency,31,8,75892.76,Referred,Female
+PT-00610,2025-12-07,City General,North,Orthopedics,Arthritis,Dr. Nair,OPD,30,1,115006.46,Under Observation,Male
+PT-00611,2024-04-15,Central Health,West,Orthopedics,Arthritis,Dr. Reddy,OPD,29,3,50952.29,Improved,Male
+PT-00612,2025-08-24,Green Valley Hospital,North,Neurology,Migraine,Dr. Khan,IPD,76,1,6802.36,Under Observation,Male
+PT-00613,2024-05-01,City General,East,Cardiology,Coronary Artery Disease,Dr. Nair,IPD,81,20,111019.14,Improved,Male
+PT-00614,2025-11-04,City General,West,Oncology,Lymphoma,Dr. Singh,Emergency,43,6,35057.08,Recovered,Male
+PT-00615,2024-10-11,City General,West,Pediatrics,Dehydration,Dr. Reddy,Emergency,46,19,29446.18,Under Observation,Other
+PT-00616,2025-10-04,Central Health,North,General Medicine,Diabetes,Dr. Gupta,Emergency,25,4,5660.68,Improved,Male
+PT-00617,2024-07-19,Sunrise Medical,South,Orthopedics,Back Pain,Dr. Rao,Emergency,59,6,7811.49,Recovered,Other
+PT-00618,2024-04-30,Sunrise Medical,East,Oncology,Breast Cancer,Dr. Gupta,Emergency,56,2,75190.93,Improved,Other
+PT-00619,2024-06-24,Metro Care,North,Cardiology,Hypertension,Dr. Joshi,OPD,54,1,58163.28,Recovered,Male
+PT-00620,2024-04-21,Green Valley Hospital,South,Orthopedics,Fracture,Dr. Reddy,OPD,35,14,11102.53,Referred,Female
+PT-00621,2024-08-08,Green Valley Hospital,West,Orthopedics,Back Pain,Dr. Rao,IPD,57,19,65109.61,Referred,Female
+PT-00622,2024-07-19,Green Valley Hospital,East,Neurology,Stroke,Dr. Das,IPD,60,1,27662.28,Recovered,Other
+PT-00623,2024-08-23,Central Health,North,Cardiology,Arrhythmia,Dr. Joshi,Emergency,51,2,17396.53,Improved,Male
+PT-00624,2024-05-09,Sunrise Medical,North,Pediatrics,Asthma,Dr. Joshi,IPD,70,8,65835.48,Recovered,Male
+PT-00625,2025-07-04,City General,East,Pediatrics,Dehydration,Dr. Khan,Emergency,71,17,12319.23,Improved,Male
+PT-00626,2024-05-23,Sunrise Medical,North,Cardiology,Coronary Artery Disease,Dr. Joshi,OPD,80,7,60134.73,Under Observation,Male
+PT-00627,2024-11-25,Green Valley Hospital,South,Oncology,Lymphoma,Dr. Gupta,Emergency,44,3,76977.9,Recovered,Male
+PT-00628,2024-02-01,City General,East,Cardiology,Hypertension,Dr. Rao,IPD,82,1,93598.25,Recovered,Male
+PT-00629,2025-03-25,Central Health,East,General Medicine,Diabetes,Dr. Sharma,IPD,78,4,58991.64,Recovered,Other
+PT-00630,2025-05-31,Metro Care,East,Orthopedics,Arthritis,Dr. Khan,OPD,11,4,39259.17,Improved,Other
+PT-00631,2025-05-17,Central Health,North,General Medicine,Anemia,Dr. Rao,OPD,37,10,65951.57,Recovered,Female
+PT-00632,2025-04-23,City General,North,Oncology,Lung Cancer,Dr. Nair,OPD,1,14,7245.02,Referred,Male
+PT-00633,2025-01-05,Central Health,East,Oncology,Lung Cancer,Dr. Joshi,OPD,52,3,77308.48,Under Observation,Other
+PT-00634,2025-06-07,Sunrise Medical,East,Cardiology,Hypertension,Dr. Iyer,IPD,7,9,51024.26,Referred,Female
+PT-00635,2025-07-19,City General,West,Orthopedics,Back Pain,Dr. Sharma,Emergency,27,2,46600.75,Improved,Female
+PT-00636,2024-12-29,City General,South,Pediatrics,Dehydration,Dr. Rao,OPD,8,20,68095.83,Referred,Male
+PT-00637,2024-05-07,Central Health,North,Cardiology,Coronary Artery Disease,Dr. Khan,IPD,34,17,32205.78,Improved,Other
+PT-00638,2025-06-12,Sunrise Medical,West,Oncology,Lung Cancer,Dr. Reddy,OPD,68,8,105953.34,Recovered,Female
+PT-00639,2024-05-24,Green Valley Hospital,East,Neurology,Migraine,Dr. Reddy,OPD,67,3,20696.16,Referred,Female
+PT-00640,2024-05-13,Metro Care,West,Neurology,Migraine,Dr. Singh,OPD,40,14,4933.35,Referred,Male
+PT-00641,2025-10-08,Green Valley Hospital,South,Oncology,Breast Cancer,Dr. Iyer,Emergency,38,10,99089.34,Recovered,Male
+PT-00642,2024-12-14,Central Health,South,Oncology,Breast Cancer,Dr. Khan,OPD,3,12,87232.08,Recovered,Female
+PT-00643,2024-10-24,Central Health,North,Oncology,Lung Cancer,Dr. Singh,IPD,14,9,50815.02,Referred,Male
+PT-00644,2024-10-09,Metro Care,South,Pediatrics,Dehydration,Dr. Mehta,IPD,8,6,61363.96,Referred,Male
+PT-00645,2024-09-01,Sunrise Medical,South,Neurology,Stroke,Dr. Singh,Emergency,25,10,77592.05,Referred,Other
+PT-00646,2024-05-24,City General,North,Neurology,Stroke,Dr. Patel,IPD,77,8,16856.2,Under Observation,Other
+PT-00647,2025-07-11,City General,South,Oncology,Lymphoma,Dr. Singh,IPD,12,4,105735.09,Improved,Female
+PT-00648,2024-08-19,City General,West,Orthopedics,Fracture,Dr. Sharma,IPD,10,11,50086.85,Recovered,Other
+PT-00649,2025-02-02,City General,West,Pediatrics,Infection,Dr. Joshi,Emergency,71,11,91611.81,Recovered,Male
+PT-00650,2025-08-23,City General,East,Orthopedics,Fracture,Dr. Das,OPD,71,1,98890.99,Improved,Other
+PT-00651,2024-12-07,Green Valley Hospital,West,Pediatrics,Asthma,Dr. Khan,IPD,37,13,31215.34,Recovered,Other
+PT-00652,2025-02-05,Metro Care,East,Oncology,Breast Cancer,Dr. Rao,OPD,10,7,106168.05,Referred,Other
+PT-00653,2024-10-20,City General,East,Cardiology,Hypertension,Dr. Singh,OPD,51,19,104823.89,Under Observation,Female
+PT-00654,2024-07-18,Sunrise Medical,South,Cardiology,Arrhythmia,Dr. Singh,IPD,78,14,18867.0,Improved,Male
+PT-00655,2025-03-04,City General,North,Orthopedics,Arthritis,Dr. Khan,OPD,38,11,34814.81,Improved,Other
+PT-00656,2025-01-10,City General,East,Pediatrics,Infection,Dr. Singh,Emergency,51,2,113028.46,Under Observation,Female
+PT-00657,2024-04-29,Sunrise Medical,West,General Medicine,Diabetes,Dr. Sharma,OPD,25,4,63522.36,Recovered,Other
+PT-00658,2024-03-31,City General,West,Orthopedics,Arthritis,Dr. Rao,IPD,59,20,48394.29,Recovered,Female
+PT-00659,2024-08-11,Metro Care,East,General Medicine,Diabetes,Dr. Iyer,OPD,56,6,14243.63,Improved,Female
+PT-00660,2025-03-10,Central Health,South,Pediatrics,Asthma,Dr. Nair,OPD,68,16,59532.87,Referred,Female
+PT-00661,2025-07-21,City General,West,General Medicine,Diabetes,Dr. Singh,Emergency,39,10,16109.86,Improved,Female
+PT-00662,2024-05-19,Green Valley Hospital,North,General Medicine,Anemia,Dr. Singh,OPD,83,17,89057.33,Referred,Other
+PT-00663,2025-04-07,City General,North,General Medicine,Diabetes,Dr. Joshi,Emergency,73,12,8774.54,Recovered,Female
+PT-00664,2025-04-08,Metro Care,South,Neurology,Stroke,Dr. Das,IPD,74,1,23858.92,Under Observation,Other
+PT-00665,2025-07-19,Central Health,West,Pediatrics,Infection,Dr. Patel,IPD,38,10,104675.65,Improved,Other
+PT-00666,2024-09-11,Sunrise Medical,East,Neurology,Stroke,Dr. Nair,OPD,38,19,47631.61,Recovered,Other
+PT-00667,2024-06-28,Sunrise Medical,North,Neurology,Stroke,Dr. Rao,OPD,38,7,75207.08,Improved,Female
+PT-00668,2025-02-21,Central Health,North,Oncology,Lymphoma,Dr. Joshi,Emergency,20,2,68282.23,Under Observation,Other
+PT-00669,2025-10-19,Green Valley Hospital,South,Cardiology,Coronary Artery Disease,Dr. Reddy,OPD,40,1,92245.51,Improved,Other
+PT-00670,2025-01-05,Sunrise Medical,South,Pediatrics,Asthma,Dr. Gupta,IPD,3,20,40778.93,Referred,Male
+PT-00671,2024-05-25,Central Health,West,Neurology,Epilepsy,Dr. Iyer,OPD,71,4,106755.72,Improved,Female
+PT-00672,2025-03-20,Metro Care,North,Pediatrics,Infection,Dr. Joshi,Emergency,74,5,66478.8,Under Observation,Female
+PT-00673,2024-01-16,Central Health,West,Oncology,Lymphoma,Dr. Das,OPD,19,7,11054.49,Improved,Other
+PT-00674,2024-09-14,Sunrise Medical,East,Neurology,Stroke,Dr. Das,IPD,20,4,42080.17,Improved,Other
+PT-00675,2024-01-31,Sunrise Medical,West,Neurology,Stroke,Dr. Singh,OPD,1,2,34448.42,Under Observation,Other
+PT-00676,2024-04-29,Green Valley Hospital,South,Oncology,Lung Cancer,Dr. Patel,OPD,25,2,9856.08,Referred,Male
+PT-00677,2025-09-18,Metro Care,North,Cardiology,Hypertension,Dr. Khan,IPD,78,2,46584.99,Recovered,Other
+PT-00678,2025-10-06,Central Health,South,Neurology,Migraine,Dr. Nair,Emergency,83,6,55743.59,Under Observation,Other
+PT-00679,2025-10-14,Metro Care,East,Orthopedics,Fracture,Dr. Sharma,Emergency,57,8,88272.22,Under Observation,Other
+PT-00680,2024-05-23,Green Valley Hospital,West,Neurology,Epilepsy,Dr. Gupta,OPD,77,15,21571.69,Improved,Female
+PT-00681,2025-10-02,Green Valley Hospital,West,Cardiology,Arrhythmia,Dr. Sharma,OPD,73,16,96343.37,Recovered,Female
+PT-00682,2024-09-26,City General,South,Cardiology,Coronary Artery Disease,Dr. Singh,OPD,59,18,112547.5,Improved,Male
+PT-00683,2024-07-26,Metro Care,West,Orthopedics,Arthritis,Dr. Patel,Emergency,70,6,44550.78,Recovered,Female
+PT-00684,2025-11-25,City General,North,Cardiology,Hypertension,Dr. Nair,OPD,1,6,102321.59,Under Observation,Male
+PT-00685,2025-11-16,Metro Care,South,Orthopedics,Arthritis,Dr. Mehta,Emergency,70,17,30461.83,Referred,Female
+PT-00686,2025-11-14,Central Health,East,Cardiology,Hypertension,Dr. Khan,Emergency,76,3,28144.81,Recovered,Other
+PT-00687,2025-02-09,Metro Care,North,Orthopedics,Back Pain,Dr. Patel,Emergency,36,5,40455.16,Referred,Male
+PT-00688,2024-04-14,Green Valley Hospital,West,Orthopedics,Arthritis,Dr. Joshi,OPD,19,9,26574.61,Under Observation,Other
+PT-00689,2024-03-17,City General,South,Oncology,Lymphoma,Dr. Gupta,OPD,63,6,62823.42,Improved,Male
+PT-00690,2024-06-24,Central Health,East,General Medicine,Diabetes,Dr. Reddy,Emergency,78,14,33179.06,Under Observation,Male
+PT-00691,2024-09-05,City General,South,Oncology,Breast Cancer,Dr. Joshi,IPD,41,18,105281.16,Under Observation,Male
+PT-00692,2024-01-24,Green Valley Hospital,West,Neurology,Migraine,Dr. Das,IPD,16,15,69759.98,Under Observation,Female
+PT-00693,2024-08-29,Green Valley Hospital,South,General Medicine,Diabetes,Dr. Sharma,Emergency,1,16,49812.47,Under Observation,Other
+PT-00694,2024-07-03,Sunrise Medical,East,Orthopedics,Fracture,Dr. Iyer,IPD,21,6,79921.99,Recovered,Female
+PT-00695,2025-07-06,Green Valley Hospital,North,General Medicine,Anemia,Dr. Gupta,Emergency,52,11,45509.76,Improved,Other
+PT-00696,2024-03-15,Central Health,South,Cardiology,Arrhythmia,Dr. Iyer,IPD,51,6,79027.95,Under Observation,Other
+PT-00697,2024-08-28,Green Valley Hospital,East,Cardiology,Arrhythmia,Dr. Joshi,OPD,21,9,71899.34,Improved,Male
+PT-00698,2025-11-09,Central Health,West,Neurology,Migraine,Dr. Reddy,IPD,33,8,114289.5,Referred,Other
+PT-00699,2025-09-16,Central Health,North,Orthopedics,Arthritis,Dr. Gupta,OPD,37,11,106192.71,Referred,Female
+PT-00700,2025-12-12,Green Valley Hospital,North,General Medicine,Anemia,Dr. Iyer,OPD,31,2,62135.35,Under Observation,Female
+PT-00701,2024-01-27,Central Health,West,Oncology,Lung Cancer,Dr. Khan,Emergency,10,6,25528.68,Recovered,Other
+PT-00702,2025-09-17,Central Health,West,General Medicine,Anemia,Dr. Das,IPD,20,16,116869.49,Under Observation,Other
+PT-00703,2024-11-23,Central Health,South,Oncology,Lymphoma,Dr. Mehta,IPD,5,5,101847.58,Referred,Other
+PT-00704,2025-11-29,Sunrise Medical,East,Pediatrics,Asthma,Dr. Sharma,IPD,35,6,49334.75,Recovered,Other
+PT-00705,2024-12-05,Green Valley Hospital,North,Neurology,Epilepsy,Dr. Sharma,IPD,16,20,47260.35,Improved,Female
+PT-00706,2025-01-18,Metro Care,East,Pediatrics,Asthma,Dr. Rao,IPD,51,11,93959.54,Under Observation,Other
+PT-00707,2024-10-28,Sunrise Medical,South,Oncology,Breast Cancer,Dr. Gupta,OPD,69,20,18991.61,Referred,Female
+PT-00708,2024-04-15,Metro Care,West,Orthopedics,Fracture,Dr. Rao,Emergency,11,19,66676.4,Referred,Male
+PT-00709,2024-07-01,Metro Care,West,Pediatrics,Infection,Dr. Rao,IPD,22,16,87384.45,Under Observation,Other
+PT-00710,2025-09-14,Metro Care,North,Orthopedics,Back Pain,Dr. Singh,IPD,14,17,28616.78,Under Observation,Female
+PT-00711,2025-06-15,Metro Care,West,Neurology,Migraine,Dr. Joshi,Emergency,3,16,114316.33,Referred,Female
+PT-00712,2024-01-08,Sunrise Medical,East,General Medicine,Flu,Dr. Gupta,IPD,16,8,99421.28,Recovered,Male
+PT-00713,2024-07-22,Central Health,East,Oncology,Lymphoma,Dr. Nair,OPD,35,2,59399.27,Recovered,Male
+PT-00714,2024-11-29,Metro Care,West,Neurology,Migraine,Dr. Patel,Emergency,42,3,48857.36,Improved,Male
+PT-00715,2024-08-07,Green Valley Hospital,West,Orthopedics,Back Pain,Dr. Reddy,IPD,13,20,22887.39,Improved,Female
+PT-00716,2024-09-29,Sunrise Medical,North,Oncology,Lung Cancer,Dr. Khan,OPD,5,20,7880.58,Referred,Male
+PT-00717,2025-12-13,Central Health,West,Oncology,Lung Cancer,Dr. Joshi,OPD,78,4,74846.95,Improved,Female
+PT-00718,2025-06-10,Central Health,East,Cardiology,Coronary Artery Disease,Dr. Das,OPD,18,8,44915.92,Referred,Other
+PT-00719,2025-08-20,Central Health,West,Oncology,Lung Cancer,Dr. Mehta,IPD,57,11,9358.38,Referred,Female
+PT-00720,2025-06-06,Metro Care,East,Orthopedics,Fracture,Dr. Joshi,IPD,44,11,60393.64,Under Observation,Female
+PT-00721,2024-07-01,Central Health,South,Neurology,Stroke,Dr. Khan,IPD,16,10,101385.22,Recovered,Other
+PT-00722,2024-02-10,City General,South,Oncology,Lung Cancer,Dr. Khan,Emergency,82,1,5484.0,Improved,Other
+PT-00723,2024-05-14,City General,East,General Medicine,Diabetes,Dr. Iyer,OPD,27,8,11047.91,Recovered,Female
+PT-00724,2025-10-10,Green Valley Hospital,South,Neurology,Epilepsy,Dr. Gupta,OPD,37,7,6470.24,Referred,Female
+PT-00725,2025-08-23,Central Health,West,Pediatrics,Dehydration,Dr. Rao,Emergency,29,13,74986.76,Under Observation,Female
+PT-00726,2025-10-20,Green Valley Hospital,South,General Medicine,Flu,Dr. Reddy,OPD,17,10,87024.89,Referred,Other
+PT-00727,2024-10-21,Sunrise Medical,North,General Medicine,Anemia,Dr. Joshi,OPD,23,12,22205.8,Recovered,Other
+PT-00728,2024-07-23,Central Health,South,Orthopedics,Fracture,Dr. Gupta,OPD,81,5,100769.79,Referred,Other
+PT-00729,2024-04-02,Central Health,South,Cardiology,Hypertension,Dr. Das,Emergency,63,1,46815.87,Improved,Male
+PT-00730,2025-06-29,Sunrise Medical,West,General Medicine,Anemia,Dr. Das,IPD,12,1,56924.37,Under Observation,Male
+PT-00731,2024-09-23,Metro Care,East,Orthopedics,Arthritis,Dr. Mehta,OPD,49,11,58909.35,Improved,Other
+PT-00732,2025-06-07,Green Valley Hospital,West,Cardiology,Coronary Artery Disease,Dr. Gupta,IPD,31,3,19237.38,Recovered,Female
+PT-00733,2024-05-03,Green Valley Hospital,South,Cardiology,Arrhythmia,Dr. Patel,Emergency,28,15,104611.07,Improved,Female
+PT-00734,2025-11-02,Central Health,South,General Medicine,Anemia,Dr. Sharma,Emergency,24,19,28029.22,Improved,Male
+PT-00735,2025-02-25,Sunrise Medical,North,Pediatrics,Dehydration,Dr. Reddy,Emergency,42,7,109382.88,Recovered,Other
+PT-00736,2024-08-30,Sunrise Medical,East,Neurology,Migraine,Dr. Gupta,Emergency,32,5,67493.53,Improved,Female
+PT-00737,2025-05-15,Green Valley Hospital,West,Pediatrics,Infection,Dr. Singh,OPD,51,4,33846.45,Referred,Male
+PT-00738,2025-08-14,Green Valley Hospital,North,Cardiology,Arrhythmia,Dr. Rao,Emergency,78,9,41583.34,Under Observation,Male
+PT-00739,2024-06-14,City General,East,Orthopedics,Back Pain,Dr. Singh,IPD,77,3,22983.84,Under Observation,Other
+PT-00740,2025-12-25,Metro Care,South,Oncology,Lymphoma,Dr. Nair,IPD,67,16,15720.29,Improved,Male
+PT-00741,2024-05-17,Metro Care,West,Orthopedics,Fracture,Dr. Reddy,IPD,7,4,97947.69,Improved,Male
+PT-00742,2025-05-15,Central Health,West,Cardiology,Hypertension,Dr. Joshi,IPD,65,18,33674.11,Under Observation,Female
+PT-00743,2025-11-14,Central Health,East,General Medicine,Diabetes,Dr. Rao,OPD,82,12,83965.05,Under Observation,Male
+PT-00744,2024-08-29,Green Valley Hospital,North,Cardiology,Hypertension,Dr. Nair,IPD,42,10,4537.1,Recovered,Female
+PT-00745,2024-08-03,Central Health,North,Cardiology,Coronary Artery Disease,Dr. Sharma,OPD,83,6,100634.13,Improved,Other
+PT-00746,2024-04-04,Metro Care,South,Pediatrics,Dehydration,Dr. Mehta,Emergency,84,1,43419.09,Improved,Male
+PT-00747,2025-03-01,Green Valley Hospital,North,Pediatrics,Asthma,Dr. Singh,IPD,76,19,109619.4,Under Observation,Male
+PT-00748,2025-10-10,Sunrise Medical,South,Pediatrics,Asthma,Dr. Patel,OPD,21,2,19559.13,Recovered,Other
+PT-00749,2024-02-24,City General,North,General Medicine,Flu,Dr. Patel,OPD,49,5,50688.1,Under Observation,Male
+PT-00750,2024-02-02,Green Valley Hospital,South,Orthopedics,Fracture,Dr. Reddy,Emergency,85,20,7417.51,Under Observation,Male
+PT-00751,2024-02-07,Metro Care,South,Orthopedics,Back Pain,Dr. Das,Emergency,44,7,90245.84,Improved,Other
+PT-00752,2025-06-17,City General,South,Cardiology,Arrhythmia,Dr. Khan,OPD,13,10,23513.43,Recovered,Female
+PT-00753,2024-05-23,Metro Care,North,Cardiology,Arrhythmia,Dr. Nair,IPD,42,17,82757.4,Improved,Male
+PT-00754,2025-08-28,Sunrise Medical,East,Pediatrics,Infection,Dr. Iyer,IPD,49,1,46630.29,Recovered,Other
+PT-00755,2025-11-13,Central Health,East,General Medicine,Anemia,Dr. Rao,IPD,75,7,2645.24,Under Observation,Male
+PT-00756,2024-05-25,Metro Care,South,Cardiology,Hypertension,Dr. Das,Emergency,71,4,116344.05,Referred,Other
+PT-00757,2024-08-05,City General,East,Neurology,Epilepsy,Dr. Patel,IPD,20,5,38566.06,Recovered,Male
+PT-00758,2025-09-20,Sunrise Medical,West,Oncology,Breast Cancer,Dr. Singh,IPD,64,12,52139.03,Referred,Male
+PT-00759,2024-03-28,Green Valley Hospital,West,Orthopedics,Back Pain,Dr. Nair,OPD,53,15,75282.41,Improved,Male
+PT-00760,2024-12-16,Metro Care,East,Orthopedics,Arthritis,Dr. Rao,IPD,81,4,64898.05,Recovered,Male
+PT-00761,2024-09-12,City General,North,General Medicine,Anemia,Dr. Sharma,IPD,47,2,104308.38,Under Observation,Female
+PT-00762,2024-11-11,Central Health,North,Pediatrics,Dehydration,Dr. Iyer,Emergency,76,14,55548.15,Referred,Female
+PT-00763,2024-09-14,Green Valley Hospital,North,Neurology,Epilepsy,Dr. Rao,Emergency,60,8,101611.87,Under Observation,Male
+PT-00764,2025-06-10,City General,North,Cardiology,Hypertension,Dr. Singh,OPD,53,4,67705.61,Improved,Male
+PT-00765,2025-05-15,Sunrise Medical,West,Oncology,Lung Cancer,Dr. Joshi,OPD,70,3,34949.97,Recovered,Other
+PT-00766,2024-04-19,Sunrise Medical,North,Cardiology,Arrhythmia,Dr. Reddy,OPD,44,15,81247.85,Recovered,Female
+PT-00767,2025-04-08,City General,South,Cardiology,Hypertension,Dr. Sharma,Emergency,30,14,62232.66,Referred,Male
+PT-00768,2024-10-09,Green Valley Hospital,East,Cardiology,Coronary Artery Disease,Dr. Singh,Emergency,23,17,44931.73,Recovered,Other
+PT-00769,2024-07-05,Metro Care,East,Orthopedics,Fracture,Dr. Mehta,Emergency,55,14,4547.98,Referred,Female
+PT-00770,2024-12-07,Sunrise Medical,South,Cardiology,Hypertension,Dr. Nair,Emergency,21,1,16658.32,Under Observation,Female
+PT-00771,2024-03-21,Metro Care,North,Oncology,Lung Cancer,Dr. Joshi,OPD,18,5,53825.04,Under Observation,Male
+PT-00772,2025-02-28,Green Valley Hospital,North,Cardiology,Hypertension,Dr. Khan,Emergency,81,13,117629.18,Recovered,Male
+PT-00773,2025-11-13,Green Valley Hospital,North,Cardiology,Hypertension,Dr. Khan,OPD,3,16,55014.44,Referred,Other
+PT-00774,2024-03-10,Central Health,East,Orthopedics,Back Pain,Dr. Nair,OPD,41,18,92772.04,Improved,Other
+PT-00775,2024-02-13,Metro Care,North,General Medicine,Diabetes,Dr. Nair,Emergency,83,6,39708.24,Under Observation,Female
+PT-00776,2025-10-25,City General,South,Pediatrics,Dehydration,Dr. Mehta,IPD,57,8,118789.5,Recovered,Female
+PT-00777,2024-04-14,Green Valley Hospital,West,Oncology,Lymphoma,Dr. Patel,OPD,28,10,67893.69,Under Observation,Female
+PT-00778,2024-09-11,Sunrise Medical,South,Cardiology,Coronary Artery Disease,Dr. Iyer,Emergency,24,9,58887.3,Improved,Other
+PT-00779,2024-10-23,Central Health,North,General Medicine,Anemia,Dr. Nair,Emergency,2,20,81193.45,Recovered,Other
+PT-00780,2024-01-27,Sunrise Medical,West,Neurology,Migraine,Dr. Sharma,IPD,59,5,106302.44,Improved,Male
+PT-00781,2025-11-07,City General,East,Cardiology,Coronary Artery Disease,Dr. Patel,IPD,11,6,8953.39,Improved,Female
+PT-00782,2025-06-09,Central Health,West,General Medicine,Anemia,Dr. Rao,OPD,11,19,90733.77,Under Observation,Male
+PT-00783,2024-10-23,Central Health,North,General Medicine,Anemia,Dr. Patel,IPD,52,19,61678.82,Referred,Female
+PT-00784,2025-04-07,Metro Care,South,Pediatrics,Asthma,Dr. Nair,Emergency,65,4,21384.17,Referred,Female
+PT-00785,2024-09-22,Central Health,North,Cardiology,Arrhythmia,Dr. Das,Emergency,41,1,22777.57,Under Observation,Other
+PT-00786,2025-07-30,City General,East,Cardiology,Hypertension,Dr. Nair,Emergency,12,13,101448.95,Recovered,Male
+PT-00787,2024-10-03,Sunrise Medical,West,Pediatrics,Infection,Dr. Joshi,IPD,20,19,81735.0,Under Observation,Other
+PT-00788,2025-11-11,City General,East,Oncology,Lymphoma,Dr. Sharma,IPD,46,16,113334.24,Improved,Other
+PT-00789,2025-08-17,Green Valley Hospital,North,Cardiology,Coronary Artery Disease,Dr. Iyer,Emergency,6,3,108804.78,Under Observation,Other
+PT-00790,2025-11-21,Central Health,South,General Medicine,Diabetes,Dr. Iyer,IPD,49,10,23300.94,Referred,Male
+PT-00791,2024-07-05,Metro Care,North,Oncology,Lymphoma,Dr. Nair,Emergency,82,13,96249.04,Referred,Other
+PT-00792,2025-09-18,Green Valley Hospital,North,Oncology,Lung Cancer,Dr. Khan,Emergency,66,9,66748.82,Referred,Male
+PT-00793,2024-12-12,City General,West,Cardiology,Coronary Artery Disease,Dr. Rao,OPD,46,18,3864.79,Improved,Other
+PT-00794,2024-01-01,Central Health,South,Oncology,Lung Cancer,Dr. Khan,IPD,52,5,66257.81,Improved,Other
+PT-00795,2025-02-08,Green Valley Hospital,South,Cardiology,Coronary Artery Disease,Dr. Joshi,Emergency,78,9,18651.48,Recovered,Female
+PT-00796,2024-11-03,City General,South,Cardiology,Arrhythmia,Dr. Patel,IPD,32,3,100379.92,Referred,Other
+PT-00797,2025-02-21,City General,South,Pediatrics,Dehydration,Dr. Singh,Emergency,53,7,98246.45,Recovered,Female
+PT-00798,2024-11-24,Central Health,North,Orthopedics,Fracture,Dr. Das,Emergency,3,9,7645.43,Improved,Female
+PT-00799,2024-05-07,Central Health,North,Neurology,Epilepsy,Dr. Das,Emergency,84,9,60732.06,Recovered,Male
+PT-00800,2025-03-02,Green Valley Hospital,North,General Medicine,Flu,Dr. Mehta,IPD,62,19,34648.01,Recovered,Other
+PT-00801,2025-08-09,Central Health,North,Orthopedics,Back Pain,Dr. Joshi,IPD,1,18,32896.29,Under Observation,Female
+PT-00802,2025-03-29,Metro Care,West,Pediatrics,Asthma,Dr. Joshi,OPD,29,3,13885.53,Referred,Other
+PT-00803,2025-07-13,Green Valley Hospital,South,Orthopedics,Arthritis,Dr. Reddy,IPD,51,9,76124.34,Under Observation,Female
+PT-00804,2024-12-01,Metro Care,East,Pediatrics,Infection,Dr. Iyer,IPD,7,3,69148.51,Recovered,Male
+PT-00805,2024-02-29,Green Valley Hospital,East,Pediatrics,Asthma,Dr. Singh,IPD,49,6,87379.84,Recovered,Female
+PT-00806,2025-11-30,City General,South,Cardiology,Hypertension,Dr. Nair,IPD,72,14,58251.5,Under Observation,Male
+PT-00807,2024-04-12,Central Health,East,Oncology,Lung Cancer,Dr. Iyer,Emergency,77,5,31704.96,Recovered,Female
+PT-00808,2025-11-02,Central Health,East,Oncology,Breast Cancer,Dr. Rao,Emergency,68,20,8275.33,Referred,Male
+PT-00809,2025-11-29,Metro Care,West,Cardiology,Coronary Artery Disease,Dr. Das,Emergency,53,13,110659.74,Recovered,Female
+PT-00810,2024-11-18,Green Valley Hospital,East,Oncology,Lung Cancer,Dr. Mehta,Emergency,44,10,21514.94,Recovered,Other
+PT-00811,2024-07-15,Central Health,North,Oncology,Lung Cancer,Dr. Das,OPD,32,8,92740.63,Referred,Female
+PT-00812,2025-03-04,Metro Care,East,Oncology,Lung Cancer,Dr. Sharma,OPD,51,6,94535.3,Referred,Other
+PT-00813,2024-01-10,Green Valley Hospital,South,Pediatrics,Infection,Dr. Rao,OPD,23,2,29396.0,Improved,Female
+PT-00814,2025-12-11,Green Valley Hospital,East,Orthopedics,Arthritis,Dr. Das,OPD,41,16,52811.38,Recovered,Female
+PT-00815,2025-12-27,City General,North,Cardiology,Hypertension,Dr. Iyer,IPD,33,9,11790.15,Under Observation,Male
+PT-00816,2025-08-25,Central Health,West,Cardiology,Arrhythmia,Dr. Mehta,IPD,64,16,4264.15,Improved,Male
+PT-00817,2025-03-30,City General,East,Cardiology,Hypertension,Dr. Mehta,OPD,53,12,70396.15,Referred,Male
+PT-00818,2024-06-17,City General,South,General Medicine,Flu,Dr. Joshi,Emergency,30,4,11446.41,Under Observation,Female
+PT-00819,2025-01-30,Central Health,North,Orthopedics,Arthritis,Dr. Mehta,IPD,45,19,43122.01,Improved,Female
+PT-00820,2024-05-06,Central Health,South,Neurology,Stroke,Dr. Joshi,Emergency,33,5,23042.34,Referred,Female
+PT-00821,2024-09-17,Metro Care,East,Cardiology,Hypertension,Dr. Khan,IPD,60,14,81908.92,Referred,Other
+PT-00822,2024-04-24,Sunrise Medical,South,Orthopedics,Fracture,Dr. Rao,IPD,58,3,101847.42,Referred,Other
+PT-00823,2025-11-29,Central Health,North,Pediatrics,Dehydration,Dr. Mehta,Emergency,51,16,88389.24,Improved,Male
+PT-00824,2025-05-16,Sunrise Medical,North,General Medicine,Flu,Dr. Singh,IPD,69,6,78295.13,Under Observation,Other
+PT-00825,2024-01-13,Central Health,North,Orthopedics,Fracture,Dr. Patel,IPD,50,12,107984.36,Improved,Male
+PT-00826,2024-02-03,Green Valley Hospital,South,Neurology,Epilepsy,Dr. Iyer,IPD,70,7,86484.09,Improved,Female
+PT-00827,2024-11-08,City General,North,Pediatrics,Asthma,Dr. Reddy,IPD,14,8,41395.33,Recovered,Other
+PT-00828,2025-06-10,City General,West,Oncology,Lung Cancer,Dr. Iyer,OPD,36,10,58215.05,Referred,Female
+PT-00829,2024-02-24,Central Health,South,General Medicine,Flu,Dr. Joshi,Emergency,9,14,33244.2,Under Observation,Other
+PT-00830,2024-04-19,City General,East,Pediatrics,Asthma,Dr. Singh,IPD,77,18,55414.53,Recovered,Male
+PT-00831,2025-11-07,Metro Care,West,Pediatrics,Infection,Dr. Nair,IPD,75,17,115340.54,Under Observation,Other
+PT-00832,2024-03-03,Metro Care,East,Pediatrics,Dehydration,Dr. Mehta,IPD,18,20,93728.32,Under Observation,Male
+PT-00833,2025-01-20,Sunrise Medical,North,Neurology,Epilepsy,Dr. Patel,IPD,77,9,82520.29,Under Observation,Other
+PT-00834,2025-07-24,Sunrise Medical,West,Neurology,Migraine,Dr. Rao,IPD,31,7,33966.45,Improved,Other
+PT-00835,2025-05-26,City General,West,Cardiology,Hypertension,Dr. Rao,IPD,27,18,117154.84,Improved,Other
+PT-00836,2024-08-05,Sunrise Medical,South,Pediatrics,Asthma,Dr. Patel,OPD,15,18,86123.66,Recovered,Male
+PT-00837,2024-03-05,Central Health,West,Orthopedics,Fracture,Dr. Mehta,Emergency,49,1,106953.23,Recovered,Male
+PT-00838,2025-11-18,Central Health,West,Cardiology,Arrhythmia,Dr. Reddy,Emergency,16,20,101349.82,Recovered,Other
+PT-00839,2024-04-05,Metro Care,North,Cardiology,Coronary Artery Disease,Dr. Reddy,OPD,71,13,24748.72,Referred,Female
+PT-00840,2025-08-26,Central Health,North,General Medicine,Diabetes,Dr. Mehta,Emergency,54,3,77835.51,Improved,Male
+PT-00841,2024-11-19,City General,North,Neurology,Epilepsy,Dr. Sharma,OPD,3,19,50518.49,Under Observation,Female
+PT-00842,2024-12-03,Central Health,West,Orthopedics,Fracture,Dr. Mehta,OPD,43,9,45981.85,Recovered,Other
+PT-00843,2025-03-08,Metro Care,North,Cardiology,Coronary Artery Disease,Dr. Patel,OPD,83,13,53359.97,Under Observation,Female
+PT-00844,2024-10-15,City General,West,Neurology,Migraine,Dr. Joshi,Emergency,13,8,85802.66,Under Observation,Other
+PT-00845,2024-02-12,Central Health,North,Pediatrics,Infection,Dr. Iyer,IPD,25,16,93260.05,Under Observation,Female
+PT-00846,2025-01-21,Central Health,West,Pediatrics,Asthma,Dr. Rao,Emergency,78,5,37068.63,Under Observation,Male
+PT-00847,2025-07-22,Central Health,North,Pediatrics,Asthma,Dr. Mehta,IPD,85,18,65942.43,Under Observation,Other
+PT-00848,2025-03-15,Sunrise Medical,East,Cardiology,Coronary Artery Disease,Dr. Mehta,OPD,73,19,6099.6,Under Observation,Female
+PT-00849,2024-01-23,City General,South,Cardiology,Arrhythmia,Dr. Das,IPD,46,5,72377.44,Under Observation,Other
+PT-00850,2025-01-24,City General,East,Pediatrics,Dehydration,Dr. Patel,IPD,1,6,68190.47,Referred,Male
+PT-00851,2024-11-17,City General,West,Cardiology,Coronary Artery Disease,Dr. Mehta,Emergency,38,17,44941.81,Recovered,Other
+PT-00852,2025-09-08,Sunrise Medical,North,General Medicine,Diabetes,Dr. Patel,IPD,83,13,59872.64,Improved,Female
+PT-00853,2024-05-21,Green Valley Hospital,East,Cardiology,Arrhythmia,Dr. Rao,OPD,19,13,86250.49,Under Observation,Female
+PT-00854,2025-12-25,Metro Care,East,Pediatrics,Dehydration,Dr. Khan,OPD,14,2,11247.66,Referred,Other
+PT-00855,2024-11-22,Green Valley Hospital,South,Neurology,Epilepsy,Dr. Sharma,IPD,19,2,59617.52,Improved,Female
+PT-00856,2024-02-20,City General,West,Oncology,Breast Cancer,Dr. Singh,IPD,44,1,85961.03,Under Observation,Female
+PT-00857,2024-10-12,Green Valley Hospital,South,Cardiology,Coronary Artery Disease,Dr. Joshi,OPD,72,5,22672.06,Referred,Other
+PT-00858,2025-06-16,Central Health,South,Neurology,Migraine,Dr. Rao,IPD,34,16,9363.26,Under Observation,Male
+PT-00859,2025-02-02,Central Health,East,Cardiology,Hypertension,Dr. Sharma,Emergency,9,3,119258.08,Recovered,Female
+PT-00860,2024-04-03,City General,East,Pediatrics,Dehydration,Dr. Sharma,IPD,23,2,84516.76,Under Observation,Male
+PT-00861,2024-03-23,City General,East,General Medicine,Diabetes,Dr. Singh,Emergency,7,14,39510.55,Improved,Male
+PT-00862,2025-08-30,Metro Care,North,Cardiology,Hypertension,Dr. Sharma,Emergency,33,14,56829.12,Recovered,Other
+PT-00863,2025-12-16,Metro Care,South,Pediatrics,Infection,Dr. Gupta,OPD,73,11,68508.49,Under Observation,Female
+PT-00864,2024-12-18,Sunrise Medical,East,Pediatrics,Dehydration,Dr. Khan,Emergency,15,14,69837.41,Under Observation,Other
+PT-00865,2024-05-24,Green Valley Hospital,South,Cardiology,Arrhythmia,Dr. Khan,IPD,11,17,95681.21,Improved,Other
+PT-00866,2024-06-06,Metro Care,West,Cardiology,Hypertension,Dr. Singh,IPD,24,2,32793.49,Recovered,Female
+PT-00867,2025-03-24,Metro Care,South,Neurology,Migraine,Dr. Iyer,OPD,54,12,116571.37,Recovered,Female
+PT-00868,2025-04-03,Sunrise Medical,South,Neurology,Stroke,Dr. Reddy,Emergency,39,14,53662.05,Improved,Other
+PT-00869,2025-01-26,Metro Care,West,Neurology,Migraine,Dr. Rao,IPD,7,8,39855.54,Referred,Female
+PT-00870,2025-12-22,City General,West,Cardiology,Coronary Artery Disease,Dr. Iyer,Emergency,80,9,98415.77,Referred,Female
+PT-00871,2024-07-29,Central Health,South,Cardiology,Coronary Artery Disease,Dr. Reddy,OPD,77,6,115408.21,Recovered,Other
+PT-00872,2025-10-06,Metro Care,North,Neurology,Epilepsy,Dr. Gupta,IPD,14,16,15088.97,Improved,Male
+PT-00873,2025-02-01,City General,North,Cardiology,Hypertension,Dr. Rao,Emergency,38,17,56867.22,Under Observation,Other
+PT-00874,2024-06-21,City General,West,Oncology,Breast Cancer,Dr. Reddy,IPD,48,6,83191.67,Improved,Female
+PT-00875,2024-01-01,City General,South,Neurology,Stroke,Dr. Rao,Emergency,41,6,113008.37,Referred,Male
+PT-00876,2024-03-21,Metro Care,North,Cardiology,Hypertension,Dr. Iyer,OPD,24,2,103541.96,Referred,Other
+PT-00877,2025-10-10,Central Health,East,General Medicine,Anemia,Dr. Sharma,Emergency,37,15,71613.56,Recovered,Female
+PT-00878,2025-04-19,Central Health,North,Cardiology,Coronary Artery Disease,Dr. Iyer,IPD,76,5,85241.68,Referred,Other
+PT-00879,2024-02-19,City General,West,Cardiology,Hypertension,Dr. Khan,IPD,80,3,80805.18,Improved,Female
+PT-00880,2024-05-01,City General,East,General Medicine,Diabetes,Dr. Iyer,OPD,5,19,26383.45,Improved,Female
+PT-00881,2024-03-06,City General,East,Cardiology,Arrhythmia,Dr. Gupta,IPD,13,10,74360.02,Improved,Other
+PT-00882,2025-07-12,Metro Care,East,Neurology,Stroke,Dr. Singh,Emergency,73,6,74950.44,Referred,Male
+PT-00883,2024-03-01,Green Valley Hospital,West,Cardiology,Coronary Artery Disease,Dr. Nair,IPD,2,2,48080.88,Recovered,Female
+PT-00884,2024-03-01,City General,West,Pediatrics,Infection,Dr. Reddy,Emergency,62,18,113291.29,Referred,Male
+PT-00885,2024-09-30,Sunrise Medical,South,General Medicine,Diabetes,Dr. Gupta,OPD,73,17,119543.62,Referred,Female
+PT-00886,2024-08-18,City General,North,Pediatrics,Dehydration,Dr. Das,Emergency,59,12,115673.67,Under Observation,Male
+PT-00887,2025-10-10,Metro Care,North,Neurology,Epilepsy,Dr. Patel,Emergency,28,6,3445.87,Under Observation,Female
+PT-00888,2024-10-19,City General,West,Neurology,Migraine,Dr. Joshi,Emergency,24,6,108114.16,Recovered,Other
+PT-00889,2024-08-12,Sunrise Medical,East,Orthopedics,Back Pain,Dr. Iyer,OPD,9,5,113775.43,Recovered,Other
+PT-00890,2025-11-24,City General,East,Cardiology,Arrhythmia,Dr. Singh,OPD,82,14,7180.47,Under Observation,Other
+PT-00891,2024-03-31,Green Valley Hospital,West,Neurology,Migraine,Dr. Mehta,OPD,18,4,4138.48,Recovered,Female
+PT-00892,2024-12-08,Central Health,West,General Medicine,Flu,Dr. Iyer,IPD,24,15,115028.31,Recovered,Male
+PT-00893,2024-11-15,Sunrise Medical,West,Pediatrics,Dehydration,Dr. Sharma,OPD,31,14,72247.61,Under Observation,Other
+PT-00894,2025-04-13,Metro Care,East,Orthopedics,Fracture,Dr. Joshi,OPD,10,5,106457.45,Referred,Female
+PT-00895,2024-01-02,Green Valley Hospital,North,Oncology,Breast Cancer,Dr. Patel,Emergency,21,5,84151.11,Improved,Other
+PT-00896,2025-12-18,Sunrise Medical,North,Pediatrics,Asthma,Dr. Gupta,IPD,85,14,23759.57,Improved,Male
+PT-00897,2025-08-09,Green Valley Hospital,North,Neurology,Stroke,Dr. Gupta,Emergency,73,17,94816.97,Recovered,Female
+PT-00898,2025-07-02,Metro Care,East,Cardiology,Hypertension,Dr. Joshi,IPD,11,7,61618.11,Referred,Other
+PT-00899,2024-06-20,City General,West,General Medicine,Flu,Dr. Joshi,IPD,6,16,83606.42,Recovered,Female
+PT-00900,2024-08-09,City General,West,Orthopedics,Arthritis,Dr. Nair,OPD,66,20,65359.92,Under Observation,Male

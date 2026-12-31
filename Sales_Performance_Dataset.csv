@@ -1,0 +1,1001 @@
+Order_ID,Order_Date,Customer,Region,State,Category,Product,Quantity,Unit_Price,Discount_Rate,Sales,Profit,Sales_Channel
+ORD-00001,2025-10-16,Customer 070,North,Delhi,Office Supplies,Paper,4,10161.0,0.0,40644.0,9213.55,Online
+ORD-00002,2025-08-27,Customer 026,West,Maharashtra,Technology,Laptop,4,10584.84,0.2,33871.49,14945.56,Distributor
+ORD-00003,2025-10-27,Customer 021,Central,Chhattisgarh,Technology,Printer,10,12626.85,0.0,126268.5,25202.38,Distributor
+ORD-00004,2025-03-08,Customer 045,East,Odisha,Technology,Monitor,6,4734.13,0.15,24144.06,10094.24,Distributor
+ORD-00005,2024-09-27,Customer 080,North,Haryana,Furniture,Office Chair,7,3684.19,0.1,23210.4,4091.91,Retail
+ORD-00006,2025-08-14,Customer 030,South,Kerala,Technology,Laptop,11,10371.24,0.1,102675.28,12821.77,Online
+ORD-00007,2025-01-24,Customer 010,East,Odisha,Office Supplies,Paper,3,16752.62,0.05,47744.97,10926.06,Distributor
+ORD-00008,2025-10-12,Customer 072,South,Kerala,Office Supplies,Pen Set,3,20882.37,0.1,56382.4,6960.82,Online
+ORD-00009,2025-12-02,Customer 073,East,West Bengal,Technology,Laptop,6,18142.24,0.0,108853.44,41405.2,Distributor
+ORD-00010,2024-11-18,Customer 072,South,Kerala,Furniture,Cabinet,11,20729.51,0.1,205222.15,82893.74,Distributor
+ORD-00011,2024-09-26,Customer 012,Central,Chhattisgarh,Office Supplies,Stapler,6,9986.54,0.05,56923.28,16044.19,Online
+ORD-00012,2024-04-22,Customer 060,South,Kerala,Technology,Printer,10,2999.22,0.15,25493.37,6458.92,Distributor
+ORD-00013,2024-09-14,Customer 044,Central,Madhya Pradesh,Office Supplies,Notebook,11,39832.76,0.1,394344.32,77434.4,Online
+ORD-00014,2024-10-27,Customer 023,West,Maharashtra,Furniture,Office Chair,12,39432.0,0.1,425865.6,55054.6,Distributor
+ORD-00015,2024-04-18,Customer 068,East,Bihar,Office Supplies,Pen Set,3,16920.04,0.05,48222.11,13116.65,Online
+ORD-00016,2025-09-05,Customer 031,East,Odisha,Technology,Laptop,6,39560.68,0.1,213627.67,79251.75,Distributor
+ORD-00017,2024-03-21,Customer 071,North,Haryana,Furniture,Office Chair,9,34497.67,0.05,294955.08,68512.82,Online
+ORD-00018,2024-09-28,Customer 052,Central,Uttar Pradesh,Furniture,Desk,9,34023.64,0.05,290902.12,62464.49,Distributor
+ORD-00019,2025-10-27,Customer 076,East,Odisha,Office Supplies,Stapler,2,11268.57,0.0,22537.14,7627.28,Distributor
+ORD-00020,2024-08-23,Customer 005,Central,Madhya Pradesh,Technology,Laptop,12,28454.97,0.05,324386.66,138758.95,Retail
+ORD-00021,2024-03-13,Customer 032,Central,Madhya Pradesh,Furniture,Cabinet,4,24334.64,0.2,77870.85,20234.75,Retail
+ORD-00022,2025-02-20,Customer 007,South,Tamil Nadu,Technology,Printer,6,19147.5,0.15,97652.25,16106.16,Distributor
+ORD-00023,2025-10-31,Customer 018,North,Delhi,Furniture,Bookshelf,2,11302.24,0.05,21474.26,5863.02,Retail
+ORD-00024,2024-07-06,Customer 070,East,Odisha,Technology,Laptop,8,36389.8,0.2,232894.72,97277.82,Online
+ORD-00025,2024-04-05,Customer 022,South,Tamil Nadu,Furniture,Cabinet,8,9736.57,0.15,66208.68,10076.55,Retail
+ORD-00026,2024-01-03,Customer 063,West,Gujarat,Furniture,Bookshelf,7,31392.13,0.2,175795.93,40711.26,Online
+ORD-00027,2024-07-13,Customer 065,East,West Bengal,Technology,Laptop,12,14215.18,0.0,170582.16,43877.38,Distributor
+ORD-00028,2024-06-10,Customer 073,North,Haryana,Technology,Monitor,2,26837.32,0.05,50990.91,16151.58,Online
+ORD-00029,2025-08-15,Customer 034,Central,Madhya Pradesh,Office Supplies,Notebook,7,29633.19,0.2,165945.86,46046.94,Online
+ORD-00030,2025-11-16,Customer 010,East,West Bengal,Furniture,Cabinet,3,30275.31,0.1,81743.34,24450.73,Online
+ORD-00031,2025-04-14,Customer 045,Central,Uttar Pradesh,Technology,Laptop,9,9709.97,0.1,78650.76,31954.96,Online
+ORD-00032,2024-09-07,Customer 068,East,Odisha,Technology,Printer,9,31703.77,0.2,228267.14,28608.36,Online
+ORD-00033,2025-11-14,Customer 020,Central,Chhattisgarh,Office Supplies,Notebook,3,12011.3,0.0,36033.9,7387.04,Retail
+ORD-00034,2024-10-15,Customer 033,Central,Madhya Pradesh,Office Supplies,Paper,4,30984.25,0.1,111543.3,31590.74,Online
+ORD-00035,2024-04-04,Customer 057,West,Gujarat,Technology,Laptop,6,34734.7,0.1,187567.38,74403.84,Distributor
+ORD-00036,2025-12-23,Customer 048,West,Goa,Technology,Laptop,2,42535.53,0.05,80817.51,21817.11,Distributor
+ORD-00037,2025-07-19,Customer 027,South,Karnataka,Technology,Laptop,5,16504.62,0.0,82523.1,12655.32,Distributor
+ORD-00038,2024-09-12,Customer 023,North,Punjab,Office Supplies,Stapler,10,33764.07,0.05,320758.66,52822.57,Retail
+ORD-00039,2024-01-26,Customer 014,South,Kerala,Furniture,Cabinet,11,38903.27,0.05,406539.17,147148.53,Retail
+ORD-00040,2024-02-09,Customer 025,West,Maharashtra,Technology,Printer,6,13837.81,0.05,78875.52,29691.52,Retail
+ORD-00041,2024-12-02,Customer 004,East,West Bengal,Furniture,Bookshelf,11,22996.84,0.2,202372.19,68952.36,Online
+ORD-00042,2024-09-24,Customer 041,South,Kerala,Furniture,Office Chair,2,26906.22,0.1,48431.2,10150.22,Retail
+ORD-00043,2025-09-12,Customer 069,Central,Madhya Pradesh,Furniture,Desk,5,2140.74,0.15,9098.14,4089.09,Distributor
+ORD-00044,2025-11-17,Customer 016,South,Karnataka,Furniture,Office Chair,11,41446.57,0.2,364729.82,126345.27,Distributor
+ORD-00045,2024-11-03,Customer 025,Central,Chhattisgarh,Office Supplies,Stapler,6,18197.66,0.1,98267.36,26241.7,Retail
+ORD-00046,2025-11-11,Customer 001,West,Goa,Office Supplies,Pen Set,10,25674.37,0.15,218232.14,58743.88,Retail
+ORD-00047,2024-10-20,Customer 022,South,Karnataka,Office Supplies,Paper,8,19964.1,0.05,151727.16,42682.76,Distributor
+ORD-00048,2024-03-27,Customer 029,East,Bihar,Office Supplies,Paper,2,36856.29,0.05,70026.95,15964.56,Online
+ORD-00049,2024-05-30,Customer 074,North,Delhi,Technology,Printer,10,38260.74,0.0,382607.4,114672.28,Online
+ORD-00050,2025-12-14,Customer 014,West,Gujarat,Furniture,Desk,3,29574.2,0.0,88722.6,13789.47,Retail
+ORD-00051,2024-08-12,Customer 060,South,Kerala,Office Supplies,Stapler,1,25149.65,0.0,25149.65,7528.99,Distributor
+ORD-00052,2025-06-27,Customer 071,Central,Uttar Pradesh,Furniture,Cabinet,10,36703.04,0.2,293624.32,90781.46,Retail
+ORD-00053,2024-06-11,Customer 031,West,Gujarat,Furniture,Desk,11,12587.41,0.2,110769.21,32132.26,Retail
+ORD-00054,2025-03-26,Customer 020,North,Haryana,Furniture,Desk,5,15212.76,0.2,60851.04,25764.9,Online
+ORD-00055,2025-01-27,Customer 008,South,Kerala,Technology,Laptop,7,18430.83,0.2,103212.65,30576.23,Online
+ORD-00056,2025-03-06,Customer 039,West,Goa,Office Supplies,Notebook,10,17210.09,0.0,172100.9,23904.0,Retail
+ORD-00057,2025-03-05,Customer 050,Central,Uttar Pradesh,Office Supplies,Pen Set,8,9991.06,0.15,67939.21,19684.58,Retail
+ORD-00058,2025-11-15,Customer 051,West,Goa,Technology,Printer,3,44135.38,0.2,105924.91,46723.59,Distributor
+ORD-00059,2025-07-31,Customer 049,North,Delhi,Office Supplies,Stapler,3,39028.28,0.05,111230.6,48208.02,Retail
+ORD-00060,2024-08-04,Customer 011,West,Gujarat,Furniture,Cabinet,5,33877.64,0.15,143979.97,52804.71,Retail
+ORD-00061,2024-01-20,Customer 032,Central,Madhya Pradesh,Furniture,Desk,11,3227.53,0.0,35502.83,7139.73,Online
+ORD-00062,2024-01-21,Customer 060,Central,Madhya Pradesh,Technology,Monitor,8,30175.23,0.2,193121.47,26504.03,Distributor
+ORD-00063,2024-09-19,Customer 040,East,West Bengal,Office Supplies,Notebook,3,43417.73,0.0,130253.19,33740.01,Distributor
+ORD-00064,2025-11-24,Customer 039,West,Gujarat,Office Supplies,Pen Set,2,26705.59,0.05,50740.62,21127.0,Distributor
+ORD-00065,2025-09-06,Customer 044,North,Haryana,Technology,Keyboard,9,19362.75,0.1,156838.27,67008.25,Online
+ORD-00066,2025-03-06,Customer 056,West,Maharashtra,Furniture,Bookshelf,11,40137.14,0.15,375282.26,81281.69,Online
+ORD-00067,2025-06-18,Customer 032,East,Bihar,Office Supplies,Stapler,8,19685.52,0.2,125987.33,45535.53,Online
+ORD-00068,2024-10-12,Customer 028,West,Maharashtra,Furniture,Cabinet,6,1437.19,0.1,7760.83,3026.67,Retail
+ORD-00069,2024-09-21,Customer 053,East,Odisha,Office Supplies,Paper,9,605.28,0.05,5175.14,2182.6,Retail
+ORD-00070,2025-07-22,Customer 052,South,Kerala,Furniture,Cabinet,8,35713.04,0.0,285704.32,100825.7,Distributor
+ORD-00071,2024-09-06,Customer 071,East,Bihar,Office Supplies,Paper,8,24973.26,0.1,179807.47,55665.47,Retail
+ORD-00072,2024-12-26,Customer 069,West,Gujarat,Furniture,Bookshelf,4,5561.42,0.05,21133.4,7309.39,Distributor
+ORD-00073,2024-07-08,Customer 013,South,Tamil Nadu,Office Supplies,Stapler,5,32647.64,0.2,130590.56,33047.12,Online
+ORD-00074,2024-10-30,Customer 007,South,Karnataka,Technology,Keyboard,1,31904.63,0.05,30309.4,10895.54,Distributor
+ORD-00075,2024-10-26,Customer 044,South,Kerala,Furniture,Office Chair,1,25896.78,0.15,22012.26,6428.12,Online
+ORD-00076,2024-02-22,Customer 007,East,Odisha,Technology,Laptop,7,22204.83,0.2,124347.05,30127.17,Online
+ORD-00077,2024-06-01,Customer 080,Central,Chhattisgarh,Technology,Monitor,2,25179.58,0.15,42805.29,10697.69,Online
+ORD-00078,2025-06-19,Customer 008,West,Gujarat,Furniture,Bookshelf,10,44552.9,0.1,400976.1,105196.99,Distributor
+ORD-00079,2024-04-11,Customer 010,South,Kerala,Technology,Keyboard,11,3791.26,0.05,39618.67,15555.94,Online
+ORD-00080,2024-01-03,Customer 059,West,Gujarat,Office Supplies,Stapler,5,1613.9,0.1,7262.55,1573.83,Online
+ORD-00081,2025-12-04,Customer 035,South,Karnataka,Office Supplies,Pen Set,7,5297.72,0.05,35229.84,8324.13,Online
+ORD-00082,2024-03-14,Customer 035,North,Delhi,Furniture,Bookshelf,8,5727.26,0.1,41236.27,9034.37,Distributor
+ORD-00083,2025-07-06,Customer 012,West,Gujarat,Technology,Laptop,7,33093.85,0.2,185325.56,68084.64,Online
+ORD-00084,2025-11-21,Customer 057,Central,Uttar Pradesh,Technology,Keyboard,10,1954.39,0.05,18566.71,5472.25,Retail
+ORD-00085,2024-07-04,Customer 014,Central,Chhattisgarh,Office Supplies,Stapler,2,21229.97,0.15,36090.95,12271.22,Online
+ORD-00086,2024-12-03,Customer 012,West,Goa,Furniture,Bookshelf,11,42541.93,0.2,374368.98,163932.41,Retail
+ORD-00087,2024-09-15,Customer 025,East,West Bengal,Furniture,Office Chair,11,39141.13,0.15,365969.57,114778.41,Distributor
+ORD-00088,2025-01-05,Customer 037,Central,Chhattisgarh,Office Supplies,Stapler,1,9279.59,0.2,7423.67,3019.69,Retail
+ORD-00089,2025-12-16,Customer 053,West,Maharashtra,Technology,Monitor,12,7253.26,0.2,69631.3,31019.87,Online
+ORD-00090,2024-08-18,Customer 035,North,Punjab,Technology,Monitor,8,41979.49,0.1,302252.33,85256.99,Retail
+ORD-00091,2025-05-09,Customer 018,West,Maharashtra,Furniture,Desk,7,8698.88,0.2,48713.73,13750.94,Online
+ORD-00092,2024-10-09,Customer 075,West,Gujarat,Office Supplies,Paper,1,12835.33,0.1,11551.8,2005.77,Distributor
+ORD-00093,2025-05-16,Customer 042,South,Karnataka,Office Supplies,Stapler,6,15059.93,0.2,72287.66,23531.13,Online
+ORD-00094,2025-12-15,Customer 049,South,Kerala,Furniture,Desk,7,2107.58,0.15,12540.1,2724.65,Retail
+ORD-00095,2025-11-10,Customer 057,South,Karnataka,Technology,Monitor,9,43446.11,0.1,351913.49,57361.51,Online
+ORD-00096,2025-06-22,Customer 034,West,Maharashtra,Office Supplies,Pen Set,7,39211.34,0.05,260755.41,110901.02,Retail
+ORD-00097,2025-09-30,Customer 063,West,Goa,Technology,Keyboard,11,38691.5,0.15,361765.52,48886.8,Distributor
+ORD-00098,2024-02-06,Customer 013,Central,Madhya Pradesh,Technology,Keyboard,4,33642.47,0.15,114384.4,14543.81,Retail
+ORD-00099,2024-06-19,Customer 032,East,West Bengal,Technology,Keyboard,1,13307.54,0.1,11976.79,3687.33,Distributor
+ORD-00100,2025-02-25,Customer 031,Central,Uttar Pradesh,Technology,Monitor,3,3691.73,0.15,9413.91,2311.07,Retail
+ORD-00101,2025-08-20,Customer 060,South,Tamil Nadu,Furniture,Bookshelf,8,11601.4,0.0,92811.2,14233.54,Retail
+ORD-00102,2025-11-24,Customer 055,Central,Madhya Pradesh,Technology,Printer,6,44446.18,0.1,240009.37,57398.3,Distributor
+ORD-00103,2024-09-13,Customer 074,West,Gujarat,Technology,Printer,8,4933.4,0.15,33547.12,8764.71,Retail
+ORD-00104,2025-12-17,Customer 064,East,West Bengal,Office Supplies,Stapler,5,513.19,0.0,2565.95,383.6,Retail
+ORD-00105,2024-08-23,Customer 006,Central,Chhattisgarh,Technology,Monitor,10,11390.61,0.05,108210.79,26260.39,Retail
+ORD-00106,2025-03-27,Customer 023,North,Haryana,Furniture,Desk,2,40946.81,0.1,73704.26,14986.38,Online
+ORD-00107,2024-05-15,Customer 038,Central,Chhattisgarh,Office Supplies,Paper,3,11675.11,0.15,29771.53,3893.02,Distributor
+ORD-00108,2024-12-12,Customer 072,North,Punjab,Technology,Monitor,4,38727.31,0.15,131672.85,17222.94,Retail
+ORD-00109,2024-04-02,Customer 048,West,Maharashtra,Furniture,Office Chair,8,16681.07,0.1,120103.7,30878.08,Online
+ORD-00110,2025-11-22,Customer 060,South,Karnataka,Technology,Keyboard,10,10078.32,0.0,100783.2,24219.89,Distributor
+ORD-00111,2024-11-05,Customer 031,West,Maharashtra,Technology,Laptop,1,13800.75,0.15,11730.64,4829.27,Distributor
+ORD-00112,2024-05-18,Customer 013,West,Gujarat,Furniture,Cabinet,10,33440.77,0.05,317687.31,50135.33,Retail
+ORD-00113,2025-09-22,Customer 013,West,Gujarat,Technology,Keyboard,4,20035.73,0.05,76135.77,12768.08,Distributor
+ORD-00114,2025-01-11,Customer 059,Central,Uttar Pradesh,Furniture,Office Chair,7,12523.28,0.0,87662.96,11994.61,Online
+ORD-00115,2025-11-09,Customer 073,South,Kerala,Office Supplies,Notebook,1,35437.74,0.05,33665.85,4164.1,Online
+ORD-00116,2024-03-11,Customer 077,Central,Madhya Pradesh,Office Supplies,Pen Set,4,14885.9,0.05,56566.42,10733.34,Online
+ORD-00117,2024-10-10,Customer 046,South,Tamil Nadu,Office Supplies,Paper,3,5080.2,0.0,15240.6,6195.38,Online
+ORD-00118,2025-08-25,Customer 009,East,West Bengal,Technology,Keyboard,1,5835.12,0.15,4959.85,1370.86,Retail
+ORD-00119,2025-04-04,Customer 067,East,Bihar,Office Supplies,Notebook,8,22747.17,0.2,145581.89,63428.51,Retail
+ORD-00120,2025-04-14,Customer 057,North,Delhi,Furniture,Cabinet,7,30921.47,0.15,183982.75,39539.29,Online
+ORD-00121,2024-03-23,Customer 042,East,Bihar,Technology,Laptop,3,12484.47,0.2,29962.73,8061.24,Retail
+ORD-00122,2025-09-03,Customer 071,Central,Chhattisgarh,Furniture,Cabinet,2,35720.36,0.0,71440.72,12043.36,Distributor
+ORD-00123,2024-08-08,Customer 013,West,Gujarat,Technology,Printer,6,37259.75,0.15,190024.73,59425.18,Retail
+ORD-00124,2025-03-13,Customer 011,East,Bihar,Furniture,Bookshelf,3,30953.92,0.15,78932.5,33770.96,Online
+ORD-00125,2025-03-18,Customer 072,North,Haryana,Office Supplies,Paper,3,25103.23,0.2,60247.75,8092.11,Retail
+ORD-00126,2025-11-17,Customer 046,North,Punjab,Furniture,Cabinet,12,2457.36,0.1,26539.49,6684.36,Online
+ORD-00127,2025-08-14,Customer 048,Central,Madhya Pradesh,Technology,Printer,4,38150.28,0.1,137341.01,23488.99,Online
+ORD-00128,2024-10-12,Customer 035,Central,Madhya Pradesh,Furniture,Office Chair,10,41819.43,0.1,376374.87,165772.6,Distributor
+ORD-00129,2024-11-12,Customer 004,East,Odisha,Technology,Monitor,3,25549.5,0.15,65151.22,27821.97,Online
+ORD-00130,2025-06-27,Customer 073,South,Karnataka,Furniture,Cabinet,6,7209.81,0.1,38932.97,8248.86,Distributor
+ORD-00131,2024-03-27,Customer 063,North,Delhi,Technology,Laptop,11,3808.93,0.15,35613.5,8246.67,Distributor
+ORD-00132,2025-03-28,Customer 076,West,Gujarat,Technology,Laptop,6,19431.63,0.1,104930.8,23734.1,Retail
+ORD-00133,2025-06-23,Customer 028,East,West Bengal,Technology,Printer,10,2606.97,0.05,24766.21,8681.34,Online
+ORD-00134,2024-09-18,Customer 069,East,Odisha,Technology,Laptop,8,33653.58,0.05,255767.21,104191.56,Distributor
+ORD-00135,2024-08-23,Customer 059,Central,Uttar Pradesh,Office Supplies,Paper,2,17958.64,0.0,35917.28,10992.39,Online
+ORD-00136,2024-11-16,Customer 003,Central,Chhattisgarh,Office Supplies,Stapler,12,28860.35,0.1,311691.78,128414.77,Retail
+ORD-00137,2024-06-24,Customer 076,Central,Chhattisgarh,Office Supplies,Paper,2,19736.52,0.0,39473.04,14593.4,Retail
+ORD-00138,2025-06-20,Customer 015,North,Punjab,Furniture,Bookshelf,4,15088.13,0.05,57334.89,24355.56,Distributor
+ORD-00139,2025-06-06,Customer 078,South,Karnataka,Furniture,Desk,4,4760.78,0.1,17138.81,6596.73,Online
+ORD-00140,2025-11-02,Customer 073,North,Delhi,Office Supplies,Stapler,8,33986.9,0.2,217516.16,65659.7,Distributor
+ORD-00141,2025-10-12,Customer 039,Central,Chhattisgarh,Office Supplies,Paper,3,19873.36,0.15,50677.07,15409.44,Retail
+ORD-00142,2025-08-28,Customer 037,North,Punjab,Office Supplies,Notebook,5,20859.15,0.0,104295.75,44975.07,Online
+ORD-00143,2025-10-22,Customer 074,North,Haryana,Office Supplies,Stapler,8,26177.77,0.0,209422.16,63159.18,Distributor
+ORD-00144,2024-07-11,Customer 011,East,Bihar,Furniture,Desk,1,20355.96,0.1,18320.36,2304.94,Distributor
+ORD-00145,2025-10-23,Customer 048,South,Tamil Nadu,Technology,Printer,8,23654.47,0.2,151388.61,60194.19,Retail
+ORD-00146,2025-01-31,Customer 072,West,Gujarat,Office Supplies,Notebook,11,29181.65,0.0,320998.15,109525.23,Distributor
+ORD-00147,2025-01-30,Customer 040,East,Odisha,Office Supplies,Pen Set,6,3805.36,0.05,21690.55,3198.79,Distributor
+ORD-00148,2025-12-16,Customer 068,West,Maharashtra,Office Supplies,Notebook,5,25217.65,0.1,113479.43,20613.43,Online
+ORD-00149,2025-10-23,Customer 063,West,Goa,Furniture,Office Chair,6,14002.64,0.05,79815.05,26915.9,Online
+ORD-00150,2024-08-19,Customer 068,South,Tamil Nadu,Technology,Keyboard,2,22919.88,0.2,36671.81,6395.95,Online
+ORD-00151,2025-11-08,Customer 022,East,Bihar,Technology,Printer,3,7426.79,0.2,17824.3,3262.12,Distributor
+ORD-00152,2025-03-24,Customer 031,North,Punjab,Furniture,Desk,8,27535.2,0.15,187239.36,69798.91,Retail
+ORD-00153,2025-04-25,Customer 054,South,Karnataka,Office Supplies,Stapler,8,34659.32,0.15,235683.38,66943.69,Online
+ORD-00154,2024-07-23,Customer 014,Central,Madhya Pradesh,Furniture,Office Chair,11,21704.49,0.1,214874.45,57371.81,Distributor
+ORD-00155,2025-06-12,Customer 056,North,Punjab,Technology,Monitor,5,20301.97,0.2,81207.88,32594.81,Online
+ORD-00156,2024-08-15,Customer 011,West,Gujarat,Technology,Printer,1,17930.96,0.1,16137.86,6006.4,Retail
+ORD-00157,2024-08-17,Customer 061,North,Punjab,Technology,Keyboard,3,6321.34,0.1,17067.62,2513.37,Distributor
+ORD-00158,2024-05-22,Customer 071,West,Gujarat,Office Supplies,Notebook,2,1002.32,0.05,1904.41,332.25,Distributor
+ORD-00159,2025-09-15,Customer 080,Central,Chhattisgarh,Technology,Keyboard,4,13656.63,0.0,54626.52,20283.64,Retail
+ORD-00160,2024-03-05,Customer 038,North,Punjab,Office Supplies,Notebook,11,23264.6,0.05,243115.07,51754.43,Retail
+ORD-00161,2024-01-02,Customer 047,Central,Chhattisgarh,Technology,Printer,3,29947.05,0.0,89841.15,24908.47,Online
+ORD-00162,2025-06-22,Customer 048,Central,Uttar Pradesh,Office Supplies,Notebook,7,39318.92,0.0,275232.44,66118.71,Retail
+ORD-00163,2024-01-17,Customer 043,East,West Bengal,Furniture,Desk,12,29621.13,0.0,355453.56,69457.24,Online
+ORD-00164,2024-02-15,Customer 018,East,Bihar,Furniture,Desk,11,20988.34,0.15,196240.98,47397.53,Online
+ORD-00165,2025-04-13,Customer 066,North,Punjab,Technology,Laptop,4,39877.7,0.1,143559.72,20383.7,Retail
+ORD-00166,2025-07-10,Customer 043,West,Gujarat,Technology,Monitor,5,16160.29,0.0,80801.45,13274.59,Retail
+ORD-00167,2024-05-07,Customer 064,East,Odisha,Furniture,Cabinet,7,15355.79,0.05,102116.0,29231.0,Retail
+ORD-00168,2025-06-15,Customer 042,East,West Bengal,Office Supplies,Stapler,2,19462.73,0.05,36979.19,9984.14,Online
+ORD-00169,2024-03-22,Customer 057,East,Bihar,Furniture,Bookshelf,8,27177.58,0.15,184807.54,73000.31,Retail
+ORD-00170,2025-04-02,Customer 052,North,Haryana,Furniture,Cabinet,5,28830.2,0.0,144151.0,61298.25,Retail
+ORD-00171,2025-06-09,Customer 047,South,Tamil Nadu,Technology,Printer,1,5811.42,0.05,5520.85,1066.02,Retail
+ORD-00172,2025-01-27,Customer 010,Central,Madhya Pradesh,Office Supplies,Pen Set,11,20329.03,0.1,201257.4,65858.58,Distributor
+ORD-00173,2024-05-20,Customer 024,Central,Chhattisgarh,Furniture,Bookshelf,11,12649.24,0.0,139141.64,61423.88,Retail
+ORD-00174,2025-06-14,Customer 037,West,Goa,Technology,Keyboard,5,31726.1,0.05,150698.98,18264.64,Distributor
+ORD-00175,2025-05-17,Customer 041,South,Tamil Nadu,Technology,Laptop,8,7893.64,0.15,53676.75,6489.7,Distributor
+ORD-00176,2024-12-21,Customer 066,North,Haryana,Office Supplies,Paper,5,38333.59,0.05,182084.55,34246.5,Online
+ORD-00177,2024-05-04,Customer 071,South,Tamil Nadu,Technology,Printer,1,16336.21,0.2,13068.97,4290.01,Online
+ORD-00178,2025-09-18,Customer 053,North,Delhi,Furniture,Cabinet,12,32391.3,0.2,310956.48,97776.41,Distributor
+ORD-00179,2024-03-16,Customer 071,South,Karnataka,Office Supplies,Notebook,8,21042.62,0.2,134672.77,45291.82,Distributor
+ORD-00180,2025-08-24,Customer 042,South,Tamil Nadu,Furniture,Office Chair,2,23386.88,0.1,42096.38,16655.99,Distributor
+ORD-00181,2024-08-18,Customer 039,East,Bihar,Furniture,Office Chair,5,8954.14,0.2,35816.56,12873.59,Distributor
+ORD-00182,2025-06-30,Customer 080,North,Haryana,Office Supplies,Pen Set,10,42381.07,0.05,402620.16,158432.56,Distributor
+ORD-00183,2025-09-11,Customer 027,East,Bihar,Technology,Laptop,2,2188.96,0.2,3502.34,1270.17,Distributor
+ORD-00184,2025-03-02,Customer 052,Central,Uttar Pradesh,Technology,Printer,11,24619.15,0.1,243729.59,70834.69,Retail
+ORD-00185,2025-04-09,Customer 078,North,Haryana,Technology,Monitor,8,18790.64,0.15,127776.35,48896.48,Online
+ORD-00186,2024-11-16,Customer 041,East,Bihar,Furniture,Cabinet,3,34265.83,0.2,82237.99,21764.7,Online
+ORD-00187,2025-04-22,Customer 079,North,Punjab,Furniture,Desk,3,4492.0,0.1,12128.4,1674.0,Retail
+ORD-00188,2024-09-11,Customer 060,South,Karnataka,Office Supplies,Paper,4,34375.99,0.15,116878.37,14180.86,Retail
+ORD-00189,2024-11-11,Customer 046,West,Maharashtra,Technology,Printer,9,20656.79,0.05,176615.55,66937.71,Online
+ORD-00190,2024-02-21,Customer 034,East,Odisha,Office Supplies,Stapler,5,24220.58,0.0,121102.9,37274.73,Distributor
+ORD-00191,2025-01-09,Customer 037,West,Gujarat,Technology,Printer,1,25727.13,0.05,24440.77,8074.43,Online
+ORD-00192,2025-01-30,Customer 013,Central,Chhattisgarh,Office Supplies,Paper,10,30665.88,0.0,306658.8,124976.06,Retail
+ORD-00193,2025-01-17,Customer 006,East,Bihar,Furniture,Desk,4,27170.46,0.15,92379.56,26325.8,Online
+ORD-00194,2024-05-20,Customer 079,East,Odisha,Office Supplies,Stapler,3,27340.78,0.2,65617.87,26501.24,Retail
+ORD-00195,2024-06-15,Customer 073,West,Goa,Office Supplies,Paper,10,15236.35,0.2,121890.8,33438.04,Retail
+ORD-00196,2025-05-01,Customer 034,North,Punjab,Furniture,Office Chair,7,26329.04,0.0,184303.28,46632.38,Distributor
+ORD-00197,2025-08-15,Customer 080,Central,Madhya Pradesh,Office Supplies,Notebook,10,21698.13,0.2,173585.04,42080.78,Retail
+ORD-00198,2024-05-31,Customer 053,South,Tamil Nadu,Office Supplies,Notebook,4,999.34,0.1,3597.62,1121.75,Distributor
+ORD-00199,2024-07-27,Customer 072,West,Goa,Office Supplies,Stapler,12,32773.98,0.05,373623.37,104179.1,Retail
+ORD-00200,2025-11-09,Customer 046,West,Goa,Furniture,Bookshelf,3,20765.91,0.2,49838.18,16797.07,Distributor
+ORD-00201,2025-11-28,Customer 039,East,Bihar,Furniture,Desk,4,12663.44,0.1,45588.38,17131.83,Retail
+ORD-00202,2025-12-22,Customer 036,South,Kerala,Office Supplies,Stapler,6,21669.18,0.2,104012.06,14757.11,Retail
+ORD-00203,2024-05-04,Customer 037,Central,Uttar Pradesh,Office Supplies,Stapler,7,36854.23,0.05,245080.63,86795.46,Distributor
+ORD-00204,2024-03-21,Customer 035,East,Odisha,Office Supplies,Paper,12,21636.7,0.05,246658.38,43603.27,Distributor
+ORD-00205,2025-12-13,Customer 030,East,West Bengal,Technology,Monitor,4,2426.83,0.2,7765.86,2916.3,Online
+ORD-00206,2024-04-12,Customer 071,West,Gujarat,Office Supplies,Stapler,2,30701.46,0.05,58332.77,26150.0,Online
+ORD-00207,2025-02-20,Customer 012,West,Gujarat,Office Supplies,Pen Set,5,14554.37,0.0,72771.85,10943.49,Distributor
+ORD-00208,2025-08-10,Customer 005,South,Kerala,Office Supplies,Notebook,3,18892.14,0.05,53842.6,7635.18,Retail
+ORD-00209,2025-05-22,Customer 043,South,Kerala,Furniture,Office Chair,1,13532.89,0.2,10826.31,4488.49,Retail
+ORD-00210,2025-04-10,Customer 043,Central,Uttar Pradesh,Furniture,Desk,9,21140.73,0.05,180753.24,33094.37,Online
+ORD-00211,2025-04-14,Customer 025,East,Bihar,Technology,Laptop,12,15269.48,0.1,164910.38,43310.78,Online
+ORD-00212,2025-09-17,Customer 018,West,Gujarat,Office Supplies,Paper,2,18127.37,0.0,36254.74,14103.9,Retail
+ORD-00213,2024-11-27,Customer 039,South,Tamil Nadu,Furniture,Cabinet,4,20186.09,0.1,72669.92,9822.68,Distributor
+ORD-00214,2025-08-09,Customer 021,North,Punjab,Office Supplies,Paper,12,10748.17,0.0,128978.04,38231.63,Retail
+ORD-00215,2025-12-03,Customer 029,Central,Uttar Pradesh,Furniture,Office Chair,11,41238.45,0.1,408260.65,134199.57,Online
+ORD-00216,2024-05-16,Customer 028,West,Maharashtra,Furniture,Bookshelf,7,31632.04,0.15,188210.64,37656.12,Online
+ORD-00217,2025-11-27,Customer 015,Central,Madhya Pradesh,Office Supplies,Stapler,9,31713.91,0.0,285425.19,42045.77,Online
+ORD-00218,2025-07-14,Customer 027,Central,Madhya Pradesh,Office Supplies,Pen Set,3,14866.08,0.2,35678.59,10853.16,Distributor
+ORD-00219,2025-08-20,Customer 073,West,Maharashtra,Office Supplies,Stapler,1,20486.44,0.2,16389.15,5128.33,Online
+ORD-00220,2025-07-26,Customer 075,West,Goa,Furniture,Office Chair,7,11562.41,0.0,80936.87,16501.77,Online
+ORD-00221,2024-02-16,Customer 061,West,Gujarat,Office Supplies,Notebook,9,44736.45,0.0,402628.05,50157.27,Online
+ORD-00222,2024-10-20,Customer 049,West,Maharashtra,Technology,Printer,6,44679.62,0.15,227866.06,68811.62,Retail
+ORD-00223,2024-03-23,Customer 017,Central,Madhya Pradesh,Office Supplies,Paper,2,8154.54,0.2,13047.26,4178.92,Distributor
+ORD-00224,2024-08-16,Customer 030,North,Delhi,Furniture,Cabinet,11,32401.36,0.15,302952.72,83148.98,Online
+ORD-00225,2025-04-16,Customer 054,East,West Bengal,Furniture,Desk,12,34482.22,0.0,413786.64,75670.07,Distributor
+ORD-00226,2024-01-17,Customer 007,South,Tamil Nadu,Technology,Laptop,10,1655.9,0.2,13247.2,3023.44,Online
+ORD-00227,2024-02-15,Customer 074,West,Gujarat,Technology,Monitor,1,6435.08,0.1,5791.57,2158.67,Retail
+ORD-00228,2025-08-14,Customer 039,Central,Uttar Pradesh,Furniture,Desk,5,39450.19,0.2,157800.76,59499.71,Retail
+ORD-00229,2024-03-03,Customer 045,Central,Uttar Pradesh,Office Supplies,Pen Set,11,30591.94,0.2,269209.07,77113.63,Distributor
+ORD-00230,2025-11-18,Customer 069,West,Goa,Furniture,Cabinet,7,6842.41,0.15,40712.34,15850.13,Retail
+ORD-00231,2024-09-03,Customer 054,South,Karnataka,Office Supplies,Pen Set,8,41176.14,0.2,263527.3,82699.2,Distributor
+ORD-00232,2025-06-26,Customer 048,South,Karnataka,Technology,Keyboard,4,14962.3,0.0,59849.2,8717.96,Online
+ORD-00233,2025-07-02,Customer 025,South,Tamil Nadu,Furniture,Cabinet,11,27282.88,0.0,300111.68,48529.63,Distributor
+ORD-00234,2025-11-18,Customer 025,Central,Madhya Pradesh,Furniture,Desk,6,13747.98,0.0,82487.88,31353.93,Distributor
+ORD-00235,2024-04-30,Customer 037,West,Maharashtra,Office Supplies,Pen Set,7,41193.42,0.2,230683.15,79324.33,Retail
+ORD-00236,2025-04-22,Customer 061,Central,Uttar Pradesh,Furniture,Bookshelf,5,16280.06,0.15,69190.26,20495.45,Retail
+ORD-00237,2024-07-27,Customer 071,East,Odisha,Furniture,Office Chair,10,38904.21,0.05,369589.99,164337.24,Distributor
+ORD-00238,2025-08-16,Customer 064,West,Gujarat,Technology,Monitor,6,10466.34,0.2,50238.43,8791.24,Distributor
+ORD-00239,2025-11-01,Customer 070,East,Odisha,Furniture,Cabinet,8,7695.28,0.1,55406.02,21837.86,Retail
+ORD-00240,2024-07-07,Customer 053,Central,Uttar Pradesh,Technology,Laptop,2,42541.69,0.0,85083.38,16826.79,Online
+ORD-00241,2025-10-07,Customer 080,South,Tamil Nadu,Office Supplies,Pen Set,1,9959.58,0.15,8465.64,2766.94,Distributor
+ORD-00242,2025-11-13,Customer 003,Central,Chhattisgarh,Office Supplies,Stapler,1,446.56,0.2,357.25,112.27,Distributor
+ORD-00243,2024-10-08,Customer 031,Central,Chhattisgarh,Technology,Printer,3,4949.69,0.0,14849.07,4112.49,Online
+ORD-00244,2025-09-26,Customer 032,Central,Chhattisgarh,Furniture,Bookshelf,7,3694.01,0.15,21979.36,6561.51,Distributor
+ORD-00245,2024-08-19,Customer 008,East,Bihar,Technology,Laptop,2,18326.73,0.15,31155.44,8337.46,Distributor
+ORD-00246,2024-01-10,Customer 013,South,Tamil Nadu,Furniture,Cabinet,11,35329.28,0.2,310897.66,39633.66,Distributor
+ORD-00247,2024-02-13,Customer 036,South,Tamil Nadu,Office Supplies,Stapler,5,2238.3,0.0,11191.5,2508.45,Distributor
+ORD-00248,2025-07-31,Customer 039,North,Delhi,Furniture,Office Chair,4,26478.57,0.15,90027.14,12916.31,Online
+ORD-00249,2025-07-31,Customer 011,South,Kerala,Furniture,Bookshelf,7,34039.08,0.05,226359.88,42812.72,Distributor
+ORD-00250,2024-12-20,Customer 051,North,Delhi,Furniture,Desk,2,15425.58,0.2,24680.93,3329.38,Retail
+ORD-00251,2024-01-31,Customer 075,East,Odisha,Furniture,Desk,6,24953.74,0.15,127264.07,39132.45,Distributor
+ORD-00252,2025-01-24,Customer 020,North,Haryana,Furniture,Desk,12,3446.77,0.1,37225.12,14856.81,Distributor
+ORD-00253,2025-02-02,Customer 035,East,Odisha,Technology,Laptop,1,42441.77,0.15,36075.5,11949.19,Online
+ORD-00254,2024-05-15,Customer 012,North,Delhi,Furniture,Cabinet,9,25030.09,0.15,191480.19,79639.16,Retail
+ORD-00255,2025-07-21,Customer 011,North,Haryana,Office Supplies,Paper,7,703.48,0.15,4185.71,1347.91,Distributor
+ORD-00256,2025-07-26,Customer 035,South,Kerala,Office Supplies,Pen Set,11,17225.83,0.05,180009.92,65029.8,Retail
+ORD-00257,2024-05-29,Customer 032,North,Delhi,Furniture,Bookshelf,7,13593.89,0.0,95157.23,31480.75,Distributor
+ORD-00258,2025-10-02,Customer 051,West,Goa,Office Supplies,Pen Set,8,4947.71,0.1,35623.51,15951.02,Retail
+ORD-00259,2025-09-27,Customer 042,West,Gujarat,Furniture,Bookshelf,7,36724.07,0.2,205654.79,83306.42,Distributor
+ORD-00260,2025-12-12,Customer 063,South,Karnataka,Furniture,Desk,7,43597.33,0.1,274663.18,56990.26,Distributor
+ORD-00261,2024-09-05,Customer 070,East,Odisha,Furniture,Cabinet,6,5257.87,0.2,25237.78,9692.97,Online
+ORD-00262,2025-11-29,Customer 009,Central,Madhya Pradesh,Office Supplies,Stapler,12,9552.73,0.1,103169.48,18124.51,Retail
+ORD-00263,2025-11-20,Customer 049,West,Maharashtra,Office Supplies,Paper,4,11482.77,0.05,43634.53,9336.57,Online
+ORD-00264,2025-04-04,Customer 047,Central,Chhattisgarh,Office Supplies,Stapler,9,22871.58,0.15,174967.59,47345.72,Distributor
+ORD-00265,2025-07-03,Customer 079,Central,Uttar Pradesh,Technology,Laptop,4,29643.43,0.1,106716.35,42164.52,Online
+ORD-00266,2025-07-30,Customer 067,West,Gujarat,Furniture,Office Chair,1,4572.5,0.05,4343.88,1222.7,Distributor
+ORD-00267,2025-08-17,Customer 020,Central,Madhya Pradesh,Furniture,Bookshelf,7,20918.38,0.2,117142.93,26023.97,Retail
+ORD-00268,2024-01-26,Customer 044,West,Maharashtra,Furniture,Cabinet,2,5355.71,0.05,10175.85,3409.43,Retail
+ORD-00269,2024-07-30,Customer 039,Central,Chhattisgarh,Furniture,Cabinet,2,19801.74,0.15,33662.96,11605.64,Online
+ORD-00270,2025-12-28,Customer 071,North,Delhi,Furniture,Office Chair,11,36032.25,0.05,376537.01,105325.69,Online
+ORD-00271,2024-12-04,Customer 056,Central,Chhattisgarh,Furniture,Desk,7,28394.75,0.05,188825.09,45061.59,Retail
+ORD-00272,2024-01-30,Customer 009,Central,Madhya Pradesh,Furniture,Cabinet,7,349.58,0.05,2324.71,888.25,Distributor
+ORD-00273,2024-04-14,Customer 063,Central,Madhya Pradesh,Furniture,Bookshelf,4,20671.14,0.1,74416.1,17016.62,Distributor
+ORD-00274,2025-10-16,Customer 080,East,Bihar,Furniture,Cabinet,10,5273.31,0.1,47459.79,8114.63,Online
+ORD-00275,2025-11-20,Customer 015,East,Bihar,Office Supplies,Notebook,11,6157.56,0.0,67733.16,25147.36,Online
+ORD-00276,2025-01-17,Customer 063,South,Kerala,Furniture,Cabinet,10,6333.35,0.15,53833.47,16709.76,Distributor
+ORD-00277,2025-07-04,Customer 080,South,Kerala,Technology,Printer,5,6442.3,0.1,28990.35,4990.54,Online
+ORD-00278,2025-01-02,Customer 053,North,Punjab,Technology,Monitor,7,43377.73,0.2,242915.29,56960.47,Distributor
+ORD-00279,2025-05-18,Customer 029,West,Goa,Furniture,Cabinet,3,3857.78,0.0,11573.34,2168.37,Retail
+ORD-00280,2024-02-03,Customer 064,East,West Bengal,Office Supplies,Paper,3,35166.2,0.2,84398.88,17299.15,Distributor
+ORD-00281,2025-06-07,Customer 006,North,Haryana,Technology,Keyboard,9,37074.23,0.1,300301.26,81419.38,Distributor
+ORD-00282,2025-03-27,Customer 005,Central,Madhya Pradesh,Furniture,Office Chair,12,37378.67,0.05,426116.84,149889.18,Retail
+ORD-00283,2024-09-26,Customer 079,East,West Bengal,Furniture,Office Chair,4,9563.04,0.2,30601.73,6811.51,Distributor
+ORD-00284,2025-03-14,Customer 036,South,Kerala,Technology,Monitor,4,36274.01,0.2,116076.83,38796.46,Distributor
+ORD-00285,2025-07-05,Customer 013,South,Karnataka,Office Supplies,Paper,5,25837.19,0.2,103348.76,12896.77,Online
+ORD-00286,2025-02-25,Customer 042,North,Punjab,Office Supplies,Pen Set,12,38993.63,0.05,444527.38,178584.28,Online
+ORD-00287,2025-11-23,Customer 012,West,Gujarat,Technology,Keyboard,11,18728.0,0.15,175106.8,74434.33,Retail
+ORD-00288,2025-06-11,Customer 012,East,Bihar,Furniture,Cabinet,8,14828.92,0.0,118631.36,19367.81,Distributor
+ORD-00289,2025-04-14,Customer 042,East,West Bengal,Office Supplies,Stapler,4,43570.57,0.05,165568.17,47475.69,Retail
+ORD-00290,2024-12-11,Customer 059,Central,Uttar Pradesh,Technology,Printer,6,40252.84,0.0,241517.04,105020.99,Online
+ORD-00291,2024-05-07,Customer 039,South,Karnataka,Furniture,Office Chair,7,9223.97,0.05,61339.4,9746.29,Online
+ORD-00292,2024-10-07,Customer 040,North,Haryana,Furniture,Bookshelf,2,16827.19,0.05,31971.66,13840.86,Distributor
+ORD-00293,2025-12-17,Customer 017,South,Karnataka,Office Supplies,Notebook,12,4418.99,0.05,50376.49,14742.87,Distributor
+ORD-00294,2024-08-19,Customer 055,Central,Uttar Pradesh,Furniture,Office Chair,1,31347.53,0.0,31347.53,3884.24,Distributor
+ORD-00295,2024-05-15,Customer 048,West,Maharashtra,Technology,Printer,2,32924.74,0.0,65849.48,27389.66,Retail
+ORD-00296,2024-05-20,Customer 022,West,Maharashtra,Office Supplies,Pen Set,2,23943.3,0.0,47886.6,11904.35,Retail
+ORD-00297,2024-12-25,Customer 012,South,Kerala,Office Supplies,Pen Set,7,27781.01,0.15,165297.01,27474.41,Online
+ORD-00298,2024-05-23,Customer 032,North,Haryana,Office Supplies,Stapler,6,43351.7,0.1,234099.18,44231.8,Retail
+ORD-00299,2025-10-22,Customer 078,North,Delhi,Office Supplies,Paper,12,1353.07,0.1,14613.16,5585.19,Distributor
+ORD-00300,2024-07-12,Customer 077,West,Gujarat,Office Supplies,Notebook,4,22345.71,0.0,89382.84,33111.25,Online
+ORD-00301,2025-06-24,Customer 070,North,Punjab,Furniture,Desk,7,38757.51,0.2,217042.06,67525.05,Distributor
+ORD-00302,2024-06-25,Customer 051,West,Maharashtra,Technology,Laptop,1,11909.01,0.0,11909.01,1733.34,Distributor
+ORD-00303,2024-10-20,Customer 036,Central,Chhattisgarh,Furniture,Cabinet,2,28878.1,0.2,46204.96,11398.97,Online
+ORD-00304,2024-11-13,Customer 009,North,Haryana,Technology,Monitor,9,14804.75,0.2,106594.2,25655.4,Retail
+ORD-00305,2025-12-16,Customer 079,West,Goa,Technology,Laptop,4,4016.64,0.15,13656.58,5622.75,Distributor
+ORD-00306,2024-02-26,Customer 021,East,Bihar,Office Supplies,Pen Set,2,718.02,0.05,1364.24,298.09,Retail
+ORD-00307,2024-12-21,Customer 016,Central,Uttar Pradesh,Office Supplies,Paper,3,16828.34,0.1,45436.52,9456.76,Online
+ORD-00308,2024-12-09,Customer 064,West,Gujarat,Office Supplies,Notebook,5,32097.7,0.2,128390.8,31187.94,Retail
+ORD-00309,2025-06-07,Customer 015,East,West Bengal,Furniture,Desk,6,7205.35,0.0,43232.1,6696.28,Online
+ORD-00310,2025-06-05,Customer 023,North,Delhi,Technology,Monitor,1,21308.64,0.15,18112.34,2650.29,Online
+ORD-00311,2025-07-20,Customer 010,West,Maharashtra,Furniture,Desk,7,41226.09,0.1,259724.37,93626.71,Distributor
+ORD-00312,2025-01-16,Customer 052,North,Haryana,Office Supplies,Notebook,3,10159.85,0.2,24383.64,3075.59,Online
+ORD-00313,2025-04-21,Customer 073,East,Odisha,Furniture,Office Chair,9,20635.07,0.1,167144.07,64146.3,Retail
+ORD-00314,2025-09-29,Customer 032,South,Karnataka,Furniture,Cabinet,4,33000.98,0.2,105603.14,21019.34,Online
+ORD-00315,2024-01-07,Customer 001,West,Maharashtra,Technology,Keyboard,11,37804.89,0.0,415853.79,56628.15,Distributor
+ORD-00316,2025-01-20,Customer 019,East,West Bengal,Technology,Monitor,7,22217.5,0.0,155522.5,20071.03,Distributor
+ORD-00317,2024-10-13,Customer 011,North,Delhi,Technology,Printer,12,40316.67,0.15,411230.03,52800.67,Distributor
+ORD-00318,2024-04-07,Customer 017,Central,Madhya Pradesh,Office Supplies,Stapler,2,26696.52,0.0,53393.04,16362.6,Online
+ORD-00319,2024-10-25,Customer 026,East,Odisha,Furniture,Bookshelf,6,20456.19,0.05,116600.28,49596.3,Online
+ORD-00320,2025-08-21,Customer 046,North,Delhi,Technology,Monitor,8,21052.57,0.15,143157.48,58717.02,Online
+ORD-00321,2025-04-07,Customer 078,East,Odisha,Furniture,Office Chair,2,7219.05,0.1,12994.29,2303.79,Online
+ORD-00322,2024-08-08,Customer 034,East,West Bengal,Technology,Monitor,6,17921.56,0.0,107529.36,24358.57,Online
+ORD-00323,2024-02-01,Customer 008,West,Gujarat,Office Supplies,Pen Set,2,20872.64,0.05,39658.02,16256.63,Online
+ORD-00324,2024-05-13,Customer 009,South,Karnataka,Furniture,Office Chair,10,26437.43,0.0,264374.3,117066.51,Online
+ORD-00325,2025-10-23,Customer 074,West,Maharashtra,Technology,Keyboard,2,2064.93,0.15,3510.38,1521.01,Retail
+ORD-00326,2025-02-08,Customer 058,West,Maharashtra,Furniture,Cabinet,3,16024.35,0.05,45669.4,16407.01,Online
+ORD-00327,2024-02-05,Customer 062,Central,Uttar Pradesh,Office Supplies,Pen Set,11,13385.47,0.15,125154.14,19859.84,Online
+ORD-00328,2024-03-30,Customer 070,East,Odisha,Technology,Printer,4,28972.97,0.2,92713.5,34098.29,Online
+ORD-00329,2025-01-26,Customer 035,East,Odisha,Office Supplies,Stapler,6,41083.56,0.2,197201.09,67811.65,Online
+ORD-00330,2024-01-27,Customer 075,East,Bihar,Technology,Laptop,5,2777.82,0.15,11805.74,3249.97,Online
+ORD-00331,2024-06-12,Customer 029,North,Delhi,Office Supplies,Pen Set,5,24085.98,0.0,120429.9,23828.69,Distributor
+ORD-00332,2025-02-01,Customer 004,East,West Bengal,Technology,Monitor,10,14412.5,0.1,129712.5,19247.6,Distributor
+ORD-00333,2025-12-18,Customer 023,East,Bihar,Office Supplies,Pen Set,10,42684.33,0.15,362816.81,98359.23,Retail
+ORD-00334,2024-02-08,Customer 079,North,Delhi,Technology,Monitor,1,23761.22,0.0,23761.22,8091.36,Online
+ORD-00335,2024-05-13,Customer 019,East,Bihar,Technology,Keyboard,1,1132.79,0.2,906.23,197.06,Online
+ORD-00336,2025-06-22,Customer 021,East,West Bengal,Furniture,Cabinet,10,4681.29,0.1,42131.61,14473.93,Distributor
+ORD-00337,2025-03-23,Customer 029,West,Goa,Furniture,Desk,12,43598.12,0.2,418541.95,79645.48,Distributor
+ORD-00338,2025-08-26,Customer 074,South,Karnataka,Furniture,Bookshelf,3,8120.22,0.0,24360.66,3334.97,Retail
+ORD-00339,2025-08-04,Customer 064,North,Delhi,Office Supplies,Paper,10,10057.15,0.2,80457.2,33441.52,Online
+ORD-00340,2024-12-05,Customer 043,North,Delhi,Furniture,Bookshelf,3,28682.98,0.0,86048.94,15389.99,Retail
+ORD-00341,2024-01-12,Customer 007,East,West Bengal,Technology,Laptop,6,11661.11,0.0,69966.66,14851.37,Retail
+ORD-00342,2025-03-24,Customer 062,West,Maharashtra,Furniture,Cabinet,7,15902.72,0.15,94621.18,39412.43,Distributor
+ORD-00343,2025-10-28,Customer 014,South,Tamil Nadu,Furniture,Office Chair,1,13376.65,0.1,12038.99,4380.12,Online
+ORD-00344,2024-12-16,Customer 079,South,Karnataka,Technology,Laptop,9,42391.26,0.0,381521.34,129135.93,Retail
+ORD-00345,2025-12-22,Customer 043,North,Punjab,Office Supplies,Pen Set,10,40055.43,0.05,380526.58,164511.76,Online
+ORD-00346,2024-07-13,Customer 051,West,Goa,Office Supplies,Paper,11,12776.31,0.05,133512.44,55854.63,Distributor
+ORD-00347,2025-07-16,Customer 077,West,Maharashtra,Technology,Keyboard,1,19328.13,0.1,17395.32,3098.35,Retail
+ORD-00348,2024-07-23,Customer 015,North,Delhi,Technology,Monitor,11,13237.74,0.0,145615.14,42770.32,Retail
+ORD-00349,2025-02-11,Customer 049,West,Gujarat,Office Supplies,Paper,2,28937.71,0.15,49194.11,19135.98,Retail
+ORD-00350,2024-07-10,Customer 020,West,Maharashtra,Furniture,Cabinet,8,11963.53,0.1,86137.42,22722.93,Distributor
+ORD-00351,2025-11-14,Customer 008,North,Delhi,Office Supplies,Paper,9,18717.3,0.2,134764.56,50526.04,Retail
+ORD-00352,2025-06-19,Customer 051,West,Goa,Office Supplies,Stapler,10,39692.18,0.15,337383.53,118549.42,Distributor
+ORD-00353,2024-02-05,Customer 022,Central,Uttar Pradesh,Office Supplies,Pen Set,2,42724.08,0.15,72630.94,28540.32,Online
+ORD-00354,2024-07-16,Customer 034,South,Tamil Nadu,Furniture,Office Chair,11,19677.39,0.05,205628.73,35932.45,Retail
+ORD-00355,2024-03-09,Customer 002,North,Punjab,Office Supplies,Stapler,9,14776.79,0.1,119692.0,33334.57,Distributor
+ORD-00356,2025-09-30,Customer 013,Central,Uttar Pradesh,Furniture,Office Chair,7,6861.46,0.2,38424.18,9835.89,Online
+ORD-00357,2025-07-30,Customer 061,North,Punjab,Office Supplies,Paper,7,11996.53,0.15,71379.35,18646.59,Online
+ORD-00358,2024-06-25,Customer 007,East,Odisha,Technology,Printer,1,17901.3,0.1,16111.17,3578.78,Distributor
+ORD-00359,2025-05-01,Customer 013,East,Odisha,Technology,Keyboard,5,14096.08,0.15,59908.34,9991.66,Online
+ORD-00360,2024-05-17,Customer 025,East,Bihar,Furniture,Bookshelf,5,32836.65,0.2,131346.6,31124.8,Retail
+ORD-00361,2024-08-04,Customer 065,West,Goa,Furniture,Bookshelf,1,23259.85,0.05,22096.86,9465.11,Retail
+ORD-00362,2024-05-18,Customer 032,Central,Uttar Pradesh,Technology,Monitor,4,39401.85,0.05,149727.03,26022.21,Online
+ORD-00363,2025-04-12,Customer 016,North,Punjab,Office Supplies,Pen Set,5,16670.58,0.15,70849.97,20072.38,Distributor
+ORD-00364,2024-02-01,Customer 045,South,Karnataka,Furniture,Cabinet,3,43229.34,0.15,110234.82,28256.44,Retail
+ORD-00365,2024-06-16,Customer 074,East,Bihar,Office Supplies,Notebook,5,1381.15,0.0,6905.75,2736.34,Online
+ORD-00366,2024-08-14,Customer 002,South,Kerala,Technology,Keyboard,11,18516.4,0.0,203680.4,33540.48,Retail
+ORD-00367,2024-05-15,Customer 036,South,Kerala,Technology,Monitor,5,27434.22,0.1,123453.99,26517.38,Retail
+ORD-00368,2025-01-20,Customer 051,East,Odisha,Furniture,Desk,8,13701.21,0.2,87687.74,15606.44,Distributor
+ORD-00369,2024-04-14,Customer 014,North,Haryana,Office Supplies,Paper,9,29183.29,0.2,210119.69,74953.19,Retail
+ORD-00370,2024-03-06,Customer 067,East,Odisha,Office Supplies,Paper,5,11862.44,0.1,53380.98,20703.34,Online
+ORD-00371,2024-02-28,Customer 038,Central,Chhattisgarh,Office Supplies,Paper,11,6425.84,0.0,70684.24,16520.17,Retail
+ORD-00372,2025-03-04,Customer 044,West,Gujarat,Office Supplies,Notebook,10,31906.89,0.2,255255.12,46128.47,Distributor
+ORD-00373,2024-08-15,Customer 072,Central,Uttar Pradesh,Furniture,Bookshelf,9,13613.74,0.05,116397.48,20088.95,Online
+ORD-00374,2024-10-27,Customer 043,North,Punjab,Technology,Keyboard,12,36404.22,0.05,415008.11,57069.96,Distributor
+ORD-00375,2024-04-01,Customer 075,South,Karnataka,Technology,Keyboard,7,35495.86,0.1,223623.92,73202.13,Retail
+ORD-00376,2025-04-19,Customer 049,North,Punjab,Technology,Laptop,8,40040.76,0.2,256260.86,105185.02,Distributor
+ORD-00377,2024-11-01,Customer 059,West,Maharashtra,Technology,Monitor,4,15518.74,0.2,49659.97,7715.23,Online
+ORD-00378,2024-11-19,Customer 001,South,Tamil Nadu,Furniture,Bookshelf,11,44400.82,0.1,439568.12,105766.83,Retail
+ORD-00379,2024-10-07,Customer 056,South,Tamil Nadu,Office Supplies,Pen Set,8,35366.71,0.0,282933.68,115237.77,Distributor
+ORD-00380,2025-03-15,Customer 002,West,Gujarat,Furniture,Cabinet,1,1841.98,0.05,1749.88,365.52,Retail
+ORD-00381,2025-06-27,Customer 045,South,Tamil Nadu,Office Supplies,Notebook,11,33052.11,0.05,345394.55,76379.46,Retail
+ORD-00382,2024-05-12,Customer 038,North,Punjab,Office Supplies,Paper,3,3078.12,0.0,9234.36,3246.74,Retail
+ORD-00383,2025-06-16,Customer 063,Central,Uttar Pradesh,Furniture,Cabinet,11,44796.94,0.1,443489.71,53783.84,Retail
+ORD-00384,2024-07-11,Customer 003,South,Karnataka,Technology,Monitor,4,32763.52,0.05,124501.38,47348.77,Distributor
+ORD-00385,2025-05-31,Customer 080,South,Tamil Nadu,Furniture,Office Chair,7,39463.0,0.1,248616.9,48601.52,Online
+ORD-00386,2025-08-31,Customer 016,North,Haryana,Technology,Laptop,1,31085.28,0.15,26422.49,8015.96,Distributor
+ORD-00387,2024-09-15,Customer 013,West,Goa,Technology,Monitor,12,30905.44,0.0,370865.28,130037.08,Distributor
+ORD-00388,2025-06-16,Customer 080,East,Bihar,Office Supplies,Pen Set,7,37404.77,0.0,261833.39,73621.53,Online
+ORD-00389,2024-10-16,Customer 026,North,Delhi,Furniture,Desk,10,9108.76,0.1,81978.84,14395.93,Retail
+ORD-00390,2025-12-21,Customer 062,West,Gujarat,Technology,Laptop,9,22411.51,0.05,191618.41,42710.35,Retail
+ORD-00391,2024-08-28,Customer 012,North,Delhi,Office Supplies,Notebook,2,37610.16,0.15,63937.27,25624.93,Distributor
+ORD-00392,2024-03-17,Customer 007,North,Punjab,Office Supplies,Pen Set,8,44491.67,0.1,320340.02,116231.77,Online
+ORD-00393,2024-06-27,Customer 006,North,Punjab,Furniture,Bookshelf,7,33273.53,0.0,232914.71,39383.28,Online
+ORD-00394,2024-05-21,Customer 044,South,Karnataka,Furniture,Cabinet,10,12183.68,0.0,121836.8,39844.86,Online
+ORD-00395,2024-04-26,Customer 022,West,Gujarat,Furniture,Bookshelf,7,31092.12,0.15,184998.11,34415.81,Online
+ORD-00396,2024-05-15,Customer 024,North,Delhi,Technology,Printer,10,21797.97,0.2,174383.76,39433.45,Distributor
+ORD-00397,2025-01-23,Customer 057,East,Bihar,Technology,Monitor,8,41429.85,0.0,331438.8,52067.05,Online
+ORD-00398,2024-03-05,Customer 074,East,Bihar,Furniture,Office Chair,12,39094.7,0.2,375309.12,73829.13,Distributor
+ORD-00399,2025-08-01,Customer 050,South,Kerala,Furniture,Office Chair,7,29827.84,0.05,198355.14,57714.05,Online
+ORD-00400,2025-07-25,Customer 010,Central,Madhya Pradesh,Technology,Monitor,9,38220.72,0.15,292388.51,47686.47,Retail
+ORD-00401,2024-11-24,Customer 031,South,Karnataka,Furniture,Office Chair,9,10138.39,0.15,77558.68,24579.79,Online
+ORD-00402,2025-04-15,Customer 003,West,Goa,Furniture,Office Chair,8,20201.01,0.0,161608.08,20423.81,Online
+ORD-00403,2025-02-17,Customer 066,West,Maharashtra,Office Supplies,Notebook,2,35661.48,0.2,57058.37,13671.89,Distributor
+ORD-00404,2024-07-30,Customer 080,West,Gujarat,Furniture,Office Chair,4,38017.64,0.1,136863.5,36289.39,Distributor
+ORD-00405,2025-04-29,Customer 046,East,Bihar,Furniture,Office Chair,2,34205.5,0.05,64990.45,29198.58,Distributor
+ORD-00406,2024-10-25,Customer 053,Central,Uttar Pradesh,Furniture,Office Chair,1,40374.94,0.15,34318.7,13852.8,Online
+ORD-00407,2024-09-17,Customer 014,Central,Madhya Pradesh,Technology,Laptop,7,9819.19,0.05,65297.61,13938.43,Retail
+ORD-00408,2024-02-17,Customer 064,Central,Madhya Pradesh,Furniture,Cabinet,11,26580.83,0.2,233911.3,94867.43,Online
+ORD-00409,2025-06-27,Customer 023,North,Haryana,Furniture,Cabinet,9,35181.51,0.05,300801.91,66687.83,Distributor
+ORD-00410,2024-05-11,Customer 032,North,Punjab,Office Supplies,Paper,9,39680.37,0.15,303554.83,38480.05,Retail
+ORD-00411,2025-02-11,Customer 071,East,Odisha,Furniture,Desk,3,18661.63,0.2,44787.91,15736.62,Retail
+ORD-00412,2025-12-29,Customer 017,Central,Uttar Pradesh,Technology,Monitor,4,28143.92,0.1,101318.11,22636.32,Distributor
+ORD-00413,2025-10-27,Customer 075,South,Kerala,Office Supplies,Paper,12,5325.93,0.1,57520.04,15211.03,Distributor
+ORD-00414,2025-11-14,Customer 049,West,Goa,Office Supplies,Paper,7,36402.47,0.2,203853.83,84571.77,Online
+ORD-00415,2024-02-24,Customer 038,North,Delhi,Furniture,Desk,5,30800.06,0.05,146300.29,25310.54,Online
+ORD-00416,2025-07-08,Customer 072,North,Punjab,Furniture,Office Chair,10,39081.39,0.2,312651.12,51463.1,Retail
+ORD-00417,2024-08-31,Customer 007,Central,Uttar Pradesh,Furniture,Office Chair,7,17531.83,0.1,110450.53,14499.4,Online
+ORD-00418,2024-09-14,Customer 070,South,Kerala,Furniture,Desk,11,31752.61,0.1,314350.84,63126.19,Distributor
+ORD-00419,2025-09-09,Customer 023,South,Kerala,Technology,Keyboard,8,8107.55,0.0,64860.4,25185.15,Distributor
+ORD-00420,2025-06-10,Customer 033,North,Punjab,Technology,Printer,5,25113.45,0.05,119288.89,47344.98,Online
+ORD-00421,2024-12-04,Customer 079,West,Goa,Technology,Laptop,3,41798.98,0.2,100317.55,43459.34,Distributor
+ORD-00422,2024-11-04,Customer 024,West,Goa,Office Supplies,Paper,2,35313.81,0.1,63564.86,17583.29,Distributor
+ORD-00423,2024-03-10,Customer 043,Central,Madhya Pradesh,Furniture,Cabinet,2,15820.72,0.05,30059.37,6946.71,Retail
+ORD-00424,2024-10-27,Customer 045,South,Kerala,Office Supplies,Stapler,9,37092.42,0.0,333831.78,137586.02,Retail
+ORD-00425,2024-09-03,Customer 015,Central,Uttar Pradesh,Technology,Laptop,11,39871.86,0.15,372801.89,55078.61,Retail
+ORD-00426,2024-09-19,Customer 066,Central,Uttar Pradesh,Furniture,Office Chair,9,37021.59,0.1,299874.88,84048.33,Retail
+ORD-00427,2025-05-13,Customer 069,North,Punjab,Office Supplies,Pen Set,6,23198.18,0.0,139189.08,54946.24,Distributor
+ORD-00428,2024-01-08,Customer 056,North,Delhi,Office Supplies,Pen Set,11,19175.79,0.0,210933.69,80610.15,Distributor
+ORD-00429,2024-03-14,Customer 033,South,Tamil Nadu,Furniture,Bookshelf,1,4075.31,0.0,4075.31,1594.52,Distributor
+ORD-00430,2024-03-13,Customer 003,Central,Madhya Pradesh,Furniture,Cabinet,7,20382.99,0.15,121278.79,37244.93,Retail
+ORD-00431,2025-11-20,Customer 065,North,Haryana,Technology,Laptop,12,26414.52,0.0,316974.24,105222.44,Online
+ORD-00432,2024-10-23,Customer 069,East,Bihar,Technology,Keyboard,8,17256.4,0.0,138051.2,40529.63,Online
+ORD-00433,2024-05-19,Customer 002,West,Goa,Furniture,Desk,5,30526.41,0.1,137368.85,18415.77,Distributor
+ORD-00434,2025-07-22,Customer 011,South,Tamil Nadu,Technology,Laptop,10,26909.97,0.2,215279.76,57978.41,Retail
+ORD-00435,2024-08-03,Customer 025,East,West Bengal,Furniture,Desk,3,8402.07,0.2,20164.97,3519.45,Online
+ORD-00436,2024-07-04,Customer 033,Central,Madhya Pradesh,Office Supplies,Stapler,11,24802.46,0.1,245544.35,56068.55,Online
+ORD-00437,2024-07-21,Customer 080,Central,Chhattisgarh,Furniture,Bookshelf,3,30257.61,0.05,86234.19,35958.38,Online
+ORD-00438,2024-07-17,Customer 073,East,Odisha,Furniture,Bookshelf,10,29725.09,0.2,237800.72,95051.25,Retail
+ORD-00439,2024-11-19,Customer 047,West,Maharashtra,Technology,Keyboard,4,35386.86,0.15,120315.32,43156.58,Online
+ORD-00440,2025-11-26,Customer 023,East,Odisha,Furniture,Cabinet,6,34898.3,0.15,177981.33,47689.79,Distributor
+ORD-00441,2025-09-13,Customer 003,North,Punjab,Technology,Monitor,5,33049.48,0.0,165247.4,34693.63,Distributor
+ORD-00442,2025-10-08,Customer 070,North,Haryana,Office Supplies,Stapler,10,9692.32,0.0,96923.2,25972.9,Distributor
+ORD-00443,2025-04-28,Customer 065,South,Karnataka,Furniture,Desk,10,33035.22,0.1,297316.98,120656.93,Distributor
+ORD-00444,2024-04-02,Customer 066,West,Gujarat,Office Supplies,Notebook,11,10863.8,0.2,95601.44,21436.39,Online
+ORD-00445,2025-04-01,Customer 063,South,Tamil Nadu,Office Supplies,Pen Set,12,32980.4,0.1,356188.32,155533.71,Online
+ORD-00446,2024-03-05,Customer 059,East,Odisha,Technology,Laptop,11,9423.82,0.1,93295.82,30034.66,Online
+ORD-00447,2024-02-10,Customer 049,East,West Bengal,Office Supplies,Paper,12,11959.73,0.2,114813.41,30063.56,Distributor
+ORD-00448,2025-01-22,Customer 046,East,Bihar,Office Supplies,Notebook,9,11433.65,0.05,97757.71,27332.79,Retail
+ORD-00449,2025-05-13,Customer 036,West,Goa,Technology,Monitor,8,7577.42,0.0,60619.36,16985.63,Online
+ORD-00450,2024-06-02,Customer 062,South,Tamil Nadu,Furniture,Office Chair,11,10481.03,0.1,103762.2,22030.34,Distributor
+ORD-00451,2025-05-05,Customer 017,West,Maharashtra,Office Supplies,Pen Set,11,37526.42,0.0,412790.62,152562.79,Distributor
+ORD-00452,2025-08-29,Customer 024,South,Tamil Nadu,Office Supplies,Notebook,10,6736.9,0.05,64000.55,23345.76,Distributor
+ORD-00453,2025-02-19,Customer 028,Central,Uttar Pradesh,Office Supplies,Notebook,12,32799.65,0.1,354236.22,48674.26,Retail
+ORD-00454,2025-09-13,Customer 024,West,Gujarat,Technology,Monitor,7,27097.62,0.2,151746.67,27200.66,Distributor
+ORD-00455,2025-11-06,Customer 050,Central,Chhattisgarh,Technology,Keyboard,8,26904.52,0.0,215236.16,80533.07,Online
+ORD-00456,2024-04-21,Customer 079,North,Delhi,Office Supplies,Stapler,3,27307.17,0.05,77825.43,22799.98,Distributor
+ORD-00457,2024-02-09,Customer 001,Central,Uttar Pradesh,Technology,Laptop,8,29723.76,0.2,190232.06,51749.9,Distributor
+ORD-00458,2025-10-26,Customer 062,West,Goa,Furniture,Bookshelf,1,31439.28,0.15,26723.39,10001.75,Retail
+ORD-00459,2024-12-24,Customer 011,Central,Uttar Pradesh,Office Supplies,Notebook,7,6154.66,0.15,36620.23,7223.95,Retail
+ORD-00460,2025-09-04,Customer 016,Central,Chhattisgarh,Furniture,Desk,1,31955.33,0.0,31955.33,8284.87,Distributor
+ORD-00461,2024-01-08,Customer 075,West,Goa,Technology,Keyboard,7,16397.8,0.05,109045.37,33738.24,Retail
+ORD-00462,2024-09-24,Customer 053,Central,Chhattisgarh,Office Supplies,Paper,10,12508.89,0.15,106325.56,21356.47,Distributor
+ORD-00463,2025-07-24,Customer 051,West,Maharashtra,Furniture,Cabinet,5,44484.6,0.2,177938.4,59851.79,Distributor
+ORD-00464,2024-05-21,Customer 052,North,Haryana,Technology,Printer,12,42723.65,0.0,512683.8,194424.47,Retail
+ORD-00465,2025-07-17,Customer 019,Central,Uttar Pradesh,Office Supplies,Notebook,3,17601.3,0.0,52803.9,9745.39,Retail
+ORD-00466,2025-09-06,Customer 050,West,Maharashtra,Technology,Keyboard,4,16781.96,0.2,53702.27,23496.93,Retail
+ORD-00467,2025-09-20,Customer 067,Central,Chhattisgarh,Office Supplies,Notebook,3,28867.07,0.15,73611.03,32864.79,Retail
+ORD-00468,2024-07-18,Customer 001,North,Haryana,Office Supplies,Pen Set,10,7751.31,0.0,77513.1,25678.99,Online
+ORD-00469,2024-03-29,Customer 009,East,Odisha,Furniture,Cabinet,7,26435.7,0.2,148039.92,65867.26,Online
+ORD-00470,2025-07-16,Customer 025,East,Bihar,Office Supplies,Paper,6,43353.45,0.1,234108.63,87866.23,Retail
+ORD-00471,2025-02-17,Customer 038,Central,Madhya Pradesh,Furniture,Desk,7,22854.78,0.2,127986.77,54536.78,Retail
+ORD-00472,2024-04-29,Customer 032,Central,Chhattisgarh,Office Supplies,Paper,12,20008.17,0.15,204083.33,53909.5,Retail
+ORD-00473,2025-04-14,Customer 029,West,Goa,Technology,Printer,2,11713.22,0.15,19912.47,4796.75,Distributor
+ORD-00474,2025-12-19,Customer 012,South,Karnataka,Furniture,Bookshelf,9,24173.99,0.1,195809.32,72072.51,Retail
+ORD-00475,2025-11-20,Customer 035,East,West Bengal,Office Supplies,Pen Set,8,14227.19,0.05,108126.64,16746.18,Online
+ORD-00476,2025-11-30,Customer 026,South,Karnataka,Office Supplies,Pen Set,4,33133.99,0.1,119282.36,45537.6,Online
+ORD-00477,2025-09-25,Customer 070,East,West Bengal,Technology,Laptop,2,30460.17,0.15,51782.29,12812.86,Online
+ORD-00478,2025-05-08,Customer 066,East,Bihar,Furniture,Cabinet,10,39114.28,0.15,332471.38,129548.23,Retail
+ORD-00479,2025-02-11,Customer 005,South,Kerala,Technology,Laptop,9,35997.26,0.15,275379.04,38529.39,Distributor
+ORD-00480,2024-12-21,Customer 002,West,Goa,Technology,Printer,2,31466.27,0.15,53492.66,18499.64,Online
+ORD-00481,2025-11-21,Customer 034,South,Karnataka,Office Supplies,Notebook,6,16367.86,0.1,88386.44,34315.12,Online
+ORD-00482,2024-10-02,Customer 048,West,Goa,Furniture,Bookshelf,3,22519.84,0.05,64181.54,20005.34,Retail
+ORD-00483,2025-02-14,Customer 031,East,Odisha,Technology,Monitor,10,30917.63,0.0,309176.3,65585.85,Distributor
+ORD-00484,2025-03-18,Customer 018,West,Maharashtra,Technology,Monitor,8,36284.23,0.05,275760.15,85733.33,Distributor
+ORD-00485,2025-06-13,Customer 013,Central,Uttar Pradesh,Furniture,Cabinet,5,11406.19,0.2,45624.76,19812.82,Distributor
+ORD-00486,2024-06-16,Customer 047,North,Delhi,Furniture,Cabinet,11,4469.14,0.1,44244.49,16117.21,Distributor
+ORD-00487,2025-07-24,Customer 074,East,Odisha,Technology,Printer,2,15896.41,0.2,25434.26,9775.5,Distributor
+ORD-00488,2025-10-26,Customer 058,Central,Madhya Pradesh,Furniture,Bookshelf,6,30342.7,0.15,154747.77,30072.81,Online
+ORD-00489,2025-01-25,Customer 079,Central,Chhattisgarh,Furniture,Desk,3,28880.04,0.1,77976.11,24235.02,Distributor
+ORD-00490,2025-02-18,Customer 078,North,Delhi,Technology,Keyboard,4,14209.67,0.1,51154.81,11026.77,Distributor
+ORD-00491,2025-02-08,Customer 031,East,Odisha,Furniture,Cabinet,7,7654.22,0.0,53579.54,21899.93,Distributor
+ORD-00492,2024-09-14,Customer 004,North,Delhi,Technology,Printer,2,4435.58,0.15,7540.49,2028.52,Retail
+ORD-00493,2025-06-20,Customer 032,North,Delhi,Furniture,Desk,2,29519.25,0.15,50182.72,17458.95,Distributor
+ORD-00494,2024-10-17,Customer 046,West,Goa,Technology,Monitor,9,37757.52,0.0,339817.68,148975.68,Retail
+ORD-00495,2025-05-02,Customer 077,West,Goa,Furniture,Cabinet,3,43633.97,0.2,104721.53,41006.64,Retail
+ORD-00496,2025-10-08,Customer 057,Central,Chhattisgarh,Office Supplies,Paper,6,21752.08,0.05,123986.86,22868.93,Retail
+ORD-00497,2025-01-09,Customer 061,West,Gujarat,Technology,Keyboard,1,154.14,0.05,146.43,49.28,Distributor
+ORD-00498,2024-01-09,Customer 001,West,Gujarat,Furniture,Office Chair,7,35938.72,0.2,201256.83,75209.46,Distributor
+ORD-00499,2025-01-17,Customer 029,South,Karnataka,Office Supplies,Stapler,7,11357.84,0.15,67579.15,11935.77,Retail
+ORD-00500,2024-03-22,Customer 053,West,Goa,Technology,Keyboard,5,29233.3,0.2,116933.2,21409.67,Online
+ORD-00501,2024-03-11,Customer 080,South,Tamil Nadu,Furniture,Office Chair,11,20572.13,0.15,192349.42,69283.44,Retail
+ORD-00502,2024-07-11,Customer 017,East,West Bengal,Technology,Laptop,9,1142.57,0.0,10283.13,3670.07,Distributor
+ORD-00503,2025-03-24,Customer 064,North,Delhi,Technology,Monitor,1,22287.04,0.1,20058.34,6244.56,Retail
+ORD-00504,2025-04-19,Customer 061,North,Punjab,Technology,Monitor,1,12102.69,0.15,10287.29,4386.94,Online
+ORD-00505,2024-07-15,Customer 005,East,Odisha,Technology,Laptop,12,11315.96,0.15,115422.79,42525.97,Online
+ORD-00506,2025-04-16,Customer 021,North,Haryana,Office Supplies,Pen Set,8,17602.16,0.1,126735.55,17875.92,Distributor
+ORD-00507,2024-02-13,Customer 007,Central,Uttar Pradesh,Technology,Keyboard,8,28787.62,0.05,218785.91,72431.09,Distributor
+ORD-00508,2024-08-11,Customer 051,North,Delhi,Office Supplies,Stapler,6,825.79,0.1,4459.27,1146.26,Online
+ORD-00509,2024-01-10,Customer 032,North,Haryana,Office Supplies,Stapler,12,26890.12,0.1,290413.3,56815.58,Online
+ORD-00510,2025-05-26,Customer 069,North,Haryana,Office Supplies,Paper,11,2843.35,0.1,28149.17,6679.52,Online
+ORD-00511,2024-05-08,Customer 046,West,Maharashtra,Furniture,Bookshelf,8,33033.52,0.0,264268.16,58812.22,Distributor
+ORD-00512,2024-05-17,Customer 024,East,West Bengal,Furniture,Cabinet,9,13367.95,0.15,102264.82,39614.73,Distributor
+ORD-00513,2024-12-22,Customer 068,East,Bihar,Furniture,Bookshelf,10,41164.16,0.2,329313.28,130765.92,Online
+ORD-00514,2025-04-05,Customer 024,East,Odisha,Office Supplies,Paper,8,182.28,0.2,1166.59,379.04,Online
+ORD-00515,2025-09-26,Customer 025,East,Bihar,Technology,Keyboard,12,2990.88,0.2,28712.45,5160.02,Distributor
+ORD-00516,2025-11-30,Customer 067,West,Goa,Technology,Keyboard,6,18529.73,0.1,100060.54,41379.72,Distributor
+ORD-00517,2024-03-09,Customer 074,North,Delhi,Technology,Laptop,4,4951.42,0.05,18815.4,7853.76,Distributor
+ORD-00518,2025-02-01,Customer 002,West,Goa,Office Supplies,Paper,1,16580.98,0.2,13264.78,2826.87,Online
+ORD-00519,2025-11-02,Customer 008,West,Maharashtra,Furniture,Office Chair,6,25177.19,0.15,128403.67,22949.75,Distributor
+ORD-00520,2024-09-29,Customer 013,Central,Madhya Pradesh,Office Supplies,Notebook,5,3645.4,0.05,17315.65,2303.09,Online
+ORD-00521,2024-08-24,Customer 023,Central,Chhattisgarh,Technology,Monitor,9,29610.91,0.2,213198.55,51944.28,Distributor
+ORD-00522,2025-07-25,Customer 022,West,Goa,Technology,Keyboard,11,20723.62,0.15,193765.85,30744.45,Online
+ORD-00523,2025-07-17,Customer 041,West,Goa,Furniture,Desk,9,44929.75,0.15,343712.59,48786.02,Distributor
+ORD-00524,2024-11-28,Customer 028,East,Odisha,Office Supplies,Stapler,12,14656.77,0.05,167087.18,44138.13,Retail
+ORD-00525,2025-07-17,Customer 077,East,Odisha,Furniture,Cabinet,7,158.77,0.0,1111.39,139.62,Online
+ORD-00526,2025-06-14,Customer 036,South,Karnataka,Technology,Keyboard,4,9784.8,0.1,35225.28,15599.11,Distributor
+ORD-00527,2025-06-07,Customer 034,Central,Uttar Pradesh,Office Supplies,Pen Set,2,1842.47,0.1,3316.45,1321.55,Retail
+ORD-00528,2025-08-19,Customer 010,South,Tamil Nadu,Furniture,Bookshelf,2,25736.35,0.2,41178.16,6057.27,Distributor
+ORD-00529,2024-11-28,Customer 074,West,Maharashtra,Furniture,Office Chair,10,28955.12,0.0,289551.2,60469.73,Retail
+ORD-00530,2024-03-21,Customer 030,North,Punjab,Furniture,Cabinet,7,41871.54,0.0,293100.78,47766.77,Distributor
+ORD-00531,2025-10-30,Customer 073,Central,Madhya Pradesh,Office Supplies,Stapler,1,13819.54,0.0,13819.54,4762.57,Online
+ORD-00532,2024-11-30,Customer 077,Central,Uttar Pradesh,Technology,Monitor,1,30362.54,0.15,25808.16,3343.62,Distributor
+ORD-00533,2025-05-31,Customer 074,North,Delhi,Furniture,Bookshelf,7,6788.36,0.1,42766.67,18080.04,Distributor
+ORD-00534,2024-02-20,Customer 062,Central,Chhattisgarh,Furniture,Office Chair,7,22656.77,0.05,150667.52,29911.89,Distributor
+ORD-00535,2024-07-21,Customer 010,West,Gujarat,Office Supplies,Pen Set,9,27777.46,0.2,199997.71,73746.93,Retail
+ORD-00536,2025-03-16,Customer 025,East,Bihar,Office Supplies,Notebook,2,30277.88,0.15,51472.4,16958.18,Retail
+ORD-00537,2024-12-18,Customer 057,Central,Uttar Pradesh,Technology,Keyboard,3,44446.19,0.2,106670.86,19080.99,Distributor
+ORD-00538,2024-05-29,Customer 007,West,Maharashtra,Technology,Monitor,11,16915.86,0.0,186074.46,76833.37,Online
+ORD-00539,2025-09-27,Customer 003,South,Karnataka,Technology,Keyboard,12,36221.99,0.1,391197.49,117938.09,Retail
+ORD-00540,2024-08-02,Customer 003,Central,Madhya Pradesh,Technology,Keyboard,9,21813.73,0.05,186507.39,41148.48,Retail
+ORD-00541,2025-08-19,Customer 060,Central,Madhya Pradesh,Furniture,Desk,1,12888.01,0.2,10310.41,3716.67,Distributor
+ORD-00542,2024-01-09,Customer 003,North,Punjab,Office Supplies,Paper,11,38365.92,0.1,379822.61,62589.77,Retail
+ORD-00543,2025-10-26,Customer 024,West,Maharashtra,Furniture,Office Chair,6,21887.1,0.2,105058.08,28847.37,Online
+ORD-00544,2025-05-27,Customer 063,West,Goa,Office Supplies,Notebook,1,11245.54,0.2,8996.43,3143.12,Retail
+ORD-00545,2024-06-09,Customer 065,North,Punjab,Office Supplies,Paper,6,28191.61,0.05,160692.18,19495.47,Retail
+ORD-00546,2024-03-04,Customer 012,East,Odisha,Technology,Keyboard,4,6954.11,0.15,23643.97,5514.07,Distributor
+ORD-00547,2025-01-26,Customer 040,Central,Uttar Pradesh,Office Supplies,Pen Set,7,10930.18,0.05,72685.7,22479.26,Distributor
+ORD-00548,2024-12-03,Customer 026,West,Goa,Technology,Monitor,11,6365.16,0.2,56013.41,12561.79,Online
+ORD-00549,2024-11-12,Customer 072,Central,Madhya Pradesh,Furniture,Desk,11,41996.39,0.05,438862.28,151506.78,Distributor
+ORD-00550,2024-05-01,Customer 039,South,Karnataka,Technology,Laptop,6,39623.92,0.15,202081.99,26837.55,Retail
+ORD-00551,2025-10-14,Customer 078,East,West Bengal,Technology,Laptop,3,8435.88,0.2,20246.11,4988.8,Distributor
+ORD-00552,2025-09-19,Customer 062,South,Kerala,Technology,Monitor,11,1319.89,0.0,14518.79,3236.43,Online
+ORD-00553,2025-05-29,Customer 021,Central,Chhattisgarh,Office Supplies,Paper,3,38368.01,0.15,97838.43,28728.35,Online
+ORD-00554,2024-08-19,Customer 009,North,Punjab,Technology,Keyboard,7,10131.56,0.05,67374.87,13470.51,Online
+ORD-00555,2025-03-25,Customer 006,Central,Chhattisgarh,Office Supplies,Paper,8,39958.27,0.15,271716.24,85969.38,Distributor
+ORD-00556,2025-01-24,Customer 006,East,Odisha,Office Supplies,Notebook,9,5052.84,0.15,38654.23,6845.15,Online
+ORD-00557,2025-06-15,Customer 057,Central,Chhattisgarh,Office Supplies,Notebook,9,17524.79,0.0,157723.11,61093.95,Retail
+ORD-00558,2024-11-07,Customer 019,East,Odisha,Technology,Printer,5,27649.07,0.0,138245.35,30734.09,Retail
+ORD-00559,2025-10-23,Customer 053,West,Maharashtra,Office Supplies,Notebook,3,35076.09,0.2,84182.62,34123.32,Retail
+ORD-00560,2025-04-06,Customer 021,North,Delhi,Furniture,Desk,8,4194.56,0.1,30200.83,6696.53,Distributor
+ORD-00561,2024-05-06,Customer 066,North,Delhi,Office Supplies,Stapler,11,16428.01,0.2,144566.49,31312.8,Distributor
+ORD-00562,2024-06-12,Customer 020,West,Goa,Furniture,Office Chair,3,41064.54,0.2,98554.9,16012.14,Online
+ORD-00563,2024-05-28,Customer 024,South,Kerala,Technology,Printer,5,14031.9,0.15,59635.57,21152.88,Online
+ORD-00564,2024-05-14,Customer 001,South,Tamil Nadu,Office Supplies,Paper,1,20720.12,0.15,17612.1,4766.62,Distributor
+ORD-00565,2025-05-20,Customer 001,South,Tamil Nadu,Office Supplies,Stapler,8,18545.29,0.0,148362.32,37327.74,Online
+ORD-00566,2025-07-14,Customer 005,East,Bihar,Office Supplies,Pen Set,1,8440.07,0.0,8440.07,1978.51,Online
+ORD-00567,2024-02-03,Customer 021,Central,Uttar Pradesh,Furniture,Bookshelf,2,2349.06,0.15,3993.4,487.46,Distributor
+ORD-00568,2024-10-18,Customer 012,Central,Uttar Pradesh,Office Supplies,Pen Set,8,33757.67,0.1,243055.22,34662.51,Retail
+ORD-00569,2024-11-26,Customer 036,East,Odisha,Technology,Printer,9,3061.93,0.15,23423.76,9500.67,Retail
+ORD-00570,2025-06-23,Customer 068,West,Goa,Technology,Monitor,10,2759.58,0.2,22076.64,4618.2,Online
+ORD-00571,2025-05-10,Customer 080,Central,Uttar Pradesh,Furniture,Cabinet,10,38173.74,0.1,343563.66,95036.89,Retail
+ORD-00572,2024-05-12,Customer 038,Central,Uttar Pradesh,Furniture,Cabinet,8,36387.92,0.2,232882.69,86912.25,Online
+ORD-00573,2024-01-02,Customer 053,North,Delhi,Furniture,Office Chair,12,38185.93,0.2,366584.93,44112.74,Online
+ORD-00574,2024-12-07,Customer 009,East,Bihar,Office Supplies,Pen Set,1,28881.73,0.1,25993.56,9514.74,Retail
+ORD-00575,2024-11-03,Customer 073,Central,Uttar Pradesh,Furniture,Office Chair,2,30909.74,0.1,55637.53,17765.27,Distributor
+ORD-00576,2024-01-30,Customer 018,South,Tamil Nadu,Furniture,Bookshelf,11,21638.01,0.15,202315.39,37813.97,Retail
+ORD-00577,2024-06-08,Customer 039,West,Goa,Furniture,Cabinet,7,41761.38,0.0,292329.66,50986.71,Distributor
+ORD-00578,2025-11-25,Customer 046,East,Bihar,Office Supplies,Notebook,4,26046.28,0.1,93766.61,17454.97,Online
+ORD-00579,2024-06-01,Customer 050,East,West Bengal,Furniture,Cabinet,11,24112.15,0.05,251971.97,65909.83,Online
+ORD-00580,2025-09-01,Customer 031,North,Punjab,Office Supplies,Paper,12,1568.53,0.15,15999.01,6741.29,Retail
+ORD-00581,2025-04-07,Customer 012,East,West Bengal,Office Supplies,Paper,3,5183.57,0.0,15550.71,3006.41,Retail
+ORD-00582,2025-06-02,Customer 068,North,Punjab,Office Supplies,Pen Set,4,15404.2,0.15,52374.28,10909.27,Retail
+ORD-00583,2024-12-01,Customer 067,South,Tamil Nadu,Office Supplies,Pen Set,4,32646.99,0.15,110999.77,35752.57,Online
+ORD-00584,2024-01-05,Customer 040,East,West Bengal,Office Supplies,Notebook,6,21089.38,0.0,126536.28,52636.06,Online
+ORD-00585,2025-08-14,Customer 057,East,Bihar,Technology,Keyboard,4,8785.67,0.1,31628.41,8677.22,Distributor
+ORD-00586,2024-04-30,Customer 014,East,West Bengal,Technology,Keyboard,2,834.26,0.2,1334.82,354.16,Online
+ORD-00587,2025-07-09,Customer 022,East,Bihar,Furniture,Bookshelf,3,42456.01,0.1,114631.23,29867.47,Online
+ORD-00588,2024-11-14,Customer 007,Central,Chhattisgarh,Office Supplies,Stapler,1,5983.82,0.15,5086.25,772.67,Online
+ORD-00589,2025-01-27,Customer 058,North,Delhi,Furniture,Cabinet,3,31754.79,0.2,76211.5,18464.12,Distributor
+ORD-00590,2024-12-30,Customer 060,East,Odisha,Technology,Laptop,8,25615.35,0.0,204922.8,37246.6,Online
+ORD-00591,2025-04-11,Customer 079,East,Bihar,Office Supplies,Stapler,8,10541.49,0.05,80115.32,32252.17,Retail
+ORD-00592,2025-01-07,Customer 015,West,Maharashtra,Office Supplies,Paper,6,20479.75,0.0,122878.5,52644.77,Retail
+ORD-00593,2025-05-05,Customer 014,West,Maharashtra,Furniture,Bookshelf,10,25924.32,0.2,207394.56,86282.85,Retail
+ORD-00594,2025-07-23,Customer 071,North,Punjab,Office Supplies,Stapler,7,26635.54,0.05,177126.34,43415.67,Online
+ORD-00595,2025-05-08,Customer 044,West,Maharashtra,Furniture,Desk,12,26655.01,0.15,271881.1,71455.87,Distributor
+ORD-00596,2025-12-11,Customer 015,South,Tamil Nadu,Office Supplies,Notebook,12,41899.22,0.2,402232.51,69937.41,Distributor
+ORD-00597,2025-09-02,Customer 014,West,Gujarat,Office Supplies,Notebook,8,8051.4,0.15,54749.52,23379.66,Distributor
+ORD-00598,2025-09-02,Customer 001,West,Gujarat,Furniture,Office Chair,2,9909.89,0.05,18828.79,2959.96,Online
+ORD-00599,2025-11-07,Customer 041,South,Karnataka,Office Supplies,Paper,7,27758.41,0.15,165162.54,63658.6,Retail
+ORD-00600,2025-08-06,Customer 052,East,Odisha,Office Supplies,Paper,2,26285.3,0.2,42056.48,5235.23,Online
+ORD-00601,2024-10-28,Customer 037,North,Punjab,Office Supplies,Notebook,1,31695.43,0.1,28525.89,11804.0,Online
+ORD-00602,2024-08-28,Customer 056,West,Goa,Office Supplies,Stapler,11,14418.01,0.15,134808.39,42600.69,Distributor
+ORD-00603,2024-08-04,Customer 020,South,Karnataka,Technology,Monitor,9,17399.09,0.1,140932.63,24354.89,Retail
+ORD-00604,2025-11-17,Customer 018,South,Tamil Nadu,Technology,Laptop,11,854.49,0.15,7989.48,1860.62,Online
+ORD-00605,2024-05-20,Customer 058,West,Gujarat,Office Supplies,Stapler,10,8213.91,0.2,65711.28,20373.05,Retail
+ORD-00606,2024-12-29,Customer 035,South,Tamil Nadu,Furniture,Office Chair,10,22492.34,0.05,213677.23,45939.98,Retail
+ORD-00607,2025-07-13,Customer 062,Central,Chhattisgarh,Technology,Laptop,10,21824.58,0.1,196421.22,81054.35,Distributor
+ORD-00608,2024-03-22,Customer 012,South,Kerala,Office Supplies,Paper,8,23335.19,0.2,149345.22,23346.82,Online
+ORD-00609,2025-04-28,Customer 002,North,Haryana,Office Supplies,Paper,10,2516.93,0.1,22652.37,6194.04,Retail
+ORD-00610,2025-04-09,Customer 005,Central,Chhattisgarh,Office Supplies,Paper,7,15978.22,0.1,100662.79,35691.12,Distributor
+ORD-00611,2025-09-03,Customer 007,East,Bihar,Office Supplies,Paper,1,28374.11,0.2,22699.29,8948.15,Distributor
+ORD-00612,2024-10-25,Customer 036,Central,Madhya Pradesh,Furniture,Cabinet,2,5837.94,0.0,11675.88,1973.49,Retail
+ORD-00613,2024-05-15,Customer 076,Central,Chhattisgarh,Furniture,Bookshelf,1,33403.1,0.2,26722.48,10485.3,Distributor
+ORD-00614,2024-06-03,Customer 005,West,Gujarat,Technology,Keyboard,12,10743.39,0.05,122474.65,22805.67,Retail
+ORD-00615,2024-03-27,Customer 022,South,Kerala,Technology,Printer,7,34701.0,0.05,230761.65,53532.04,Online
+ORD-00616,2025-08-14,Customer 039,East,West Bengal,Office Supplies,Paper,2,2505.67,0.15,4259.64,1356.33,Retail
+ORD-00617,2025-06-29,Customer 002,South,Karnataka,Office Supplies,Stapler,8,11928.74,0.2,76343.94,12429.43,Retail
+ORD-00618,2025-04-04,Customer 056,West,Goa,Furniture,Office Chair,2,41309.39,0.1,74356.9,9997.98,Distributor
+ORD-00619,2025-10-29,Customer 031,East,Odisha,Furniture,Bookshelf,2,11602.17,0.2,18563.47,5957.38,Distributor
+ORD-00620,2025-11-19,Customer 002,Central,Madhya Pradesh,Office Supplies,Paper,11,31108.98,0.05,325088.84,112682.6,Distributor
+ORD-00621,2024-01-09,Customer 037,North,Delhi,Furniture,Office Chair,9,4810.24,0.15,36798.34,12290.63,Retail
+ORD-00622,2024-07-16,Customer 016,North,Delhi,Office Supplies,Notebook,1,42241.97,0.05,40129.87,5471.25,Distributor
+ORD-00623,2024-05-02,Customer 024,North,Haryana,Technology,Printer,11,34409.02,0.2,302799.38,56000.92,Online
+ORD-00624,2025-12-13,Customer 036,South,Karnataka,Furniture,Cabinet,11,42137.77,0.15,393988.15,57329.42,Retail
+ORD-00625,2025-12-09,Customer 008,East,Odisha,Technology,Laptop,5,35003.2,0.15,148763.6,47866.94,Retail
+ORD-00626,2024-09-28,Customer 014,South,Karnataka,Technology,Printer,4,27522.04,0.05,104583.75,24785.36,Online
+ORD-00627,2025-07-07,Customer 010,West,Maharashtra,Office Supplies,Notebook,8,32235.7,0.0,257885.6,113081.78,Distributor
+ORD-00628,2024-09-13,Customer 035,West,Maharashtra,Furniture,Desk,11,28869.04,0.0,317559.44,73254.64,Online
+ORD-00629,2025-12-17,Customer 052,East,Odisha,Office Supplies,Notebook,9,31886.11,0.15,243928.74,71279.39,Distributor
+ORD-00630,2024-03-12,Customer 069,Central,Madhya Pradesh,Technology,Printer,12,36836.25,0.15,375729.75,154050.25,Retail
+ORD-00631,2024-12-07,Customer 059,East,Odisha,Technology,Laptop,6,24127.99,0.1,130291.15,55171.69,Retail
+ORD-00632,2025-10-25,Customer 014,South,Tamil Nadu,Office Supplies,Notebook,7,29783.92,0.1,187638.7,41347.85,Distributor
+ORD-00633,2025-12-06,Customer 076,East,Odisha,Technology,Printer,12,8647.48,0.0,103769.76,40084.12,Online
+ORD-00634,2025-05-15,Customer 003,West,Maharashtra,Office Supplies,Paper,8,24097.21,0.15,163861.03,21470.8,Online
+ORD-00635,2024-12-13,Customer 069,North,Punjab,Office Supplies,Notebook,7,5450.69,0.2,30523.86,9118.63,Online
+ORD-00636,2025-08-16,Customer 080,South,Tamil Nadu,Technology,Monitor,8,29474.34,0.15,200425.51,30190.29,Online
+ORD-00637,2024-09-05,Customer 022,South,Tamil Nadu,Technology,Laptop,5,36960.15,0.0,184800.75,55340.26,Distributor
+ORD-00638,2024-03-06,Customer 052,North,Delhi,Furniture,Desk,2,36229.74,0.15,61590.56,20859.29,Retail
+ORD-00639,2024-05-03,Customer 009,Central,Uttar Pradesh,Technology,Keyboard,4,34425.62,0.2,110161.98,43267.47,Online
+ORD-00640,2024-10-07,Customer 006,South,Karnataka,Technology,Keyboard,9,7550.52,0.05,64556.95,9330.23,Online
+ORD-00641,2024-04-12,Customer 012,Central,Chhattisgarh,Technology,Laptop,8,3770.41,0.0,30163.28,11787.62,Distributor
+ORD-00642,2025-10-29,Customer 067,Central,Chhattisgarh,Furniture,Cabinet,12,5841.13,0.05,66588.88,15905.25,Retail
+ORD-00643,2025-02-25,Customer 012,South,Tamil Nadu,Office Supplies,Notebook,10,8223.02,0.15,69895.67,17335.77,Distributor
+ORD-00644,2024-11-04,Customer 080,East,Odisha,Technology,Monitor,4,5420.23,0.2,17344.74,2214.21,Retail
+ORD-00645,2025-07-06,Customer 061,Central,Madhya Pradesh,Furniture,Desk,5,2530.15,0.0,12650.75,2367.18,Retail
+ORD-00646,2024-06-29,Customer 043,South,Kerala,Technology,Laptop,11,16484.06,0.05,172258.43,52807.26,Distributor
+ORD-00647,2025-04-09,Customer 015,North,Delhi,Office Supplies,Notebook,9,8038.56,0.0,72347.04,20975.56,Online
+ORD-00648,2024-08-28,Customer 015,West,Goa,Office Supplies,Paper,7,9064.0,0.1,57103.2,21361.12,Retail
+ORD-00649,2024-08-21,Customer 075,North,Delhi,Office Supplies,Stapler,4,16992.63,0.05,64571.99,27490.57,Retail
+ORD-00650,2024-02-25,Customer 025,West,Maharashtra,Technology,Printer,3,17521.76,0.05,49937.02,14928.46,Distributor
+ORD-00651,2025-01-02,Customer 015,East,West Bengal,Furniture,Desk,1,31195.64,0.0,31195.64,11149.34,Retail
+ORD-00652,2025-04-14,Customer 074,West,Maharashtra,Furniture,Desk,5,27223.07,0.2,108892.28,16460.07,Distributor
+ORD-00653,2024-08-23,Customer 055,North,Punjab,Office Supplies,Stapler,4,26682.4,0.15,90720.16,32466.35,Distributor
+ORD-00654,2024-09-09,Customer 054,South,Karnataka,Furniture,Desk,10,42589.42,0.2,340715.36,52326.01,Online
+ORD-00655,2024-02-11,Customer 013,West,Goa,Office Supplies,Notebook,7,23970.81,0.15,142626.32,26071.17,Retail
+ORD-00656,2025-05-22,Customer 038,South,Tamil Nadu,Office Supplies,Notebook,12,32970.61,0.05,375864.95,152678.24,Online
+ORD-00657,2025-10-25,Customer 004,North,Delhi,Furniture,Bookshelf,3,31693.21,0.2,76063.7,15471.01,Retail
+ORD-00658,2025-04-19,Customer 010,South,Kerala,Furniture,Desk,6,28262.47,0.0,169574.82,28161.92,Retail
+ORD-00659,2025-12-08,Customer 027,East,Bihar,Technology,Keyboard,7,33917.03,0.2,189935.37,51471.8,Distributor
+ORD-00660,2024-03-23,Customer 015,Central,Chhattisgarh,Office Supplies,Notebook,9,42547.7,0.1,344636.37,54096.64,Retail
+ORD-00661,2025-01-09,Customer 072,West,Goa,Technology,Keyboard,6,8010.74,0.2,38451.55,8359.05,Distributor
+ORD-00662,2024-07-28,Customer 027,South,Karnataka,Technology,Laptop,11,21610.43,0.2,190171.78,30907.98,Distributor
+ORD-00663,2024-08-18,Customer 063,East,Odisha,Furniture,Cabinet,5,2592.53,0.1,11666.39,3920.78,Distributor
+ORD-00664,2025-06-23,Customer 059,North,Punjab,Office Supplies,Paper,8,27999.66,0.0,223997.28,86875.85,Online
+ORD-00665,2024-03-23,Customer 064,West,Maharashtra,Furniture,Office Chair,2,7539.76,0.0,15079.52,3316.94,Online
+ORD-00666,2024-07-28,Customer 061,Central,Uttar Pradesh,Technology,Keyboard,7,43635.42,0.2,244358.35,34828.86,Retail
+ORD-00667,2025-03-06,Customer 030,West,Goa,Office Supplies,Notebook,5,8629.37,0.0,43146.85,7003.08,Distributor
+ORD-00668,2025-10-22,Customer 068,East,Odisha,Office Supplies,Paper,11,29125.4,0.1,288341.46,83495.33,Distributor
+ORD-00669,2025-03-31,Customer 048,West,Gujarat,Office Supplies,Pen Set,5,7852.41,0.1,35335.85,13256.67,Retail
+ORD-00670,2024-02-18,Customer 037,South,Karnataka,Furniture,Cabinet,3,27895.57,0.05,79502.37,17101.12,Online
+ORD-00671,2024-06-28,Customer 034,South,Tamil Nadu,Technology,Laptop,1,44720.72,0.2,35776.58,14606.28,Retail
+ORD-00672,2024-07-07,Customer 058,South,Kerala,Office Supplies,Notebook,11,14364.93,0.1,142212.81,57052.71,Distributor
+ORD-00673,2024-06-15,Customer 041,Central,Chhattisgarh,Technology,Laptop,7,41908.44,0.05,278691.13,38244.68,Online
+ORD-00674,2024-01-05,Customer 073,Central,Uttar Pradesh,Furniture,Bookshelf,8,40334.59,0.2,258141.38,59353.69,Distributor
+ORD-00675,2025-03-28,Customer 004,East,Bihar,Technology,Printer,1,6403.13,0.2,5122.5,2107.55,Retail
+ORD-00676,2025-09-24,Customer 029,South,Karnataka,Furniture,Office Chair,6,2618.26,0.05,14924.08,3842.47,Retail
+ORD-00677,2024-07-19,Customer 051,North,Delhi,Office Supplies,Stapler,11,30269.37,0.0,332963.07,42610.27,Online
+ORD-00678,2025-05-17,Customer 055,East,Bihar,Office Supplies,Notebook,11,16343.76,0.05,170792.29,36503.77,Retail
+ORD-00679,2025-01-30,Customer 012,East,West Bengal,Furniture,Bookshelf,6,13967.63,0.15,71234.91,11503.04,Online
+ORD-00680,2025-03-30,Customer 054,West,Gujarat,Furniture,Desk,12,43670.68,0.15,445440.94,93346.68,Online
+ORD-00681,2025-08-24,Customer 009,Central,Madhya Pradesh,Technology,Monitor,5,21436.4,0.2,85745.6,10667.55,Distributor
+ORD-00682,2025-01-19,Customer 018,North,Delhi,Furniture,Bookshelf,7,7993.95,0.15,47564.0,10255.68,Online
+ORD-00683,2024-07-09,Customer 039,West,Gujarat,Office Supplies,Stapler,1,37052.54,0.1,33347.29,5822.0,Retail
+ORD-00684,2025-07-26,Customer 037,West,Maharashtra,Technology,Laptop,3,11931.06,0.15,30424.2,12444.16,Retail
+ORD-00685,2024-07-02,Customer 009,West,Goa,Office Supplies,Pen Set,1,5503.06,0.1,4952.75,1422.89,Distributor
+ORD-00686,2025-01-05,Customer 016,Central,Chhattisgarh,Office Supplies,Stapler,5,28315.62,0.15,120341.38,15463.22,Retail
+ORD-00687,2025-06-08,Customer 018,Central,Madhya Pradesh,Furniture,Desk,10,2774.19,0.1,24967.71,7436.77,Retail
+ORD-00688,2024-06-16,Customer 038,North,Punjab,Furniture,Cabinet,11,41057.89,0.1,406473.11,176378.47,Distributor
+ORD-00689,2025-10-16,Customer 041,North,Haryana,Technology,Monitor,2,27004.5,0.05,51308.55,13882.81,Distributor
+ORD-00690,2024-11-04,Customer 002,East,Bihar,Office Supplies,Paper,2,24118.75,0.1,43413.75,7740.94,Online
+ORD-00691,2025-06-14,Customer 020,East,Odisha,Furniture,Cabinet,6,41452.7,0.05,236280.39,98340.4,Distributor
+ORD-00692,2024-08-14,Customer 017,South,Kerala,Office Supplies,Notebook,7,20803.04,0.0,145621.28,59928.01,Online
+ORD-00693,2025-05-06,Customer 044,East,Odisha,Office Supplies,Paper,3,36794.19,0.2,88306.06,24493.45,Online
+ORD-00694,2025-12-27,Customer 040,East,West Bengal,Office Supplies,Notebook,4,5922.84,0.05,22506.79,5017.76,Online
+ORD-00695,2024-08-02,Customer 006,South,Tamil Nadu,Furniture,Office Chair,2,993.47,0.15,1688.9,337.91,Online
+ORD-00696,2024-04-20,Customer 039,North,Haryana,Office Supplies,Notebook,8,5483.66,0.1,39482.35,17203.14,Distributor
+ORD-00697,2024-01-11,Customer 004,North,Delhi,Office Supplies,Pen Set,10,40567.69,0.05,385393.05,88140.08,Online
+ORD-00698,2024-05-29,Customer 073,East,Bihar,Furniture,Bookshelf,3,38502.94,0.2,92407.06,34208.96,Online
+ORD-00699,2024-04-11,Customer 069,Central,Madhya Pradesh,Office Supplies,Pen Set,12,8740.91,0.1,94401.83,37129.63,Online
+ORD-00700,2024-04-11,Customer 014,South,Kerala,Office Supplies,Stapler,6,31461.26,0.05,179329.18,54679.31,Online
+ORD-00701,2024-12-29,Customer 015,West,Gujarat,Technology,Monitor,7,5211.12,0.1,32830.06,13434.29,Distributor
+ORD-00702,2024-05-19,Customer 015,West,Gujarat,Office Supplies,Paper,9,32537.83,0.0,292840.47,100070.01,Retail
+ORD-00703,2024-10-17,Customer 053,West,Goa,Office Supplies,Paper,11,43931.63,0.15,410760.74,154224.95,Retail
+ORD-00704,2025-03-14,Customer 051,South,Tamil Nadu,Furniture,Bookshelf,3,723.45,0.15,1844.8,421.0,Retail
+ORD-00705,2025-06-19,Customer 022,North,Delhi,Technology,Printer,7,31322.41,0.0,219256.87,45019.44,Online
+ORD-00706,2025-01-07,Customer 036,South,Karnataka,Technology,Printer,2,10594.2,0.15,18010.14,3794.45,Distributor
+ORD-00707,2025-08-18,Customer 063,Central,Chhattisgarh,Office Supplies,Stapler,6,21490.81,0.2,103155.89,14076.05,Distributor
+ORD-00708,2024-10-12,Customer 018,South,Karnataka,Technology,Laptop,5,22096.96,0.05,104960.56,25467.37,Online
+ORD-00709,2024-04-11,Customer 080,North,Delhi,Furniture,Office Chair,3,17311.09,0.1,46739.94,18677.14,Distributor
+ORD-00710,2024-04-08,Customer 034,North,Haryana,Office Supplies,Stapler,8,9206.64,0.15,62605.15,18043.89,Distributor
+ORD-00711,2024-12-17,Customer 041,Central,Uttar Pradesh,Technology,Laptop,7,39623.64,0.0,277365.48,89700.59,Retail
+ORD-00712,2025-03-29,Customer 022,West,Maharashtra,Technology,Monitor,9,29724.58,0.1,240769.1,38053.3,Retail
+ORD-00713,2025-03-17,Customer 071,South,Karnataka,Office Supplies,Stapler,8,34415.9,0.2,220261.76,50052.7,Distributor
+ORD-00714,2025-07-06,Customer 049,Central,Chhattisgarh,Furniture,Desk,9,2649.81,0.1,21463.46,6154.69,Distributor
+ORD-00715,2025-11-23,Customer 045,East,Odisha,Furniture,Office Chair,1,26632.28,0.05,25300.67,4397.55,Distributor
+ORD-00716,2025-08-20,Customer 008,North,Haryana,Furniture,Cabinet,2,19352.45,0.1,34834.41,10940.21,Distributor
+ORD-00717,2024-09-07,Customer 015,South,Tamil Nadu,Office Supplies,Paper,10,3959.64,0.0,39596.4,6464.1,Retail
+ORD-00718,2024-06-22,Customer 054,North,Haryana,Furniture,Office Chair,8,29650.89,0.15,201626.05,52935.65,Retail
+ORD-00719,2024-01-21,Customer 063,West,Goa,Technology,Keyboard,7,25730.36,0.1,162101.27,42318.52,Online
+ORD-00720,2025-12-08,Customer 026,South,Karnataka,Furniture,Bookshelf,3,27725.03,0.1,74857.58,9738.14,Retail
+ORD-00721,2025-10-12,Customer 029,North,Haryana,Technology,Keyboard,5,2281.78,0.2,9127.12,2896.32,Distributor
+ORD-00722,2024-04-04,Customer 027,Central,Madhya Pradesh,Office Supplies,Paper,5,3167.05,0.2,12668.2,3713.83,Retail
+ORD-00723,2024-03-19,Customer 033,East,Bihar,Furniture,Cabinet,11,24366.65,0.05,254631.49,79770.01,Distributor
+ORD-00724,2025-06-11,Customer 074,West,Goa,Office Supplies,Pen Set,1,28308.8,0.2,22647.04,3743.69,Retail
+ORD-00725,2024-08-06,Customer 047,West,Gujarat,Office Supplies,Stapler,10,32738.69,0.0,327386.9,90899.31,Retail
+ORD-00726,2024-05-31,Customer 053,South,Tamil Nadu,Office Supplies,Paper,7,18550.17,0.0,129851.19,31268.68,Retail
+ORD-00727,2024-10-20,Customer 032,South,Karnataka,Office Supplies,Pen Set,7,10845.98,0.05,72125.77,27888.71,Retail
+ORD-00728,2025-04-20,Customer 018,West,Goa,Furniture,Cabinet,11,40768.65,0.05,426032.39,169310.26,Online
+ORD-00729,2024-09-21,Customer 008,East,Bihar,Office Supplies,Pen Set,11,38385.57,0.15,358905.08,68860.56,Online
+ORD-00730,2024-11-17,Customer 018,Central,Chhattisgarh,Technology,Printer,6,30274.49,0.0,181646.94,57949.85,Online
+ORD-00731,2024-04-24,Customer 068,Central,Uttar Pradesh,Office Supplies,Notebook,9,29940.14,0.2,215569.01,29448.33,Retail
+ORD-00732,2025-05-23,Customer 031,North,Delhi,Office Supplies,Notebook,6,14918.47,0.2,71608.66,14802.37,Retail
+ORD-00733,2024-08-11,Customer 008,South,Tamil Nadu,Technology,Monitor,5,19860.47,0.1,89372.12,14768.12,Retail
+ORD-00734,2025-06-30,Customer 019,East,Bihar,Technology,Keyboard,9,19156.59,0.05,163788.84,21637.48,Retail
+ORD-00735,2025-05-01,Customer 031,East,Odisha,Technology,Laptop,12,29850.72,0.0,358208.64,79549.11,Retail
+ORD-00736,2025-07-19,Customer 050,West,Gujarat,Office Supplies,Paper,11,5624.11,0.05,58771.95,9813.53,Online
+ORD-00737,2025-02-06,Customer 041,East,Odisha,Technology,Monitor,5,9585.83,0.05,45532.69,6727.73,Distributor
+ORD-00738,2025-02-20,Customer 013,North,Punjab,Technology,Printer,8,33201.85,0.1,239053.32,50981.14,Online
+ORD-00739,2025-12-16,Customer 059,East,Bihar,Technology,Keyboard,7,27154.9,0.2,152067.44,31406.61,Distributor
+ORD-00740,2024-01-29,Customer 026,North,Haryana,Office Supplies,Pen Set,11,20036.71,0.05,209383.62,94010.1,Distributor
+ORD-00741,2024-11-08,Customer 053,East,Bihar,Technology,Laptop,3,11344.72,0.05,32332.45,5512.78,Retail
+ORD-00742,2025-04-07,Customer 026,West,Goa,Technology,Keyboard,3,30982.89,0.1,83653.8,15572.62,Online
+ORD-00743,2025-02-28,Customer 079,East,West Bengal,Furniture,Cabinet,10,10218.25,0.0,102182.5,14854.57,Distributor
+ORD-00744,2024-08-22,Customer 055,North,Punjab,Technology,Keyboard,12,38354.61,0.0,460255.32,146204.01,Distributor
+ORD-00745,2024-09-23,Customer 059,South,Tamil Nadu,Furniture,Desk,10,5413.17,0.2,43305.36,13268.66,Distributor
+ORD-00746,2025-05-21,Customer 064,North,Delhi,Office Supplies,Pen Set,4,42580.45,0.1,153289.62,54413.61,Retail
+ORD-00747,2024-05-13,Customer 053,West,Maharashtra,Office Supplies,Pen Set,5,32742.86,0.05,155528.58,48517.26,Online
+ORD-00748,2024-01-30,Customer 061,East,Odisha,Technology,Printer,4,16728.25,0.15,56876.05,23984.99,Online
+ORD-00749,2024-11-27,Customer 013,West,Goa,Technology,Printer,12,19134.6,0.2,183692.16,67129.48,Distributor
+ORD-00750,2024-03-01,Customer 006,North,Punjab,Technology,Printer,6,44853.76,0.2,215298.05,46470.63,Online
+ORD-00751,2024-09-16,Customer 072,Central,Uttar Pradesh,Furniture,Bookshelf,7,30256.1,0.05,201203.06,26265.23,Online
+ORD-00752,2025-08-17,Customer 068,South,Karnataka,Technology,Printer,6,39523.67,0.05,225284.92,94713.42,Retail
+ORD-00753,2024-05-25,Customer 056,East,West Bengal,Furniture,Office Chair,3,22539.6,0.1,60856.92,12367.24,Retail
+ORD-00754,2024-09-26,Customer 063,Central,Chhattisgarh,Office Supplies,Paper,7,40186.33,0.1,253173.88,52364.75,Online
+ORD-00755,2025-07-23,Customer 021,West,Maharashtra,Technology,Monitor,1,10459.25,0.0,10459.25,3083.58,Distributor
+ORD-00756,2025-04-23,Customer 064,West,Maharashtra,Furniture,Office Chair,8,16139.93,0.2,103295.55,29943.74,Online
+ORD-00757,2024-05-31,Customer 035,North,Punjab,Technology,Monitor,5,8252.38,0.05,39198.8,7938.58,Distributor
+ORD-00758,2025-11-10,Customer 010,Central,Madhya Pradesh,Office Supplies,Notebook,9,34543.12,0.05,295343.68,92319.04,Online
+ORD-00759,2025-05-25,Customer 076,North,Punjab,Technology,Keyboard,11,44162.85,0.0,485791.35,155416.29,Online
+ORD-00760,2024-11-27,Customer 035,South,Tamil Nadu,Technology,Printer,12,29730.34,0.15,303249.47,73581.14,Distributor
+ORD-00761,2025-11-04,Customer 007,North,Punjab,Technology,Printer,6,42641.72,0.2,204680.26,83371.25,Distributor
+ORD-00762,2024-10-16,Customer 033,East,West Bengal,Office Supplies,Notebook,9,42842.72,0.15,327746.81,137476.08,Online
+ORD-00763,2024-09-02,Customer 020,West,Maharashtra,Technology,Monitor,3,17574.36,0.15,44814.62,15952.71,Online
+ORD-00764,2024-11-01,Customer 048,West,Gujarat,Office Supplies,Paper,11,27217.59,0.1,269454.14,62076.39,Distributor
+ORD-00765,2024-07-23,Customer 055,West,Gujarat,Furniture,Cabinet,5,25403.11,0.15,107963.22,45369.02,Retail
+ORD-00766,2025-09-20,Customer 029,South,Karnataka,Office Supplies,Stapler,2,1963.65,0.1,3534.57,455.32,Distributor
+ORD-00767,2025-12-03,Customer 062,South,Karnataka,Office Supplies,Notebook,5,21149.63,0.0,105748.15,15927.94,Retail
+ORD-00768,2024-06-01,Customer 010,South,Kerala,Furniture,Desk,9,19333.77,0.2,139203.14,60448.92,Online
+ORD-00769,2025-06-09,Customer 046,North,Haryana,Furniture,Cabinet,2,20989.84,0.2,33583.74,6104.44,Retail
+ORD-00770,2025-08-22,Customer 051,North,Haryana,Technology,Laptop,12,29821.79,0.05,339968.41,64784.91,Online
+ORD-00771,2024-03-26,Customer 034,West,Goa,Furniture,Bookshelf,10,32625.65,0.15,277318.02,67705.13,Retail
+ORD-00772,2024-07-10,Customer 051,South,Tamil Nadu,Technology,Keyboard,11,4918.93,0.2,43286.58,19223.05,Online
+ORD-00773,2024-01-14,Customer 039,South,Kerala,Furniture,Cabinet,12,18318.36,0.2,175856.26,37008.82,Distributor
+ORD-00774,2025-09-23,Customer 015,East,Bihar,Office Supplies,Stapler,5,4080.44,0.05,19382.09,8633.19,Online
+ORD-00775,2025-12-13,Customer 069,South,Tamil Nadu,Technology,Printer,11,6660.17,0.05,69598.78,21310.44,Online
+ORD-00776,2024-03-29,Customer 057,East,Odisha,Technology,Printer,7,1128.48,0.05,7504.39,1142.19,Retail
+ORD-00777,2025-04-27,Customer 002,North,Punjab,Office Supplies,Pen Set,4,13373.19,0.15,45468.85,19696.91,Online
+ORD-00778,2025-10-07,Customer 079,West,Gujarat,Furniture,Bookshelf,1,22014.22,0.15,18712.09,5250.47,Distributor
+ORD-00779,2025-05-14,Customer 054,South,Kerala,Technology,Laptop,7,26001.69,0.2,145609.46,62472.5,Retail
+ORD-00780,2024-04-29,Customer 025,West,Goa,Office Supplies,Paper,8,31433.52,0.0,251468.16,99772.5,Retail
+ORD-00781,2024-12-18,Customer 060,West,Maharashtra,Office Supplies,Pen Set,10,40921.8,0.1,368296.2,53707.62,Online
+ORD-00782,2024-10-27,Customer 037,West,Gujarat,Office Supplies,Paper,8,36019.01,0.05,273744.48,67010.46,Distributor
+ORD-00783,2024-03-29,Customer 064,West,Maharashtra,Technology,Monitor,3,27317.84,0.0,81953.52,15419.62,Retail
+ORD-00784,2024-08-28,Customer 023,South,Kerala,Technology,Laptop,6,39658.64,0.1,214156.66,48530.86,Distributor
+ORD-00785,2024-02-02,Customer 034,North,Punjab,Furniture,Office Chair,10,10317.06,0.2,82536.48,31037.71,Retail
+ORD-00786,2024-12-29,Customer 007,North,Haryana,Furniture,Desk,12,39335.25,0.2,377618.4,86500.92,Retail
+ORD-00787,2025-04-13,Customer 016,North,Delhi,Office Supplies,Notebook,9,2032.33,0.0,18290.97,7222.64,Online
+ORD-00788,2025-01-05,Customer 047,South,Kerala,Furniture,Cabinet,9,22502.84,0.0,202525.56,80824.39,Retail
+ORD-00789,2024-05-21,Customer 065,North,Delhi,Furniture,Cabinet,1,11152.43,0.15,9479.57,3198.07,Online
+ORD-00790,2024-03-28,Customer 068,East,Odisha,Office Supplies,Stapler,6,28380.4,0.05,161768.28,64702.18,Retail
+ORD-00791,2024-08-21,Customer 047,South,Karnataka,Furniture,Cabinet,8,42840.05,0.2,274176.32,51484.71,Online
+ORD-00792,2025-03-29,Customer 022,South,Tamil Nadu,Office Supplies,Notebook,2,15322.92,0.15,26048.96,3281.08,Retail
+ORD-00793,2024-03-03,Customer 054,West,Maharashtra,Office Supplies,Pen Set,10,2742.77,0.2,21942.16,2831.02,Retail
+ORD-00794,2025-11-28,Customer 079,Central,Chhattisgarh,Office Supplies,Paper,6,504.42,0.1,2723.87,416.56,Online
+ORD-00795,2025-12-18,Customer 045,West,Gujarat,Office Supplies,Pen Set,9,28152.53,0.2,202698.22,47599.17,Distributor
+ORD-00796,2025-02-18,Customer 070,South,Karnataka,Technology,Laptop,9,15152.01,0.05,129549.69,36046.55,Retail
+ORD-00797,2024-08-06,Customer 070,North,Haryana,Office Supplies,Paper,9,15430.79,0.05,131933.25,58350.23,Distributor
+ORD-00798,2024-09-21,Customer 034,South,Karnataka,Office Supplies,Stapler,9,5103.32,0.0,45929.88,7912.68,Distributor
+ORD-00799,2025-06-03,Customer 031,East,West Bengal,Technology,Laptop,8,13513.56,0.0,108108.48,32482.43,Distributor
+ORD-00800,2025-08-18,Customer 049,Central,Uttar Pradesh,Office Supplies,Pen Set,6,13569.19,0.2,65132.11,14856.43,Distributor
+ORD-00801,2024-09-10,Customer 053,North,Punjab,Office Supplies,Pen Set,6,20525.79,0.05,116997.0,25172.92,Online
+ORD-00802,2024-04-04,Customer 052,North,Punjab,Technology,Printer,4,20160.46,0.1,72577.66,16449.62,Distributor
+ORD-00803,2025-07-26,Customer 063,Central,Chhattisgarh,Furniture,Cabinet,11,19140.49,0.15,178963.58,39841.61,Distributor
+ORD-00804,2025-03-02,Customer 066,South,Tamil Nadu,Office Supplies,Pen Set,8,32045.1,0.05,243542.76,31794.39,Distributor
+ORD-00805,2024-04-30,Customer 016,South,Karnataka,Furniture,Office Chair,12,7184.26,0.2,68968.9,22630.1,Distributor
+ORD-00806,2025-02-22,Customer 048,North,Delhi,Furniture,Bookshelf,1,23596.57,0.0,23596.57,7725.89,Retail
+ORD-00807,2024-10-28,Customer 028,West,Maharashtra,Technology,Monitor,10,19065.8,0.1,171592.2,26873.25,Online
+ORD-00808,2025-05-15,Customer 040,North,Delhi,Office Supplies,Paper,2,39188.63,0.15,66620.67,19400.72,Distributor
+ORD-00809,2025-04-08,Customer 058,East,Odisha,Furniture,Desk,3,22788.66,0.15,58111.08,11543.53,Online
+ORD-00810,2024-11-29,Customer 006,North,Haryana,Office Supplies,Stapler,7,10592.08,0.15,63022.88,21309.97,Distributor
+ORD-00811,2025-03-29,Customer 016,East,Bihar,Technology,Monitor,12,1262.46,0.1,13634.57,3611.19,Distributor
+ORD-00812,2025-07-26,Customer 003,North,Delhi,Office Supplies,Notebook,10,23550.66,0.15,200180.61,56877.16,Online
+ORD-00813,2025-11-05,Customer 069,Central,Madhya Pradesh,Technology,Keyboard,4,11151.11,0.2,35683.55,10826.54,Distributor
+ORD-00814,2024-11-24,Customer 068,West,Goa,Technology,Printer,1,15397.05,0.05,14627.2,4579.35,Retail
+ORD-00815,2025-01-26,Customer 012,East,West Bengal,Technology,Laptop,9,7691.8,0.05,65764.89,25629.84,Online
+ORD-00816,2024-11-10,Customer 008,West,Goa,Technology,Laptop,10,43256.38,0.05,410935.61,181236.37,Retail
+ORD-00817,2025-02-03,Customer 031,North,Punjab,Technology,Printer,6,11718.35,0.0,70310.1,30435.85,Distributor
+ORD-00818,2025-08-23,Customer 053,South,Karnataka,Office Supplies,Stapler,2,12227.55,0.1,22009.59,6528.23,Online
+ORD-00819,2025-05-10,Customer 032,North,Punjab,Office Supplies,Pen Set,1,12221.81,0.2,9777.45,2221.61,Distributor
+ORD-00820,2025-10-29,Customer 019,South,Karnataka,Office Supplies,Stapler,8,3913.29,0.2,25045.06,9588.73,Retail
+ORD-00821,2025-07-07,Customer 080,South,Tamil Nadu,Office Supplies,Stapler,9,20410.63,0.0,183695.67,33400.94,Retail
+ORD-00822,2025-10-30,Customer 028,South,Tamil Nadu,Technology,Printer,5,26964.37,0.15,114598.57,13780.5,Distributor
+ORD-00823,2025-06-06,Customer 072,East,West Bengal,Technology,Laptop,5,4173.72,0.0,20868.6,3671.53,Retail
+ORD-00824,2025-03-18,Customer 058,South,Kerala,Office Supplies,Paper,11,42551.57,0.1,421260.54,53381.58,Retail
+ORD-00825,2024-09-08,Customer 001,East,Odisha,Technology,Printer,10,14881.31,0.05,141372.45,33459.14,Distributor
+ORD-00826,2025-05-02,Customer 069,North,Delhi,Office Supplies,Pen Set,7,25077.21,0.15,149209.4,29601.13,Online
+ORD-00827,2025-10-26,Customer 046,North,Haryana,Technology,Printer,11,5685.19,0.15,53156.53,9405.3,Retail
+ORD-00828,2024-06-30,Customer 036,North,Delhi,Furniture,Bookshelf,4,20089.31,0.05,76339.38,15631.43,Distributor
+ORD-00829,2025-12-27,Customer 005,East,West Bengal,Technology,Keyboard,12,10068.47,0.15,102698.39,13432.14,Retail
+ORD-00830,2025-05-19,Customer 064,Central,Madhya Pradesh,Technology,Monitor,11,17914.47,0.1,177353.25,46501.36,Online
+ORD-00831,2025-07-19,Customer 073,South,Kerala,Office Supplies,Pen Set,2,26529.18,0.0,53058.36,21645.04,Online
+ORD-00832,2025-06-19,Customer 072,East,West Bengal,Office Supplies,Notebook,12,30546.39,0.2,293245.34,107484.99,Retail
+ORD-00833,2024-01-03,Customer 067,West,Goa,Office Supplies,Notebook,6,19549.79,0.15,99703.93,35850.37,Retail
+ORD-00834,2025-05-22,Customer 041,East,Bihar,Technology,Monitor,1,12615.3,0.15,10723.0,2941.37,Online
+ORD-00835,2025-02-05,Customer 032,South,Karnataka,Technology,Laptop,12,10269.42,0.15,104748.08,14029.33,Online
+ORD-00836,2024-06-17,Customer 043,East,Odisha,Technology,Laptop,1,21676.49,0.0,21676.49,5515.9,Retail
+ORD-00837,2024-09-10,Customer 010,North,Punjab,Technology,Keyboard,1,37000.28,0.2,29600.22,5563.16,Distributor
+ORD-00838,2025-09-26,Customer 049,West,Maharashtra,Office Supplies,Stapler,10,5748.46,0.0,57484.6,8478.07,Retail
+ORD-00839,2025-12-11,Customer 008,North,Delhi,Technology,Printer,1,13670.98,0.15,11620.33,4976.86,Distributor
+ORD-00840,2024-02-23,Customer 080,East,Odisha,Furniture,Office Chair,10,33875.56,0.05,321817.82,52999.43,Online
+ORD-00841,2025-04-09,Customer 043,West,Gujarat,Furniture,Office Chair,6,29343.83,0.0,176062.98,52846.13,Distributor
+ORD-00842,2024-07-16,Customer 017,North,Delhi,Technology,Laptop,10,35555.33,0.05,337775.64,51192.57,Distributor
+ORD-00843,2025-06-05,Customer 006,East,Odisha,Furniture,Cabinet,12,27995.16,0.05,319144.82,118006.89,Online
+ORD-00844,2024-05-10,Customer 019,East,Bihar,Furniture,Bookshelf,5,26327.42,0.2,105309.68,20439.18,Retail
+ORD-00845,2024-11-12,Customer 065,Central,Chhattisgarh,Furniture,Bookshelf,1,23367.97,0.05,22199.57,9569.91,Distributor
+ORD-00846,2024-02-25,Customer 061,West,Gujarat,Technology,Monitor,11,40896.23,0.0,449858.53,151731.82,Distributor
+ORD-00847,2025-12-09,Customer 054,West,Goa,Office Supplies,Paper,10,25539.45,0.1,229855.05,56702.01,Retail
+ORD-00848,2024-06-15,Customer 060,North,Punjab,Technology,Printer,4,41409.92,0.05,157357.7,34813.38,Distributor
+ORD-00849,2024-08-06,Customer 001,South,Karnataka,Office Supplies,Paper,12,17009.64,0.15,173498.33,67525.43,Retail
+ORD-00850,2024-01-11,Customer 047,North,Punjab,Technology,Laptop,3,13182.34,0.05,37569.67,9079.07,Online
+ORD-00851,2024-01-31,Customer 071,South,Tamil Nadu,Furniture,Desk,4,39859.39,0.05,151465.68,51174.23,Online
+ORD-00852,2024-07-01,Customer 015,South,Tamil Nadu,Technology,Keyboard,2,1091.57,0.05,2073.98,673.95,Retail
+ORD-00853,2024-08-03,Customer 080,East,Odisha,Technology,Keyboard,6,29791.76,0.2,143000.45,18240.62,Retail
+ORD-00854,2025-12-29,Customer 041,North,Delhi,Technology,Monitor,4,8746.91,0.15,29739.49,6568.36,Distributor
+ORD-00855,2025-03-15,Customer 007,South,Tamil Nadu,Office Supplies,Pen Set,9,13344.1,0.05,114092.06,39004.13,Distributor
+ORD-00856,2024-10-13,Customer 079,South,Kerala,Office Supplies,Stapler,4,32769.34,0.15,111415.76,21054.34,Online
+ORD-00857,2024-06-20,Customer 048,Central,Chhattisgarh,Office Supplies,Paper,8,23422.32,0.05,178009.63,61199.42,Distributor
+ORD-00858,2025-12-12,Customer 027,West,Goa,Furniture,Cabinet,5,26216.22,0.2,104864.88,24704.77,Online
+ORD-00859,2024-07-26,Customer 048,West,Maharashtra,Furniture,Desk,5,19212.28,0.15,81652.19,21347.78,Retail
+ORD-00860,2025-07-17,Customer 060,North,Delhi,Technology,Keyboard,8,23419.11,0.05,177985.24,45794.26,Distributor
+ORD-00861,2025-09-28,Customer 049,East,Odisha,Furniture,Cabinet,7,18491.53,0.15,110024.6,38000.65,Online
+ORD-00862,2024-07-02,Customer 066,West,Maharashtra,Furniture,Office Chair,6,40581.19,0.1,219138.43,37678.85,Distributor
+ORD-00863,2025-10-21,Customer 043,North,Punjab,Technology,Laptop,2,3349.99,0.0,6699.98,1807.73,Online
+ORD-00864,2025-11-22,Customer 070,East,Odisha,Furniture,Bookshelf,4,31798.07,0.05,120832.67,14563.52,Retail
+ORD-00865,2024-01-09,Customer 066,East,Odisha,Furniture,Cabinet,7,37010.48,0.0,259073.36,76229.4,Online
+ORD-00866,2025-02-11,Customer 060,South,Tamil Nadu,Office Supplies,Pen Set,8,10632.49,0.2,68047.94,12971.87,Distributor
+ORD-00867,2025-04-17,Customer 058,East,West Bengal,Furniture,Desk,7,34690.38,0.15,206407.76,78607.72,Distributor
+ORD-00868,2024-01-31,Customer 046,East,West Bengal,Office Supplies,Pen Set,5,42459.43,0.0,212297.15,60518.68,Retail
+ORD-00869,2024-08-18,Customer 073,West,Gujarat,Office Supplies,Stapler,12,24261.54,0.1,262024.63,67158.18,Online
+ORD-00870,2024-05-22,Customer 050,South,Karnataka,Office Supplies,Stapler,7,9308.58,0.15,55386.05,23759.28,Online
+ORD-00871,2025-05-01,Customer 071,North,Punjab,Office Supplies,Stapler,11,40279.26,0.0,443071.86,174317.85,Online
+ORD-00872,2024-02-02,Customer 030,Central,Chhattisgarh,Technology,Monitor,4,3266.67,0.15,11106.68,3957.76,Retail
+ORD-00873,2025-11-06,Customer 053,Central,Madhya Pradesh,Furniture,Office Chair,6,23406.15,0.05,133415.06,45649.99,Retail
+ORD-00874,2024-06-09,Customer 027,North,Delhi,Office Supplies,Stapler,8,33479.95,0.15,227663.66,30693.17,Online
+ORD-00875,2024-07-29,Customer 065,East,Odisha,Office Supplies,Stapler,3,27226.37,0.1,73511.2,18828.25,Distributor
+ORD-00876,2025-12-02,Customer 032,West,Gujarat,Technology,Laptop,3,20141.06,0.15,51359.7,12860.47,Distributor
+ORD-00877,2024-12-02,Customer 059,Central,Chhattisgarh,Furniture,Cabinet,10,1902.95,0.0,19029.5,6755.27,Retail
+ORD-00878,2025-12-18,Customer 059,East,Odisha,Office Supplies,Pen Set,7,11323.7,0.2,63412.72,13191.72,Retail
+ORD-00879,2025-11-05,Customer 021,South,Kerala,Office Supplies,Notebook,7,31484.22,0.0,220389.54,81742.6,Retail
+ORD-00880,2025-10-05,Customer 053,Central,Chhattisgarh,Office Supplies,Notebook,12,32735.22,0.05,373181.51,56020.88,Distributor
+ORD-00881,2024-05-04,Customer 006,East,West Bengal,Technology,Keyboard,7,20374.48,0.1,128359.22,48977.67,Retail
+ORD-00882,2024-01-28,Customer 051,North,Haryana,Office Supplies,Stapler,7,15563.05,0.15,92600.15,15519.31,Online
+ORD-00883,2024-01-11,Customer 009,East,West Bengal,Office Supplies,Pen Set,6,30212.76,0.15,154085.08,44689.21,Online
+ORD-00884,2025-07-15,Customer 003,South,Kerala,Furniture,Desk,8,36946.14,0.05,280790.66,110548.85,Distributor
+ORD-00885,2024-04-12,Customer 020,South,Karnataka,Technology,Printer,3,3629.7,0.0,10889.1,2465.98,Retail
+ORD-00886,2025-01-01,Customer 067,South,Tamil Nadu,Office Supplies,Notebook,11,24023.6,0.15,224620.66,49433.4,Distributor
+ORD-00887,2025-11-09,Customer 049,North,Punjab,Office Supplies,Paper,8,2500.82,0.0,20006.56,8681.66,Online
+ORD-00888,2024-09-12,Customer 025,East,West Bengal,Technology,Laptop,1,19062.47,0.0,19062.47,6457.44,Distributor
+ORD-00889,2025-11-16,Customer 042,North,Delhi,Technology,Monitor,12,7642.07,0.15,77949.11,21893.95,Retail
+ORD-00890,2025-07-29,Customer 042,South,Kerala,Technology,Printer,7,5568.06,0.05,37027.6,15368.6,Online
+ORD-00891,2024-01-16,Customer 036,West,Goa,Furniture,Office Chair,7,9692.64,0.05,64456.06,27601.03,Distributor
+ORD-00892,2025-09-30,Customer 014,East,West Bengal,Technology,Monitor,7,13673.81,0.2,76573.34,21834.12,Distributor
+ORD-00893,2025-07-03,Customer 018,Central,Madhya Pradesh,Furniture,Office Chair,10,14697.29,0.15,124926.97,28270.08,Retail
+ORD-00894,2024-06-28,Customer 066,East,Bihar,Furniture,Office Chair,6,941.55,0.2,4519.44,1364.23,Distributor
+ORD-00895,2024-08-26,Customer 055,Central,Uttar Pradesh,Office Supplies,Notebook,4,1101.42,0.0,4405.68,1533.53,Online
+ORD-00896,2025-09-26,Customer 005,North,Delhi,Technology,Keyboard,8,13453.17,0.05,102244.09,33331.9,Online
+ORD-00897,2025-09-04,Customer 054,West,Goa,Furniture,Desk,5,14391.61,0.0,71958.05,20012.39,Distributor
+ORD-00898,2024-10-22,Customer 032,North,Delhi,Office Supplies,Paper,6,11014.87,0.2,52871.38,22848.66,Distributor
+ORD-00899,2025-12-13,Customer 063,South,Kerala,Furniture,Bookshelf,3,19989.89,0.0,59969.67,25707.58,Online
+ORD-00900,2024-07-16,Customer 027,North,Haryana,Technology,Monitor,3,4265.41,0.2,10236.98,2752.52,Online
+ORD-00901,2025-06-03,Customer 023,North,Punjab,Office Supplies,Stapler,5,7512.52,0.05,35684.47,13173.81,Distributor
+ORD-00902,2024-09-11,Customer 047,East,Odisha,Office Supplies,Stapler,11,9182.84,0.15,85859.55,36369.65,Retail
+ORD-00903,2025-01-21,Customer 062,South,Karnataka,Furniture,Cabinet,9,27481.33,0.15,210232.17,41855.74,Online
+ORD-00904,2025-01-25,Customer 040,West,Maharashtra,Furniture,Desk,9,32740.17,0.1,265195.38,86043.02,Retail
+ORD-00905,2024-10-17,Customer 025,West,Goa,Office Supplies,Stapler,2,15095.55,0.15,25662.43,9890.65,Online
+ORD-00906,2024-01-14,Customer 048,Central,Uttar Pradesh,Office Supplies,Paper,8,18294.3,0.15,124401.24,17379.59,Retail
+ORD-00907,2025-05-16,Customer 073,East,Bihar,Office Supplies,Notebook,7,39842.23,0.0,278895.61,90085.35,Online
+ORD-00908,2024-07-17,Customer 050,West,Gujarat,Office Supplies,Paper,9,31954.41,0.1,258830.72,56986.69,Retail
+ORD-00909,2024-09-09,Customer 019,South,Karnataka,Technology,Keyboard,11,31839.17,0.0,350230.87,76992.8,Retail
+ORD-00910,2025-09-11,Customer 012,West,Goa,Technology,Keyboard,4,27156.4,0.05,103194.32,46017.31,Distributor
+ORD-00911,2025-12-29,Customer 055,West,Gujarat,Office Supplies,Notebook,9,40961.22,0.15,313353.33,123861.74,Retail
+ORD-00912,2025-12-09,Customer 012,East,Bihar,Office Supplies,Stapler,10,13962.85,0.15,118684.22,23937.12,Online
+ORD-00913,2025-10-13,Customer 001,Central,Chhattisgarh,Technology,Keyboard,12,9547.22,0.15,97381.64,21358.43,Online
+ORD-00914,2025-05-18,Customer 022,North,Delhi,Technology,Printer,9,18845.38,0.1,152647.58,31765.36,Online
+ORD-00915,2025-01-18,Customer 028,South,Kerala,Technology,Monitor,8,8312.0,0.0,66496.0,20034.04,Online
+ORD-00916,2024-07-24,Customer 080,North,Haryana,Technology,Monitor,5,44235.18,0.15,187999.51,57256.93,Online
+ORD-00917,2025-10-13,Customer 075,South,Tamil Nadu,Furniture,Office Chair,7,5741.97,0.0,40193.79,13548.92,Online
+ORD-00918,2025-05-04,Customer 006,West,Goa,Technology,Laptop,1,12083.72,0.0,12083.72,2784.62,Online
+ORD-00919,2024-08-04,Customer 044,Central,Madhya Pradesh,Furniture,Bookshelf,8,21374.45,0.1,153896.04,38559.79,Retail
+ORD-00920,2025-11-29,Customer 046,East,Odisha,Technology,Keyboard,11,18021.44,0.2,158588.67,68369.21,Retail
+ORD-00921,2024-04-12,Customer 016,North,Punjab,Office Supplies,Stapler,12,37618.64,0.05,428852.5,189349.3,Distributor
+ORD-00922,2024-10-13,Customer 042,South,Karnataka,Furniture,Cabinet,9,18678.73,0.05,159703.14,71701.5,Online
+ORD-00923,2025-10-10,Customer 079,East,West Bengal,Office Supplies,Paper,11,20077.13,0.2,176678.74,51255.05,Online
+ORD-00924,2024-12-22,Customer 019,West,Gujarat,Office Supplies,Notebook,12,17410.91,0.2,167144.74,64455.12,Distributor
+ORD-00925,2025-08-08,Customer 060,Central,Madhya Pradesh,Technology,Printer,2,13665.47,0.2,21864.75,2715.99,Online
+ORD-00926,2025-04-01,Customer 004,North,Punjab,Office Supplies,Pen Set,4,9642.09,0.0,38568.36,16013.39,Online
+ORD-00927,2024-11-30,Customer 069,West,Gujarat,Technology,Keyboard,11,21512.16,0.0,236633.76,54518.71,Distributor
+ORD-00928,2025-05-18,Customer 044,North,Haryana,Furniture,Desk,10,34520.23,0.2,276161.84,118379.5,Retail
+ORD-00929,2025-01-25,Customer 044,Central,Chhattisgarh,Technology,Monitor,5,5338.69,0.0,26693.45,11030.9,Distributor
+ORD-00930,2025-08-29,Customer 001,South,Kerala,Technology,Keyboard,3,38421.86,0.15,97975.74,25436.21,Retail
+ORD-00931,2024-03-04,Customer 017,Central,Uttar Pradesh,Technology,Printer,7,14485.99,0.1,91261.74,17049.43,Distributor
+ORD-00932,2025-11-10,Customer 038,Central,Uttar Pradesh,Technology,Laptop,7,562.11,0.15,3344.55,1156.36,Online
+ORD-00933,2025-05-26,Customer 040,West,Maharashtra,Office Supplies,Paper,3,33655.64,0.0,100966.92,25480.97,Distributor
+ORD-00934,2025-12-06,Customer 049,North,Punjab,Office Supplies,Stapler,11,37316.63,0.15,348910.49,123446.84,Online
+ORD-00935,2024-12-07,Customer 051,South,Kerala,Technology,Monitor,12,33147.29,0.05,377879.11,63205.19,Retail
+ORD-00936,2025-11-06,Customer 051,South,Tamil Nadu,Office Supplies,Stapler,6,19096.32,0.15,97391.23,11998.24,Retail
+ORD-00937,2024-03-14,Customer 017,Central,Uttar Pradesh,Furniture,Bookshelf,12,41549.41,0.2,398874.34,127661.76,Retail
+ORD-00938,2025-08-17,Customer 062,North,Haryana,Furniture,Cabinet,11,7491.7,0.05,78288.26,23813.59,Retail
+ORD-00939,2024-05-28,Customer 074,South,Tamil Nadu,Office Supplies,Pen Set,12,29358.02,0.1,317066.62,66721.6,Online
+ORD-00940,2025-11-25,Customer 007,South,Karnataka,Furniture,Desk,1,4457.74,0.15,3789.08,1480.47,Online
+ORD-00941,2025-06-11,Customer 031,East,Bihar,Furniture,Desk,11,32556.39,0.05,340214.28,149280.03,Retail
+ORD-00942,2025-05-15,Customer 049,East,Bihar,Office Supplies,Pen Set,11,33572.23,0.0,369294.53,71402.67,Retail
+ORD-00943,2025-10-09,Customer 066,West,Gujarat,Technology,Laptop,2,3856.27,0.15,6555.66,1562.44,Online
+ORD-00944,2024-01-24,Customer 024,Central,Uttar Pradesh,Office Supplies,Stapler,5,31263.6,0.0,156318.0,29366.93,Retail
+ORD-00945,2025-05-10,Customer 003,West,Gujarat,Office Supplies,Pen Set,2,14736.52,0.2,23578.43,9171.69,Retail
+ORD-00946,2025-07-23,Customer 016,Central,Uttar Pradesh,Furniture,Office Chair,9,37695.91,0.2,271410.55,58207.46,Online
+ORD-00947,2025-11-05,Customer 017,North,Delhi,Office Supplies,Pen Set,1,25029.27,0.1,22526.34,9222.17,Distributor
+ORD-00948,2024-07-30,Customer 047,South,Tamil Nadu,Office Supplies,Paper,1,3944.77,0.0,3944.77,1116.26,Distributor
+ORD-00949,2024-06-24,Customer 038,West,Goa,Technology,Monitor,5,2220.56,0.2,8882.24,1345.44,Distributor
+ORD-00950,2025-06-30,Customer 066,West,Maharashtra,Office Supplies,Stapler,12,14185.18,0.1,153199.94,38294.35,Online
+ORD-00951,2025-12-05,Customer 028,North,Haryana,Technology,Monitor,1,8585.1,0.1,7726.59,1294.14,Online
+ORD-00952,2025-09-08,Customer 071,Central,Madhya Pradesh,Office Supplies,Paper,5,5912.87,0.2,23651.48,7349.34,Retail
+ORD-00953,2024-09-23,Customer 019,West,Goa,Technology,Printer,8,3883.95,0.1,27964.44,6340.84,Distributor
+ORD-00954,2024-07-27,Customer 073,North,Haryana,Office Supplies,Paper,11,31401.61,0.05,328146.82,70299.93,Distributor
+ORD-00955,2025-10-25,Customer 078,Central,Uttar Pradesh,Technology,Printer,3,14338.76,0.15,36563.84,11881.39,Online
+ORD-00956,2024-03-20,Customer 012,East,West Bengal,Office Supplies,Notebook,11,24744.34,0.0,272187.74,92900.95,Retail
+ORD-00957,2024-12-07,Customer 014,East,West Bengal,Technology,Keyboard,1,4542.92,0.05,4315.77,1402.85,Online
+ORD-00958,2024-06-28,Customer 071,Central,Uttar Pradesh,Furniture,Cabinet,2,23873.86,0.2,38198.18,6280.49,Retail
+ORD-00959,2025-09-14,Customer 052,North,Delhi,Technology,Keyboard,7,8253.16,0.2,46217.7,12383.96,Retail
+ORD-00960,2025-08-29,Customer 035,South,Karnataka,Technology,Monitor,11,5817.62,0.15,54394.75,14289.77,Online
+ORD-00961,2025-10-16,Customer 060,East,Bihar,Technology,Printer,12,20681.73,0.15,210953.65,26271.9,Distributor
+ORD-00962,2024-10-20,Customer 053,East,Odisha,Office Supplies,Pen Set,5,28658.24,0.0,143291.2,19679.61,Retail
+ORD-00963,2024-04-02,Customer 037,North,Delhi,Office Supplies,Pen Set,2,7555.32,0.0,15110.64,6378.0,Distributor
+ORD-00964,2025-05-19,Customer 052,North,Punjab,Office Supplies,Pen Set,8,22476.56,0.2,143849.98,31603.69,Online
+ORD-00965,2025-09-23,Customer 068,South,Kerala,Technology,Printer,12,24114.47,0.1,260436.28,96206.55,Distributor
+ORD-00966,2025-09-15,Customer 023,North,Haryana,Furniture,Desk,11,41868.81,0.2,368445.53,55910.3,Online
+ORD-00967,2025-01-10,Customer 015,South,Kerala,Furniture,Office Chair,7,22373.53,0.05,148783.97,48625.04,Retail
+ORD-00968,2025-11-26,Customer 073,South,Kerala,Technology,Keyboard,5,21818.14,0.1,98181.63,37278.41,Retail
+ORD-00969,2024-08-10,Customer 001,East,Bihar,Office Supplies,Notebook,8,40178.35,0.15,273212.78,117761.83,Distributor
+ORD-00970,2025-04-16,Customer 002,East,Odisha,Furniture,Office Chair,1,15835.02,0.05,15043.27,4773.49,Online
+ORD-00971,2025-03-17,Customer 033,West,Maharashtra,Technology,Monitor,7,5704.34,0.15,33940.82,15195.97,Online
+ORD-00972,2025-04-26,Customer 014,West,Gujarat,Furniture,Bookshelf,7,40164.87,0.2,224923.27,40978.89,Retail
+ORD-00973,2025-11-03,Customer 026,West,Maharashtra,Technology,Keyboard,12,19613.11,0.1,211821.59,33556.74,Online
+ORD-00974,2024-07-13,Customer 026,East,West Bengal,Technology,Printer,7,33514.99,0.0,234604.93,93160.88,Retail
+ORD-00975,2025-11-12,Customer 052,East,West Bengal,Furniture,Cabinet,9,22376.21,0.05,191316.6,65580.85,Distributor
+ORD-00976,2025-02-02,Customer 031,South,Tamil Nadu,Technology,Laptop,3,7126.06,0.2,17102.54,7619.11,Online
+ORD-00977,2025-11-25,Customer 055,East,Odisha,Office Supplies,Notebook,7,21686.66,0.1,136625.96,39572.8,Online
+ORD-00978,2025-09-24,Customer 032,South,Kerala,Office Supplies,Pen Set,4,12759.08,0.0,51036.32,8412.06,Distributor
+ORD-00979,2025-03-15,Customer 076,South,Karnataka,Office Supplies,Notebook,12,32910.98,0.2,315945.41,123284.39,Distributor
+ORD-00980,2025-10-11,Customer 055,South,Tamil Nadu,Technology,Monitor,7,1870.73,0.05,12440.35,1783.92,Online
+ORD-00981,2025-09-23,Customer 055,South,Tamil Nadu,Technology,Printer,7,23694.96,0.05,157571.48,59375.17,Retail
+ORD-00982,2024-03-03,Customer 045,Central,Chhattisgarh,Office Supplies,Notebook,5,5085.96,0.1,22886.82,8180.13,Distributor
+ORD-00983,2025-03-04,Customer 061,South,Karnataka,Technology,Monitor,1,174.04,0.1,156.64,59.53,Retail
+ORD-00984,2025-09-13,Customer 002,North,Punjab,Technology,Keyboard,8,16456.62,0.1,118487.66,48958.57,Distributor
+ORD-00985,2025-07-19,Customer 031,South,Karnataka,Furniture,Bookshelf,12,35079.55,0.2,336763.68,84340.59,Distributor
+ORD-00986,2024-10-09,Customer 076,South,Kerala,Furniture,Office Chair,2,6002.27,0.2,9603.63,3940.21,Distributor
+ORD-00987,2024-07-14,Customer 061,South,Kerala,Furniture,Office Chair,2,42390.54,0.2,67824.86,22846.37,Online
+ORD-00988,2025-06-30,Customer 072,South,Tamil Nadu,Technology,Monitor,7,24839.73,0.1,156490.3,24377.5,Retail
+ORD-00989,2025-01-09,Customer 065,West,Goa,Office Supplies,Notebook,7,3186.73,0.15,18961.04,5255.21,Online
+ORD-00990,2024-06-19,Customer 025,Central,Chhattisgarh,Office Supplies,Pen Set,5,2188.22,0.2,8752.88,3763.2,Distributor
+ORD-00991,2025-02-11,Customer 050,West,Goa,Office Supplies,Notebook,3,19782.86,0.2,47478.86,15346.61,Retail
+ORD-00992,2025-09-13,Customer 066,East,West Bengal,Technology,Laptop,3,25799.62,0.2,61919.09,13627.27,Retail
+ORD-00993,2025-05-30,Customer 029,Central,Chhattisgarh,Furniture,Desk,5,31915.22,0.2,127660.88,52429.8,Online
+ORD-00994,2025-06-30,Customer 007,South,Karnataka,Technology,Monitor,5,41737.07,0.1,187816.82,30385.69,Distributor
+ORD-00995,2024-09-11,Customer 042,South,Kerala,Technology,Laptop,11,15733.67,0.2,138456.3,17884.1,Online
+ORD-00996,2025-12-23,Customer 008,Central,Chhattisgarh,Office Supplies,Pen Set,7,40440.36,0.1,254774.27,87354.56,Distributor
+ORD-00997,2024-01-11,Customer 075,East,West Bengal,Office Supplies,Paper,3,11631.03,0.0,34893.09,9514.01,Online
+ORD-00998,2025-12-05,Customer 051,West,Goa,Furniture,Desk,8,10045.66,0.1,72328.75,27680.71,Online
+ORD-00999,2025-04-01,Customer 024,South,Kerala,Office Supplies,Stapler,6,6802.79,0.15,34694.23,14539.73,Retail
+ORD-01000,2024-07-08,Customer 021,South,Tamil Nadu,Office Supplies,Stapler,12,8241.24,0.1,89005.39,39434.23,Online
